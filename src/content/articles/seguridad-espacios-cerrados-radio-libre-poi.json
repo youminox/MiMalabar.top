@@ -1,0 +1,184 @@
+{
+  "id": 270,
+  "slug": "seguridad-espacios-cerrados-radio-libre-poi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Seguridad en Interiores: Cómo Calcular tu Radio Libre para Poi",
+  "metaDescription": "Cómo adaptar la longitud de cuerda y evitar lámparas, televisores o ventanas cuando practicas cariocas, bastones o pelotas LED dentro de casa.",
+  "primaryKeyword": "practicar poi cariocas en casa",
+  "secondaryKeywords": [
+    "practicar poi cariocas en casa",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre practicar poi cariocas en casa.",
+  "amazonBrandsModels": [
+    "Play Sock Poi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi, cariocas y flow arts",
+    "weight": "90–140 g c/u",
+    "dimensions": "45–65 cm longitud de cuerda",
+    "material": "Licra elástica / Silicona blanda / Nylon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para practicar poi o cariocas en casa sin romper nada, calcula tu radio libre sumando la longitud de tu brazo extendido (60–75 cm) más la cuerda del poi (45–60 cm) y añade 25 cm de margen de seguridad. Necesitarás una esfera libre de al menos 140 cm de radio alrededor del cuerpo y 250 cm de altura libre sobre la cabeza, usando cabezales blandos de calcetín o silicona.",
+  "comparisonTable": {
+    "caption": "Cálculo de espacio mínimo seguro en interiores según el tipo de malabar o flow prop.",
+    "headers": [
+      "Prop / Disciplina",
+      "Longitud / Diámetro típico",
+      "Radio horizontal libre",
+      "Altura mínima de techo"
+    ],
+    "rows": [
+      [
+        "Poi corto (cuerda 45 cm)",
+        "45 cm desde agarre",
+        "125–135 cm desde el centro",
+        "240 cm (techo estándar)"
+      ],
+      [
+        "Poi estándar (cuerda 60 cm)",
+        "60 cm desde agarre",
+        "145–155 cm desde el centro",
+        "260 cm (requiere cuidado arriba)"
+      ],
+      [
+        "Sock Poi (calcetín elástico)",
+        "55 cm en reposo (estira)",
+        "150 cm (contemplar elasticidad)",
+        "255 cm"
+      ],
+      [
+        "Bastón de contacto (Staff)",
+        "130–150 cm de largo",
+        "160 cm en giros laterales",
+        "260 cm en giros verticales"
+      ],
+      [
+        "Pelotas LED (3 bolas)",
+        "68–75 mm Ø",
+        "90 cm frontales",
+        "240 cm (cascada baja)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Sock Poi (Cariocas de Calcetín)",
+      "badge": "Más Seguro para Interiores",
+      "bestFor": "Práctica diaria en salón o dormitorio sin riesgo de dañar muebles",
+      "weightSpec": "100 g c/u (con pelota incluida)",
+      "sizeSpec": "60 cm largo · licra elástica",
+      "materialSpec": "Tejido de licra de alta densidad + pelotas blandas",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Tejido tubular de licra suave sin piezas metálicas ni anillas duras",
+        "Bolsillo interior seguro para introducir pelotas de mijo o bolas LED",
+        "Longitudes ajustables mediante nudo rápido en el extremo de agarre",
+        "Colores flúor reactivos a luz UV para sesiones nocturnas"
+      ],
+      "pros": [
+        "Si golpeas una pared o un mueble, el tejido absorbe el impacto sin dejar marcas",
+        "Permiten practicar hiper-bucles y lanzamientos cortos con total seguridad",
+        "Fáciles de lavar a mano tras sesiones intensas"
+      ],
+      "cons": [
+        "La licra estira unos centímetros al girar rápido, aumentando ligeramente el radio",
+        "No transmiten el mismo tacto de cuerda rígida en trucos de tangles"
+      ],
+      "analysis": "Los Play Sock Poi son la herramienta más inteligente cuando el salón de casa es tu único espacio de entrenamiento durante el invierno. Al sustituir la cuerda de nailon y las cabezas rígidas por una funda continua de licra rellena con una pelota blanda de mijo o silicona, eliminas el riesgo de astillar marcos, rayar pantallas o hacerte daño en los codos al fallar un weave. Además, te permiten acortar la longitud en dos segundos enrollando una vuelta en la muñeca o haciendo un nudo temporal, adaptando el radio de giro a habitaciones estrechas sin perder el ritmo de la práctica.",
+      "queryES": "Play Sock Poi cariocas",
+      "queryUS": "Play Sock Poi juggling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-radio-libre",
+      "heading": "La fórmula exacta para calcular tu radio libre en una habitación.",
+      "level": 2,
+      "paragraphs": [
+        "Medir a ojo el espacio de un salón casi siempre engaña, porque olvidamos que durante trucos como las flores (flowers), las extensiones o los molinos (windmills), el brazo no permanece pegado al costado sino completamente estirado. Para calcular tu esfera real de movimiento, mide la distancia desde el centro de tu pecho hasta los nudillos con el brazo extendido en cruz (suele oscilar entre 65 y 78 cm) y súmale la longitud total de tu poi desde la anilla hasta el extremo de la cabeza.",
+        "A esa cifra añade un margen de seguridad de al menos 20 a 25 cm. Si tu brazo mide 70 cm y tu poi tiene 55 cm, tu radio de giro máximo en extensión completa es de 125 cm, lo que exige un círculo libre de 150 cm desde el punto donde pisas hasta cualquier pared, estantería o televisor. En total, necesitas una zona despejada de aproximadamente 3 por 3 metros para entrenar extensiones sin restricciones."
+      ],
+      "bullets": [
+        "Plano lateral (wall plane): vigila sobre todo el techo, las lámparas colgantes y el suelo.",
+        "Plano frontal (wheel plane): el peligro está en los muebles laterales, puertas y radiadores.",
+        "Plano horizontal (helicóptero): exige el máximo despeje en 360 grados alrededor de tu cintura."
+      ]
+    },
+    {
+      "id": "acortar-cuerda-para-techos-bajos",
+      "heading": "Cómo adaptar la longitud de la cuerda cuando el techo es bajo.",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de viviendas estándar tiene techos de entre 2,40 y 2,50 metros. Con esa altura, un poi largo de 65 cm resulta imposible de girar por encima de la cabeza sin golpear el yeso o las luminarias. La solución más práctica no es dejar de entrenar, sino acortar temporalmente la cuerda entre 10 y 15 cm mientras practicas en interiores.",
+        "Si tus cariocas tienen asas de tela o agarres de silicona (knobs), puedes hacer un nudo simple de ajuste justo debajo del mango o dar una vuelta limpia alrededor de la palma antes de empezar. Al trabajar con cuerdas más cortas (40–45 cm), aumentas ligeramente la cadencia de giro, lo que además resulta un ejercicio excelente para afinar la precisión de las muñecas en weaves de tres tiempos y cambios de plano."
+      ],
+      "callout": {
+        "label": "Precaución con Sock Poi elásticos",
+        "text": "Recuerda que las cariocas de calcetín estiran entre 8 y 12 cm adicionales por efecto de la fuerza centrífuga cuando aceleras. Haz siempre la prueba de giro lento mirando hacia arriba antes de lanzar un movimiento rápido."
+      }
+    },
+    {
+      "id": "puntos-ciegos-televisores-lamparas",
+      "heading": "Los cuatro puntos ciegos que más accidentes causan en casa.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando has despejado el centro de la alfombra, existen cuatro elementos que suelen caer víctimas de un lanzamiento fallido o una suelta accidental en interiores. El primero son las lámparas de techo colgantes: aunque parezcan altas, al realizar un stall superior o una extensión vertical el poi sube mucho más de lo previsto. El segundo es el televisor o monitor de escritorio, cuya pantalla plana es extremadamente sensible a impactos laterales.",
+        "Las ventanas acristaladas y los ventiladores de techo completan la lista de riesgos críticos. Un ventilador en marcha o simplemente con aspas bajas convierte cualquier giro alto en un accidente seguro. Si vas a practicar cerca de un televisor, colócate siempre de espaldas a la pantalla o sitúa una silla acolchada delante como barrera física visual que te recuerde tu límite frontal."
+      ]
+    },
+    {
+      "id": "elegir-cabezales-y-pelotas-seguras",
+      "heading": "Qué cabezales usar en casa: calcetín, silicona blanda o pelotas de mijo.",
+      "level": 2,
+      "paragraphs": [
+        "Para entrenar dentro de casa, el material del cabezal marca la diferencia entre un susto sin consecuencias y un cristal roto. Evita por completo los poi con bolas acrílicas rígidas de contacto, los cabezales metálicos o las cariocas con mosquetones de acero expuestos. En interiores, apuesta siempre por sock poi de licra rellenos de mijo o por cabezales de silicona blanda (como los de muchos modelos LED modernos).",
+        "Si también practicas con pelotas de malabares LED en el salón, asegúrate de que la carcasa sea de TPE o silicona flexible y no de plástico duro hueco. Las pelotas blandas amortiguan el golpe si rebotan hacia una estantería y no hacen ruido molesto al caer al suelo, algo que agradecerán tus vecinos si entrenas por la noche."
+      ]
+    },
+    {
+      "id": "rutina-segura-espacios-reducidos",
+      "heading": "Qué trucos priorizar cuando solo dispones de dos metros cuadrados.",
+      "level": 2,
+      "paragraphs": [
+        "Tener una habitación pequeña no impide progresar en flow arts si eliges el repertorio adecuado. En espacios reducidos, céntrate en trucos de plano cerrado pegados al cuerpo: weaves hacia delante y hacia atrás, giros en tres tiempos, isolations con una mano, stalls en el plano frontal y transiciones de butterfly.",
+        "Deja los lanzamientos altos (throws), los hiper-bucles largos y las extensiones completas en cruz para tus sesiones en el parque o en una sala amplia. Aprovechar los días de entrenamiento en casa para pulir la limpieza de los planos y la fluidez de los giros cortos hará que, cuando salgas al exterior, tus trucos grandes luzcan mucho más controlados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la longitud ideal de poi para practicar en un salón normal?",
+      "answer": "La longitud estándar cómoda para interiores suele estar entre 45 y 52 cm desde el punto de agarre hasta la base de la cabeza. Con esta medida puedes realizar weaves, butterflies y giros básicos manteniendo un margen seguro respecto a techos de 2,40 metros."
+    },
+    {
+      "question": "¿Es seguro practicar con poi LED dentro de casa?",
+      "answer": "Sí, siempre que utilices cabezales de silicona blanda o introducidos dentro de un calcetín de licra (sock poi). Evita los modelos LED antiguos con carcasas de plástico duro o baterías sueltas, y acorta la cuerda si el techo de tu habitación es bajo."
+    },
+    {
+      "question": "¿Cómo evito golpearme los codos o la cara al empezar con cariocas?",
+      "answer": "Empieza girando lentamente en el plano lateral paralelo a tus hombros, manteniendo los brazos ligeramente flexionados y relajados. Practicar frente a una pared a 30 cm de distancia (sin llegar a tocarla) te obliga de forma natural a mantener los planos rectos y aleja el poi de tu cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

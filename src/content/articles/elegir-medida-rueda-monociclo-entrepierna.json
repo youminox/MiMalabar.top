@@ -1,0 +1,192 @@
+{
+  "id": 51,
+  "slug": "elegir-medida-rueda-monociclo-entrepierna",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equilibrio-circense",
+  "title": "Cómo Elegir la Medida de Rueda del Monociclo según tu Entrepierna",
+  "metaDescription": "Tabla exacta de entrepierna en centímetros para acertar entre monociclo de 16, 20 o 24 pulgadas, más longitud ideal de bielas y recorte de tija.",
+  "primaryKeyword": "como elegir tamano monociclo",
+  "secondaryKeywords": [
+    "como elegir tamano monociclo",
+    "equilibrio circense guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como elegir tamano monociclo.",
+  "amazonBrandsModels": [
+    "QU-AX Luxus 20"
+  ],
+  "propSpecBadge": {
+    "discipline": "Monociclo · Talla y ergonomía",
+    "weight": "4,5–5,8 kg según rueda",
+    "dimensions": "Ruedas 16\", 20\" y 24\"",
+    "material": "Acero Hi-Ten o CrMo · Llanta aluminio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de un monociclo se elige midiendo tu entrepierna descalzo con zapatillas de suela plana y comparándola con el rango mínimo del cuadro: 16 pulgadas para niños (entrepierna de 55 a 68 cm), 20 pulgadas como medida estándar para aprender en jóvenes y adultos (entrepierna mínima de 61–64 cm con tija corta) y 24 pulgadas para desplazamientos o personas altas (entrepierna superior a 70 cm).",
+  "comparisonTable": {
+    "caption": "Relación entre medida de entrepierna, diámetro de rueda, bielas y uso recomendado.",
+    "headers": [
+      "Diámetro de rueda",
+      "Entrepierna mínima / recomendada",
+      "Bielas habituales",
+      "Uso principal recomendado"
+    ],
+    "rows": [
+      [
+        "16 pulgadas (406 mm)",
+        "55–68 cm",
+        "89–102 mm",
+        "Infantil (6 a 10 años) y primeros equilibrios en casa"
+      ],
+      [
+        "18 pulgadas (457 mm)",
+        "58–74 cm",
+        "102–114 mm",
+        "Puente juvenil entre infantil y rueda de 20\""
+      ],
+      [
+        "20 pulgadas (508 mm)",
+        "61 cm (tija corta) / 68–92 cm",
+        "114 mm",
+        "Estándar universal para aprender, freestyle y circo"
+      ],
+      [
+        "24 pulgadas (609 mm)",
+        "68 cm (tija corta) / 74–95 cm",
+        "125–127 mm",
+        "Paseos urbanos cortos, adultos altos y velocidad moderada"
+      ],
+      [
+        "26–29 pulgadas",
+        "76–98 cm",
+        "127–150 mm",
+        "Travesía, montaña (Muni) y rutas de media distancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QU-AX Luxus 20",
+      "badge": "Estándar de Escuelas",
+      "bestFor": "Adultos y jóvenes desde 1,45 m que quieren aprender con garantías",
+      "weightSpec": "5,4 kg",
+      "sizeSpec": "Rueda 20\" · Bielas 114 mm · Tija 350 mm",
+      "materialSpec": "Horquilla de acero · Llanta aluminio 36 radios",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Tija de 350 mm moleteada antigiro",
+        "Incluye segunda tija corta en muchos packs",
+        "Sillín ergonómico con protectores intercambiables",
+        "Cierre rápido de aluminio"
+      ],
+      "pros": [
+        "La rueda de 20 pulgadas ofrece la mejor relación entre agilidad y estabilidad",
+        "Bielas de 114 mm ideales para mantener cadencia fluida sin golpes bruscos",
+        "Repuestos estándar compatibles en cualquier tienda de ciclismo o circo"
+      ],
+      "cons": [
+        "Si mides más de 1,85 m puede requerir una tija de 400 mm",
+        "No está pensado para saltos agresivos de trial o escaleras"
+      ],
+      "analysis": "El QU-AX Luxus de 20 pulgadas es la referencia más extendida en escuelas de circo europeas por su equilibrio geométrico. Su tija de 25,4 mm moleteada evita que el sillín gire bajo el peso durante las primeras caídas, y la longitud de biela de 114 mm proporciona palanca suficiente para arrancar sin hacer pedaladas demasiado amplias. Es la apuesta más segura cuando buscas acertar a la primera sin pasarte a ruedas grandes difíciles de maniobrar.",
+      "queryES": "QU-AX Luxus 20 monociclo",
+      "queryUS": "QU-AX Luxus 20 unicycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-tu-entrepierna-exacta",
+      "heading": "Cómo medir tu entrepierna en centímetros paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "En un monociclo no eliges talla por tu estatura total ni por la talla de camiseta, sino por la longitud real de tus piernas. Dos personas de 1,75 m pueden necesitar tijas distintas si una tiene el torso largo y otra las piernas largas. Para medirte con exactitud, ponte las zapatillas deportivas con las que vas a entrenar y apóyate de espaldas contra una pared lisa con los talones juntos.",
+        "Coloca un libro de lomo rígido entre tus piernas y súbelo firmemente hasta simular la presión de un sillín, asegurándote de que el borde superior quede horizontal respecto al suelo. Pide a alguien que mida con una cinta métrica la distancia desde el suelo hasta el borde superior del libro. Ese número en centímetros es tu entrepierna útil."
+      ],
+      "bullets": [
+        "Mídete siempre con calzado puesto, ya que la suela añade entre 2 y 3 cm a la extensión real sobre el pedal.",
+        "Anota la cifra en centímetros y compárala con la altura mínima de sillín que declara el fabricante."
+      ]
+    },
+    {
+      "id": "por-que-20-pulgadas-es-el-estandar",
+      "heading": "Por qué 20 pulgadas es el estándar para aprender (y cuándo elegir 16 o 24).",
+      "level": 2,
+      "paragraphs": [
+        "La rueda de 20 pulgadas domina la iniciación porque tiene poca inercia rotacional: acelera y frena con pequeños gestos de cadera y responde al instante cuando necesitas corregir el equilibrio hacia delante o hacia atrás. Además, su centro de gravedad queda bajo, lo que reduce el miedo a caer y facilita saltar de pie cuando pierdes el control.",
+        "Solo conviene bajar a 16 o 18 pulgadas si el usuario es un niño con entrepierna inferior a 61 cm que no alcanza los pedales en un 20 pulgadas ni siquiera con la tija bajada al tope. Por el contrario, subir a 24 pulgadas desde el primer día solo tiene sentido para adultos muy altos (más de 1,85 m) o para quien prioriza recorrer distancias por carril bici por encima de aprender maniobras ágiles."
+      ],
+      "callout": {
+        "label": "Regla de oro de iniciación",
+        "text": "Si tu entrepierna supera los 64 cm, elige 20 pulgadas para aprender más rápido, aunque tu objetivo final sea pasear en 24 o 26 pulgadas."
+      }
+    },
+    {
+      "id": "altura-correcta-del-sillin-al-rodar",
+      "heading": "Altura correcta del sillín: el margen de la rodilla.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bicicleta donde apoyas los pies en el suelo al parar, en el monociclo el sillín debe quedar regulado únicamente en función del pedal en su punto más bajo. Súbete apoyado en una pared y coloca la biela de un lado completamente vertical hacia abajo (a las seis en punto). Apoya la parte delantera del pie —el metatarso, nunca el talón— sobre ese pedal.",
+        "La altura es correcta cuando tu pierna queda casi estirada, conservando una flexión suave en la rodilla de entre 10 y 15 grados. Si llevas el sillín demasiado bajo por miedo a la altura, tus cuádriceps se agotarán en dos minutos porque soportarán todo el peso del cuerpo en lugar de descargarlo sobre el asiento."
+      ]
+    },
+    {
+      "id": "longitud-de-bielas-y-su-efecto",
+      "heading": "Longitud de bielas: 102 mm, 114 mm o 125 mm.",
+      "level": 2,
+      "paragraphs": [
+        "La longitud de las bielas determina cuánto sube y baja el pie en cada vuelta y modifica directamente la palanca disponible. Un monociclo de 20 pulgadas para adultos suele montar bielas de 114 mm, el punto intermedio ideal entre control de arranque y fluidez de giro. En modelos infantiles de 16 pulgadas se utilizan bielas de 89 o 102 mm para adaptarse a piernas cortas.",
+        "Si montas bielas más largas (125 o 127 mm) en una rueda de 20 pulgadas, ganarás fuerza para subir pendientes, pero tu pedaleo describirá círculos amplios y algo más torpes a baja velocidad. Por el contrario, bielas cortas de 102 mm permiten pedalear muy rápido en freestyle, aunque exigen más técnica en el primer arranque."
+      ],
+      "bullets": [
+        "89–102 mm: ideal para niños en 16\" o trucos técnicos de freestyle en 20\".",
+        "114 mm: medida equilibrada de serie para aprender en 20 pulgadas.",
+        "125–127 mm: estándar en ruedas de 24 pulgadas para compensar el mayor diámetro."
+      ]
+    },
+    {
+      "id": "recorte-de-tija-y-ajuste-final",
+      "heading": "Cuándo recortar la tija o cambiar a una más larga.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos monociclos de 20 pulgadas salen de fábrica con una tija de 350 mm pensada para adultos altos. Si al bajarla al máximo notas que toca la corona de la horquilla (la parte superior sobre la rueda) antes de llegar a tu altura ideal, tienes dos soluciones seguras: cambiarla por una tija corta de 200 mm o recortar la parte sobrante con un cortatubos de fontanero.",
+        "Si decides cortarla, respeta siempre la marca de inserción mínima del tubo —normalmente unos 8 a 10 cm dentro del cuadro— para evitar que la tija haga palanca y fisure la soldadura de la abrazadera. En el caso opuesto, si mides más de 1,85 m y la tija de serie se queda corta en la marca límite, compra una tija de 400 mm del mismo diámetro (habitualmente 25,4 mm o 27,2 mm)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aprender en un monociclo de 24 pulgadas si mido 1,80 m?",
+      "answer": "Sí puedes aprender en 24 pulgadas, pero te llevará algo más de tiempo dominar los giros cerrados y el equilibrio estático. La rueda de 20 pulgadas sigue siendo más ágil, cae desde menos altura y te permite corregir errores con menos inercia durante las primeras semanas."
+    },
+    {
+      "question": "¿Qué ocurre si compro un monociclo de 16 pulgadas siendo adulto?",
+      "answer": "Aunque la tija sea larga, la rueda de 16 pulgadas tiene bielas muy cortas y una relación de avance mínima. Resulta divertida como reto circense para malabaristas expertos, pero es incómoda, nerviosa y poco práctica para aprender la postura correcta de adulto."
+    },
+    {
+      "question": "¿Qué presión debe llevar el neumático para aprender?",
+      "answer": "Infla la cubierta cerca de la presión máxima recomendada en el flanco (habitualmente entre 3,0 y 4,0 bar o 45–60 PSI según el modelo). Una rueda firme ofrece menos resistencia al giro y evita que el neumático flanee lateralmente bajo tu peso."
+    },
+    {
+      "question": "¿Importa el peso del usuario al elegir el eje del monociclo?",
+      "answer": "Para uso básico en llano de personas hasta 80–85 kg, un eje cuadrado estándar (cotterless) es suficiente. Si pesas más de 90 kg o planeas saltar bordillos, busca un eje ISIS estriado de acero CrMo mucho más resistente a la torsión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monociclos-aprender-circo-amazon",
+    "mejores-tablas-rola-bola-y-slacklines-equilibrio",
+    "qu-ax-luxus-20-monociclo",
+    "gibbon-classicline-15m-slackline"
+  ]
+}

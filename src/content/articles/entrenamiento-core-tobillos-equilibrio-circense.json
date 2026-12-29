@@ -1,0 +1,193 @@
+{
+  "id": 204,
+  "slug": "entrenamiento-core-tobillos-equilibrio-circense",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equilibrio-circense",
+  "title": "Entrenamiento de Core y Tobillos para Equilibrio Circense",
+  "metaDescription": "Rutina de 12 minutos de propiocepción, fortalecimiento de gemelos y estabilidad pélvica aplicable a monociclo, rola bola y slackline.",
+  "primaryKeyword": "ejercicios core equilibrio circo",
+  "secondaryKeywords": [
+    "ejercicios core equilibrio circo",
+    "equilibrio circense guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre ejercicios core equilibrio circo.",
+  "amazonBrandsModels": [
+    "Indo Board Original"
+  ],
+  "propSpecBadge": {
+    "discipline": "Equilibrio Circense (Rola Bola, Slackline, Monociclo)",
+    "weight": "5–7 kg (tabla + rodillo)",
+    "dimensions": "76 × 45 cm (tabla estándar)",
+    "material": "Madera laminada + rodillo PVC/corcho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El equilibrio circense en rola bola, slackline o monociclo depende de dos sistemas coordinados: tobillos reactivos capaces de microcorregir en milisegundos y un core profundo que mantenga la pelvis neutra bajo el centro de gravedad. Una rutina de 12 minutos con apoyo monopodal, elevaciones de talón lentas y planchas anti-rotación mejora drásticamente la estabilidad sin fatigarte antes de subir al aparato.",
+  "comparisonTable": {
+    "caption": "Rutina de 12 minutos de preparación específica para equilibrio circense.",
+    "headers": [
+      "Bloque",
+      "Ejercicio clave",
+      "Series / Tiempo",
+      "Transferencia circense"
+    ],
+    "rows": [
+      [
+        "Min 0–3 · Tobillo",
+        "Equilibrio monopodal descalzo + giro cabeza",
+        "2 × 40 s por pierna",
+        "Estabilidad lateral en slackline y pedaleo"
+      ],
+      [
+        "Min 3–6 · Gemelo/Sóleo",
+        "Elevaciones excéntricas en escalón",
+        "2 × 12 reps (3 s bajada)",
+        "Control de freno en rola bola y saltos"
+      ],
+      [
+        "Min 6–9 · Core",
+        "Dead bug lento + plancha Pallof",
+        "2 × 10 reps / 30 s",
+        "Pelvis firme mientras manipulas objetos"
+      ],
+      [
+        "Min 9–12 · Aparato",
+        "Rola bola o línea baja a 10 cm",
+        "3 minutos continuos",
+        "Integración sensorial vista-oído-tobillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Indo Board Original",
+      "badge": "Estándar de Propiocepción",
+      "bestFor": "Entrenamiento en casa de equilibrio lateral, core y respuesta de tobillo",
+      "weightSpec": "5,4 kg (conjunto)",
+      "sizeSpec": "76 × 45 cm · rodillo 16,5 cm",
+      "materialSpec": "Madera de abedul laminado + rodillo PVC",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "125–155 € / USD",
+      "keySpecs": [
+        "Superficie antideslizante apta para pies descalzos",
+        "Topes de seguridad inferiores para evitar deslizamientos bruscos",
+        "Rodillo rígido de 16,5 cm con banda de tracción",
+        "Soporta hasta 115 kg de carga dinámica"
+      ],
+      "pros": [
+        "Respuesta muy fiel para entrenar microcorrecciones de rodilla y cadera",
+        "Tamaño amplio que permite colocar los pies a distinta anchura",
+        "Durabilidad sobresaliente tanto sobre alfombra como en gimnasio"
+      ],
+      "cons": [
+        "Precio elevado frente a tablas genéricas sin marca",
+        "Sobre suelo duro de baldosa resulta ruidosa sin esterilla debajo"
+      ],
+      "analysis": "La Indo Board Original funciona como un gimnasio compacto para cualquier artista o aficionado al equilibrio. Su rodillo de 16,5 cm de diámetro genera una velocidad de desplazamiento predecible pero exigente, obligando a mantener las rodillas semiflexionadas y el transverso abdominal activo. Practicar cinco minutos diarios sobre una alfombra fina multiplica la velocidad de respuesta de los peroneos antes de pasar a una rola bola circense o una slackline tensa.",
+      "queryES": "Indo Board Original tabla equilibrio",
+      "queryUS": "Indo Board Original balance trainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-tobillo-pelvis-equilibrio",
+      "heading": "Por qué el equilibrio nace en el tobillo y se estabiliza en la pelvis.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pierdes estabilidad sobre una cinta de slackline o una tabla de rola bola, tu cuerpo utiliza tres estrategias escalonadas: primero corrige el tobillo mediante microajustes de los músculos peroneos y el tibial posterior; si la desviación aumenta, interviene la cadera desplazando la pelvis en sentido opuesto; y por último, los brazos se abren para ganar inercia rotacional.",
+        "El error más frecuente entre principiantes es bloquear los tobillos por miedo a caer y empezar a corregir directamente desde los hombros y la espalda baja. Eso vuelve el movimiento lento y pendular. Fortalecer la musculatura intrínseca del pie y la estabilidad pélvica permite resolver el 80% de las oscilaciones sin mover apenas el torso superior."
+      ],
+      "bullets": [
+        "Entrena descalzo o con calzado minimalista de suela plana para recibir información táctil del apoyo.",
+        "Mantén siempre una microflexión de rodilla (10–15 grados) para absorber vibraciones de la tabla o la cinta."
+      ]
+    },
+    {
+      "id": "activacion-pies-tobillos-3-minutos",
+      "heading": "Bloque 1: activación de pies y tobillos en tres minutos.",
+      "level": 2,
+      "paragraphs": [
+        "Empieza descalzo sobre suelo firme realizando el ejercicio de apoyo en trípode: presiona suavemente la base del dedo gordo, la base del meñique y el talón mientras elevas el arco plantar sin encoger los dedos. Mantén diez segundos y relaja tres veces por pie. Este gesto despierta los receptores propioceptivos de la planta antes de subir al aparato.",
+        "A continuación, pasa a dos series de 40 segundos de equilibrio a una pierna. Cuando domines la postura estática mirando un punto fijo al frente, añade un reto vestibular girando lentamente la cabeza hacia izquierda y derecha mientras mantienes la cadera nivelada. Notarás cómo el tobillo realiza decenas de correcciones rápidas por segundo."
+      ],
+      "bullets": [
+        "Si el ejercicio resulta demasiado fácil, cierra los ojos durante 15 segundos por pierna.",
+        "Asegúrate de que la rodilla de apoyo no colapse hacia dentro (valgo)."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Hacer equilibrio monopodal justo después de quitarte las zapatillas y antes de hacer malabares sobre rola bola reduce el tiempo de adaptación inicial a la mitad."
+      }
+    },
+    {
+      "id": "fuerza-excentrica-gemelos-soleo",
+      "heading": "Bloque 2: fuerza excéntrica de gemelos, sóleo y peroneos.",
+      "level": 2,
+      "paragraphs": [
+        "En disciplinas como el monociclo o la rola bola, frenar una caída hacia delante o hacia atrás exige fuerza excéntrica: el músculo debe estirarse bajo tensión controlada sin ceder de golpe. Coloca la parte delantera de un pie sobre el borde de un escalón o disco estable, sube con impulso en un segundo y baja el talón muy despacio contando tres segundos completos.",
+        "Realiza una serie con la rodilla extendida (enfocada en el gemelo) y otra serie con la rodilla ligeramente flexionada (enfocada en el sóleo, clave para el equilibrio en flexión). Completa doce repeticiones lentas por pierna. Este trabajo protege además el tendón de Aquiles frente a los desmontes bruscos desde la slackline."
+      ],
+      "bullets": [
+        "Controla que el tobillo no se tuerza hacia fuera al llegar al punto más bajo del escalón.",
+        "Evita rebotar en la parte inferior; haz una pausa de medio segundo antes de volver a subir."
+      ]
+    },
+    {
+      "id": "core-profundo-anti-rotacion",
+      "heading": "Bloque 3: core profundo y estabilidad anti-rotación.",
+      "level": 2,
+      "paragraphs": [
+        "En el equilibrio circense no necesitas abdominales de flexión infinita, sino capacidad para evitar que la columna se arquee o gire cuando tus piernas corrigen abajo. El ejercicio Dead Bug (bicho muerto) es ideal: tumbado boca arriba con zona lumbar pegada al suelo, extiende brazo derecho y pierna izquierda lentamente sin despegar la espalda, alternando diez repeticiones totales con respiración controlada.",
+        "Añade después una plancha lateral sobre antebrazo (25–30 segundos por lado) o una presión Pallof con banda elástica. Mantener la caja torácica alineada sobre la pelvis resulta fundamental si tu objetivo final es combinar el equilibrio en rola bola o monociclo con lanzamientos de tres pelotas o clavas."
+      ],
+      "bullets": [
+        "Suelta el aire despacio por la boca al extender la pierna en el Dead Bug para activar el transverso.",
+        "Si notas tensión en el cuello durante la plancha lateral, apoya una mano en el suelo al frente para descargar."
+      ]
+    },
+    {
+      "id": "transferencia-monociclo-rola-bola-slackline",
+      "heading": "Bloque 4: transferencia directa a monociclo, rola bola y slackline.",
+      "level": 2,
+      "paragraphs": [
+        "Cierra los últimos tres minutos de la rutina subiendo inmediatamente al aparato elegido mientras el sistema nervioso está activado pero sin fatiga. En rola bola, practica desplazamientos cortos y controlados manteniendo la vista en un punto fijo a tres metros, nunca mirando tus pies. En slackline, trabaja pasos lentos con pausa de tres segundos sobre cada pie.",
+        "En monociclo, aplica la estabilidad pélvica recién trabajada manteniendo el peso bien sentado sobre el sillín en lugar de cargarlo todo sobre los pedales. Notarás que al tener el core conectado y los tobillos despiertos, tus correcciones con las caderas serán más pequeñas, silenciosas y económicas."
+      ],
+      "bullets": [
+        "Coloca siempre la tabla o cinta sobre una superficie con buen agarre y despejada en un radio de dos metros.",
+        "Baja del aparato de forma controlada antes de que el temblor muscular te obligue a saltar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días a la semana debo hacer esta rutina de 12 minutos?",
+      "answer": "Entre tres y cuatro días por semana es una frecuencia óptima. Como no genera daño muscular intenso ni fatiga sistémica, puedes usarla directamente como calentamiento específico justo antes de tu sesión habitual de monociclo, slackline o rola bola."
+    },
+    {
+      "question": "¿Es mejor entrenar equilibrio sobre rola bola descalzo o con zapatillas?",
+      "answer": "Para sesiones técnicas en interior sobre madera o alfombra, hacerlo con zapatillas finas de suela plana (tipo skate o lona) ofrece el mejor compromiso entre sensibilidad del arco plantar y protección frente a golpes del canto de la tabla en los tobillos."
+    },
+    {
+      "question": "¿Por qué me tiemblan tanto las piernas los primeros minutos sobre la slackline?",
+      "answer": "Ese temblor conocido como 'elvis leg' es una respuesta refleja normal del sistema nervioso cuando intenta activar demasiadas fibras musculares a la vez ante una superficie inestable nueva. Desaparece progresivamente tras dos o tres semanas de exposición breve y respiración pausada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monociclos-aprender-circo-amazon",
+    "mejores-tablas-rola-bola-y-slacklines-equilibrio",
+    "qu-ax-luxus-20-monociclo",
+    "gibbon-classicline-15m-slackline"
+  ]
+}

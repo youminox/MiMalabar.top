@@ -1,0 +1,308 @@
+{
+  "id": 187,
+  "slug": "kits-luces-led-universales-para-diabolos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Kits de Luces LED para Diábolos: Compatibilidad y Modelos",
+  "metaDescription": "Convierte tu diábolo en un espectáculo nocturno: compatibilidad de kits LED de Juggle Dream, Henrys y Sundia, peso añadido y autonomía real.",
+  "primaryKeyword": "kit luces led para diabolo",
+  "secondaryKeywords": [
+    "luces led diabolo henrys sundia",
+    "diabolo luminoso noche",
+    "kit led recargable diabolo"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: kit luces led para diabolo.",
+  "amazonBrandsModels": [
+    "Juggle Dream LED Diabolo Kit",
+    "Henrys LED Diabolo Kit",
+    "Sundia LED Kit"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo Nocturno / Flow Arts LED",
+    "weight": "16 – 34 g por pareja de módulos",
+    "dimensions": "Adaptables a copas estándar (100–135 mm)",
+    "material": "Policarbonato transparente + placas PCB + LEDs SMD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "12 min de lectura",
+  "wordCount": 2470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transformar un diábolo convencional en un modelo nocturno, necesitas copas translúcidas y un kit compatible con la rosca de tu eje. El Sundia LED Kit es la referencia absoluta si buscas ligereza extrema (18 g) y carga por USB, mientras que el Juggle Dream LED Diabolo Kit ofrece la mejor compatibilidad universal con ejes de 6 mm y 8 mm a un precio muy contenido.",
+  "comparisonTable": {
+    "caption": "Comparativa de kits de luces LED para diábolos disponibles en Amazon.",
+    "headers": [
+      "Modelo de Kit LED",
+      "Alimentación y autonomía",
+      "Peso añadido (par)",
+      "Compatibilidad de diábolos"
+    ],
+    "rows": [
+      [
+        "Juggle Dream LED Diabolo Kit",
+        "Pilas LR44/CR2032 (10–15 h)",
+        "26 g el par",
+        "Juggle Dream Hurricane, Cyclone, Circus (eje 6/8 mm)"
+      ],
+      [
+        "Henrys LED Diabolo Kit",
+        "Pilas botón integradas (12 h)",
+        "30 g el par",
+        "Henrys Circus, Vision, Jazz (rosca Henrys)"
+      ],
+      [
+        "Sundia LED Kit",
+        "Batería Li-Po recargable USB (4–6 h)",
+        "18 g el par",
+        "Sundia Shining, Fly, Nimble, Evo"
+      ],
+      [
+        "Play LED Kit Universal",
+        "Batería recargable / pilas según v.",
+        "24 g el par",
+        "Play Hopper, Quasar y diábolos eje estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream LED Diabolo Kit",
+      "badge": "Mejor Compatibilidad-Precio",
+      "bestFor": "Diábolos Juggle Dream (Cyclone, Hurricane) y usuarios que buscan montaje sencillo",
+      "weightSpec": "26 g (el par completo con pilas)",
+      "sizeSpec": "Diámetro compacto para ejes estándar M4/M5",
+      "materialSpec": "Carcasa de policarbonato transparente con diodos RGB de alto brillo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": [
+        "Se instala directamente en el extremo del eje sustituyendo las tuercas exteriores",
+        "Incluye juego de adaptadores para compatibilidad con distintos pasos de rosca",
+        "Efectos de cambio de color automático (fade) y parpadeo estroboscópico",
+        "Funciona con pilas estándar económicas fáciles de encontrar en cualquier tienda"
+      ],
+      "pros": [
+        "Precio muy accesible para convertir un diábolo translúcido en pocos minutos",
+        "Estabilidad de giro excelente al centrar el peso justo en el eje de rotación",
+        "Resistencia notable frente a caídas habituales sobre césped o tarima"
+      ],
+      "cons": [
+        "No es recargable por USB; requiere cambiar pilas de botón periódicamente",
+        "Brilla con mucha más intensidad si las copas del diábolo son claras o semitransparentes"
+      ],
+      "analysis": "El Juggle Dream LED Diabolo Kit es la puerta de entrada más práctica para iluminar tu diábolo actual sin comprar un aparato nuevo completo. Su diseño en forma de disco compacto se enrosca o fija en los dos extremos del eje, justo dentro de la cavidad de la copa, proyectando el haz luminoso hacia las paredes del diábolo. Al añadir únicamente 26 gramos repartidos de forma simétrica en el centro de rotación, apenas altera la inercia original del diábolo y no genera vibraciones molestas incluso a altas revoluciones. Funciona de maravilla en modelos translúcidos como el Cyclone Quartz o el Hurricane, aunque también ilumina con elegancia diábolos blancos de otros fabricantes compatibles con tornillería estándar. Si haces sesiones esporádicas por la noche, su sistema de pilas evita que la batería se degrade por falta de uso.",
+      "queryES": "Juggle Dream LED Diabolo Kit",
+      "queryUS": "Juggle Dream LED Diabolo Kit"
+    },
+    {
+      "name": "Henrys LED Diabolo Kit",
+      "badge": "Calidad Alemana Robusta",
+      "bestFor": "Propietarios de Henrys Circus o Vision que actúan en calle y buscan máxima fiabilidad",
+      "weightSpec": "30 g (el par)",
+      "sizeSpec": "Tuerca integrada específica para ejes Henrys",
+      "materialSpec": "Carcasa sellada de policarbonato reforzado + circuito anti-impactos",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Ajuste milimétrico en la rosca original de los diábolos Henrys Circus, Vision y Jazz",
+        "Interruptor giratorio protegido contra encendidos accidentales durante grinds o caídas",
+        "Iluminación uniforme en 360 grados con excelente dispersión interna",
+        "Construcción robusta preparada para lanzamientos altos (high tosses)"
+      ],
+      "pros": [
+        "Encaje perfecto sin holguras ni necesidad de arandelas improvisadas en diábolos Henrys",
+        "Soporta aterrizajes duros mucho mejor que los kits genéricos de plástico fino",
+        "Mantiene la velocidad de giro sin crear rozamientos internos"
+      ],
+      "cons": [
+        "Incompatibilidad directa con ejes de otras marcas que usen roscas métricas distintas",
+        "Peso levemente superior al de los módulos recargables de Sundia"
+      ],
+      "analysis": "Quienes utilizan un Henrys Circus o Vision saben que su tornillería y sus copas tienen tolerancias muy específicas que rechazan los accesorios universales mal ajustados. El Henrys LED Diabolo Kit resuelve ese problema de raíz integrando la tuerca de fijación directamente en el cuerpo del módulo luminoso. Al apretarlo contra el hub, queda completamente solidario con el eje y resiste los impactos más severos cuando fallas una captura tras un lanzamiento a diez metros de altura. La electrónica está encapsulada para evitar que la fuerza centrífuga desconecte las pilas en plena aceleración, un fallo clásico en luces baratas. Es una inversión algo mayor, pero imprescindible si tu diábolo principal pertenece al catálogo alemán de Henrys.",
+      "queryES": "Henrys LED Diabolo Kit luces",
+      "queryUS": "Henrys LED Diabolo Kit"
+    },
+    {
+      "name": "Sundia LED Kit",
+      "badge": "Ganador Pro Recargable",
+      "bestFor": "Diabolistas técnicos, espectáculos frecuentes, multi-diábolo (2 y 3 diábolos) y vértax",
+      "weightSpec": "18 g (el par)",
+      "sizeSpec": "Perfil ultradelgado para ejes Sundia",
+      "materialSpec": "Policarbonato óptico ligero + batería Li-Po recargable por USB",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "34–45 € / USD",
+      "keySpecs": [
+        "Recargable mediante cable USB dual incluido (carga ambos lados a la vez)",
+        "Solo 18 gramos el par: impacto mínimo en la dinámica de 2 y 3 diábolos",
+        "Diodos LED de altísima potencia que iluminan incluso copas de color intenso",
+        "Sistema de bloqueo rápido sin necesidad de herramientas para cargar"
+      ],
+      "pros": [
+        "Ahorro enorme a medio plazo al olvidarte para siempre de comprar pilas de botón",
+        "Potencia lumínica superior, visible a gran distancia en escenarios abiertos",
+        "El perfil más ligero y equilibrado del mercado actual"
+      ],
+      "cons": [
+        "Diseñado específicamente para el ecosistema Sundia (Shining, Fly, Nimble, Evo)",
+        "Autonomía por carga de 4 a 6 horas que exige recordar cargar antes del bolo"
+      ],
+      "analysis": "Sundia domina el circuito competitivo internacional de diábolo, y su kit de iluminación LED mantiene exactamente el mismo nivel de exigencia técnica. Al sustituir las pesadas pilas alcalinas por microbaterías de polímero de litio recargables por USB, el conjunto completo pesa apenas 18 gramos. Esa ligereza resulta crítica cuando haces vértax (excalibur) o malabares con dos y tres diábolos a la vez, donde cualquier gramo extra en los extremos altera el ritmo de lanzamiento. Además, su flujo luminoso es claramente superior al de los kits de pilas convencionales, logrando que el diábolo brille con fuerza incluso en plazas con farolas cercanas. Si entrenas con diábolos Sundia y sales de noche con frecuencia, es la mejor opción disponible.",
+      "queryES": "Sundia LED Kit diabolo recargable",
+      "queryUS": "Sundia LED Diabolo Light Kit USB"
+    },
+    {
+      "name": "Play LED Kit Universal",
+      "badge": "Alternativa Versátil",
+      "bestFor": "Usuarios de diábolos Play y modelos genéricos translúcidos de eje estándar",
+      "weightSpec": "24 g (el par)",
+      "sizeSpec": "Diseño cónico compacto para copas medianas/grandes",
+      "materialSpec": "Policarbonato resistente + LEDs multicolor de bajo consumo",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Compatible con diábolos Play (Hopper, Quasar) y gran parte de modelos con eje estándar",
+        "Dispersión radial diseñada para iluminar el borde exterior de la copa",
+        "Encendido sencillo mediante botón o giro de tapa según lote",
+        "Buena estanqueidad frente a humedad nocturna en césped"
+      ],
+      "pros": [
+        "Ilumina muy bien la zona del aro exterior facilitando la lectura del ángulo de giro",
+        "Construcción limpia sin aristas que puedan dañar los dedos en trucos de finger grind",
+        "Precio equilibrado para equipar uno o varios diábolos"
+      ],
+      "cons": [
+        "En diábolos muy pequeños de menos de 100 mm puede quedar justo para meter el dedo",
+        "Menor variedad de modos programables que los kits recargables de gama alta"
+      ],
+      "analysis": "El Play LED Kit Universal completa el abanico de opciones ofreciendo una dispersión de luz muy inteligente: en lugar de proyectar todo el brillo hacia el fondo del eje, dirige parte del haz hacia las paredes laterales de la copa. Esto permite distinguir de inmediato la inclinación del diábolo en la oscuridad, evitando que pierdas el plano de giro durante trucos rápidos de látigo o aceleraciones solares. Con 24 gramos de peso total, se mantiene dentro de un margen muy cómodo y se adapta con facilidad a diábolos de tamaño medio y grande de marcas europeas.",
+      "queryES": "Play kit luces LED diabolo",
+      "queryUS": "Play LED Diabolo Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-copas-translucidas-y-ejes",
+      "heading": "Compatibilidad: por qué no todos los kits sirven para cualquier diábolo.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir un kit LED al carrito, debes revisar dos características físicas de tu diábolo actual: la opacidad de las copas y el diámetro de la rosca del eje. El error más frecuente es comprar luces para un diábolo de goma opaca negra o azul oscuro; aunque instales el LED más potente del mercado, la luz quedará atrapada en el centro y apenas se verá un pequeño punto en el fondo de la copa.",
+        "Para que todo el diábolo brille como una esfera luminosa, las copas deben ser blancas translúcidas, transparentes o de colores neón semitransparentes (como los modelos Quartz de Juggle Dream o los Vision de Henrys). En segundo lugar, verifica la marca de tu diábolo: Henrys utiliza pasos de rosca y tuercas propias, mientras que Sundia emplea un anclaje específico en sus ejes de aluminio."
+      ],
+      "bullets": [
+        "Copas opacas de color sólido: la luz no atraviesa el plástico y solo ilumina el interior.",
+        "Copas translúcidas o cristal: difunden la luz de forma uniforme hasta el aro exterior.",
+        "Comprueba si tu eje usa tuerca M4/M5 estándar o tornillería propietaria antes de comprar."
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Si tu diábolo es translúcido de color blanco o cristal, los kits LED multicolor crean un efecto arcoíris limpio; si tus copas ya son de color (por ejemplo, verde o rojo), un LED blanco puro suele dar más luminosidad que un LED RGB."
+      }
+    },
+    {
+      "id": "peso-anadido-y-equilibrio-en-eje",
+      "heading": "Cómo afecta el peso añadido de las luces al comportamiento del diábolo.",
+      "level": 2,
+      "paragraphs": [
+        "En un diábolo, la distribución de masas lo es todo. El peso en los bordes exteriores de las copas aporta estabilidad y mantiene el giro durante más tiempo, mientras que el peso concentrado cerca del eje influye menos en la inercia rotacional pero sí suma gramos totales que debes impulsar con la cuerda. Los kits LED modernos oscilan entre 18 y 30 gramos en total (9 a 15 gramos por lado).",
+        "Esa variación equivale aproximadamente a un 7–12% del peso de un diábolo estándar de 250 gramos. En sesiones de un solo diábolo con rodamiento, apenas notarás diferencia salvo una sensación levemente más sólida al atraparlo en el palo. Sin embargo, si practicas con dos diábolos simultáneos o haces lanzamientos muy altos con un diábolo ultraligero, los 12 gramos de diferencia entre un Sundia recargable y un kit de pilas sí se perciben en los hombros."
+      ],
+      "table": {
+        "caption": "Impacto del peso del kit LED según la disciplina de diábolo.",
+        "headers": [
+          "Modalidad",
+          "Peso ideal del kit (par)",
+          "Efecto práctico percibido"
+        ],
+        "rows": [
+          [
+            "1 diábolo (iniciación / intermedio)",
+            "24 – 30 g",
+            "Prácticamente imperceptible; mejora ligeramente la estabilidad"
+          ],
+          [
+            "Lanzamientos altos y látigos",
+            "18 – 26 g",
+            "Requiere buen apriete para evitar vibraciones en la recepción"
+          ],
+          [
+            "2 o 3 diábolos / Vértax",
+            "16 – 20 g",
+            "Imprescindible usar kits ultraligeros (ej. Sundia USB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pilas-de-boton-vs-bateria-recargable-usb",
+      "heading": "Pilas de botón frente a batería recargable USB: qué compensa más.",
+      "level": 2,
+      "paragraphs": [
+        "Los kits económicos de Juggle Dream y Henrys recurren a pilas de botón (habitualmente LR44 o CR2032) porque reducen el coste inicial y permiten sustituir la energía en dos minutos en mitad de un festival. Si solo sacas el diábolo nocturno una o dos veces al mes, las pilas son muy prácticas porque conservan su carga durante años en el cajón sin estropearse.",
+        "En cambio, si entrenas varias noches por semana o actúas de forma profesional, el gasto en pilas desechables acaba superando el precio del propio kit en pocos meses. Los módulos con batería Li-Po recargable por USB (como el Sundia LED Kit) ofrecen mayor potencia lumínica constante —no se atenúan progresivamente como las pilas alcalinas— y se recargan con cualquier powerbank antes de salir a escena."
+      ],
+      "bullets": [
+        "Pilas de botón: mejor para uso esporádico, repuestos inmediatos, menor brillo al final del ciclo.",
+        "Batería USB: mejor para uso frecuente, brillo máximo estable y menor peso total."
+      ]
+    },
+    {
+      "id": "instalacion-y-proteccion-contra-vibraciones",
+      "heading": "Instalación correcta y trucos para evitar vibraciones y falsos contactos.",
+      "level": 2,
+      "paragraphs": [
+        "Un diábolo gira a miles de revoluciones por minuto, generando una fuerza centrífuga considerable sobre cualquier pieza alojada en su eje. Si instalas un kit LED con una arandela mal centrada o sin apretar lo suficiente el tornillo de fijación, el diábolo empezará a vibrar en la cuerda como una rueda desequilibrada y perderá velocidad en segundos.",
+        "Asegúrate de montar ambos lados de forma exactamente simétrica, respetando el orden de arandelas del fabricante. Antes de lanzar alto, haz girar el diábolo a baja altura y toca suavemente el centro con la punta de un palo para confirmar que no hay oscilaciones laterales. Si usas un modelo con pilas apiladas, coloca un pequeño trozo de cinta aislante rodeando la pila dentro del compartimento para que los golpes contra el suelo no abran el circuito ni apaguen la luz."
+      ]
+    },
+    {
+      "id": "palos-y-cuerda-para-completar-equipo-nocturno",
+      "heading": "Cómo combinar el kit LED con palos y cuerda para visibilidad total.",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve tener un diábolo brillante si pierdes de vista los palos y la cuerda en la oscuridad. Al iluminar el diábolo desde dentro, los modelos con LED potentes proyectan un halo suficiente para ver los primeros centímetros de cuerda junto al eje, pero los extremos de las baquetas siguen quedando en penumbra en trucos de suelta (suicide o genocides).",
+        "La solución más económica y efectiva consiste en utilizar cuerda de diábolo de color blanco o amarillo flúor (que refleja la luz emitida por el propio diábolo) y añadir un par de tiras de cinta reflectante o un poco de pintura UV en las puntas de tus palos de aluminio o fibra de vidrio. Así mantendrás el control absoluto del plano de giro sin gastar más dinero en palos electrónicos."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Evita usar palos de madera natural oscura por la noche; unos palos de fibra de vidrio blancos o de carbono con puños claros te ayudarán a localizar las puntas al vuelo en décimas de segundo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para comprar el kit LED adecuado para tu diábolo.",
+    "paragraphs": [
+      "El primer paso obligatorio antes de comprar es identificar la marca y el modelo exacto de tu diábolo. Si tienes un Sundia, ve directo al Sundia LED Kit recargable por USB: es el más ligero, el más brillante y encaja a la perfección. Si utilizas un Henrys Circus, Vision o Jazz, elige el Henrys LED Diabolo Kit original para evitar problemas de rosca y vibraciones. Y si tu diábolo es Juggle Dream, Play o un modelo estándar con copas translúcidas y eje roscado convencional, el Juggle Dream LED Kit ofrece la mejor relación calidad-precio.",
+      "Si todavía tienes un diábolo con copas completamente opacas de goma negra o azul marino, ten en cuenta que ningún kit interno lucirá bien en él. En ese caso, te resultará mucho más rentable y vistoso adquirir directamente un diábolo completo con copas translúcidas diseñado para iluminación o comprar las copas de repuesto semitransparentes junto con el kit de luces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un kit LED en un diábolo de copas opacas?",
+      "answer": "Técnicamente puedes montarlo en el eje si la rosca coincide, pero el efecto visual será muy pobre porque la goma opaca bloquea la luz. Solo verás un pequeño resplandor en el centro al mirar el diábolo de frente. Para que el diábolo brille entero de noche, necesitas copas transparentes o translúcidas."
+    },
+    {
+      "question": "¿Los kits LED reducen el tiempo de giro de un diábolo con rodamiento?",
+      "answer": "No si están bien instalados. El kit se fija al eje externo o a las tuercas de las copas sin tocar las pistas internas del rodamiento. Al añadir entre 18 y 30 gramos en el centro, la pérdida de tiempo de giro es mínima y prácticamente imperceptible en el uso diario."
+    },
+    {
+      "question": "¿Qué pilas usan los kits LED no recargables?",
+      "answer": "Dependiendo de la versión y del fabricante, la mayoría de kits no recargables utilizan pilas de botón estándar tipo LR44 (AG13) o CR2032 de 3V. Conviene comprar un blíster económico de repuesto en Amazon para tener siempre recambio antes de una actuación o festival."
+    },
+    {
+      "question": "¿Resisten los kits LED las caídas sobre asfalto o cemento?",
+      "answer": "Los kits de marcas reconocidas como Henrys, Sundia y Juggle Dream están protegidos dentro de la concavidad de la copa, por lo que en la mayoría de caídas es el borde de goma de la copa quien absorbe el golpe. No obstante, un impacto directo de canto sobre una piedra puede dañar la carcasa si cae en ángulo plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

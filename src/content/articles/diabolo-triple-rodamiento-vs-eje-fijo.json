@@ -1,0 +1,256 @@
+{
+  "id": 267,
+  "slug": "diabolo-triple-rodamiento-vs-eje-fijo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "diabolos",
+  "title": "Diábolo de Triple Rodamiento vs Eje Fijo: Comparativa de Compra",
+  "metaDescription": "Diferencias comerciales y prácticas entre diábolo con rodamientos y eje fijo: velocidad de aprendizaje, ascensor, mantenimiento y mejores modelos.",
+  "primaryKeyword": "diabolo triple rodamiento vs eje fijo",
+  "secondaryKeywords": [
+    "eje libre vs eje fijo cual comprar",
+    "diabolo bearing ventajas contras",
+    "henrys circus vs quartz"
+  ],
+  "searchIntentSummary": "Comparativa directa cara a cara para decisión de compra: diabolo triple rodamiento vs eje fijo.",
+  "amazonBrandsModels": [
+    "Juggle Dream Cyclone Quartz V2",
+    "Henrys Circus",
+    "Juggle Dream Jester"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "230–275 g",
+    "dimensions": "105–130 mm copa",
+    "material": "TPE translúcido / Caucho elástico + eje acero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1773,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige un diábolo de triple rodamiento (como el Juggle Dream Cyclone Quartz V2) si quieres que gire hasta diez veces más tiempo, aprender trucos de cuerda larga como el ascensor o el látigo en días y reducir la fatiga en brazos. Elige un diábolo de eje fijo (como el Henrys Circus) si buscas máxima durabilidad sin mantenimiento, hacer múltiples diábolos en una cuerda o controlar trucos clásicos de equilibrio vertical.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Diábolo de triple rodamiento vs Diábolo de eje fijo.",
+    "headers": [
+      "Criterio",
+      "Triple Rodamiento (Free-Bearing)",
+      "Eje Fijo (Fixed-Axle)",
+      "Mejor opción según uso"
+    ],
+    "rows": [
+      [
+        "Tiempo de giro libre",
+        "Muy alto (hasta 2–4 min)",
+        "Moderado (30–60 seg)",
+        "Triple rodamiento"
+      ],
+      [
+        "Mantenimiento",
+        "Limpiar polvo/pelos del rodamiento",
+        "Prácticamente cero",
+        "Eje fijo"
+      ],
+      [
+        "Velocidad de aprendizaje",
+        "Muy rápida desde el día 1",
+        "Requiere acelerar más a menudo",
+        "Triple rodamiento"
+      ],
+      [
+        "Multi-diábolo (2 o 3)",
+        "Posible, pero menos control de ritmo",
+        "Estándar profesional clásico",
+        "Eje fijo"
+      ],
+      [
+        "Trucos verticales (Excalibur)",
+        "Limitado por el sentido de giro único",
+        "Total libertad en ambos sentidos",
+        "Eje fijo"
+      ],
+      [
+        "Modelo de referencia",
+        "Juggle Dream Cyclone Quartz V2",
+        "Henrys Circus / Juggle Dream Jester",
+        "Según disciplina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Cyclone Quartz V2",
+      "badge": "Rey del Triple Rodamiento",
+      "bestFor": "Principiantes con ganas de avanzar rápido e intermedios de 1 diábolo",
+      "weightSpec": "232 g",
+      "sizeSpec": "105 mm diámetro × 125 mm ancho",
+      "materialSpec": "Copas de TPE translúcido semi-blando + triple rodamiento unidireccional",
+      "levelSpec": "Iniciación a Avanzado",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Eje ancho de triple rodamiento sellado de alta velocidad",
+        "Copas translúcidas resistentes con posibilidad de kit LED",
+        "Eje con ranura profunda para facilitar grinds sobre el palo",
+        "Incluye baquetas de aluminio o fibra según pack"
+      ],
+      "pros": [
+        "Mantiene una velocidad de giro altísima sin apenas esfuerzo",
+        "Permite encadenar 4 o 5 trucos complejos antes de volver a acelerar",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Solo permite acelerar en una dirección (embrague unidireccional)",
+        "Las copas de 105 mm son algo más pequeñas que las de un diábolo grande de escenario"
+      ],
+      "analysis": "El Juggle Dream Cyclone Quartz V2 es el referente absoluto en diábolos de triple rodamiento por debajo de los cuarenta y cinco euros. Su sistema de embrague libre hace que, una vez acelerado, el eje gire independiente de la fricción de la cuerda cuando esta está quieta. En la práctica, eso significa que un principiante consigue la velocidad necesaria para clavar el ascensor, el sol o el nudo mágico en su primera semana sin que el diábolo se frene a mitad del truco. Sus copas de TPE semi-rígido absorben bien las caídas desde cuatro metros de altura, y el eje ancho facilita muchísimo apoyar el diábolo sobre una baqueta (finger grind o stick grind) durante varios segundos.",
+      "queryES": "Juggle Dream Cyclone Quartz V2 diabolo",
+      "queryUS": "Juggle Dream Cyclone Quartz V2 diabolo"
+    },
+    {
+      "name": "Henrys Circus",
+      "badge": "Referente Histórico de Eje Fijo",
+      "bestFor": "Malabaristas clásicos, multi-diábolo y escuelas de circo",
+      "weightSpec": "270 g",
+      "sizeSpec": "130 mm diámetro × 140 mm ancho",
+      "materialSpec": "Copas de caucho elástico flexible + eje fijo de aluminio/acero",
+      "levelSpec": "Iniciación a Profesional",
+      "priceRange": "38–50 € / USD",
+      "keySpecs": [
+        "Gran tamaño (130 mm) con enorme estabilidad giroscópica",
+        "Copas casi indestructibles que recuperan su forma tras pisotones",
+        "Eje fijo de aluminio compatible con kits de rodamiento opcionales",
+        "Equilibrio perfecto para 2 y 3 diábolos simultáneos"
+      ],
+      "pros": [
+        "Durabilidad legendaria durante décadas sin piezas móviles que fallen",
+        "Estabilidad superior al hacer lanzamientos altos al aire",
+        "Permite trucos de giro inverso y verticalidad (Excalibur)"
+      ],
+      "cons": [
+        "Exige acelerar constantemente con la cuerda porque la fricción lo frena antes",
+        "Sus 270 g pueden cansar a niños menores de 9 años"
+      ],
+      "analysis": "El Henrys Circus lleva décadas siendo el estándar de oro entre los diábolos de eje fijo. Con 130 milímetros de diámetro y 270 gramos, ofrece una presencia escénica imponente y una estabilidad giroscópica que no tienen los modelos pequeños. Al carecer de rodamientos internos, la cuerda roza directamente contra el eje metálico: esto te obliga a mantener una técnica limpia de aceleración y alineación, pero a cambio te regala un control total sobre la velocidad de descenso, el rebote en la cuerda y la posibilidad de invertir el sentido de giro en trucos verticales. Si buscas un diábolo que sobreviva a diez años de caídas sobre hormigón sin abrir un tornillo, es difícil superarlo.",
+      "queryES": "Henrys Circus diabolo",
+      "queryUS": "Henrys Circus diabolo"
+    },
+    {
+      "name": "Juggle Dream Jester",
+      "badge": "Mejor Eje Fijo Económico",
+      "bestFor": "Niños, colegios y primer contacto barato con eje fijo",
+      "weightSpec": "225 g",
+      "sizeSpec": "100 mm diámetro × 115 mm ancho",
+      "materialSpec": "Copas de plástico flexible ligero + eje fijo metálico",
+      "levelSpec": "Iniciación",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Tamaño mediano ligero para muñecas jóvenes",
+        "Eje fijo sencillo libre de averías",
+        "Precio muy económico para empezar"
+      ],
+      "pros": [
+        "Muy manejable para niños de 6 a 11 años",
+        "Coste bajo sin renunciar a un equilibrio decente"
+      ],
+      "cons": [
+        "Menor tiempo de giro que el Cyclone Quartz V2",
+        "Menos estable en lanzamientos altos que el Henrys Circus"
+      ],
+      "analysis": "Para quienes quieren empezar con eje fijo sin llegar al peso ni al precio del Henrys Circus, el Juggle Dream Jester es la opción más equilibrada de iniciación. Sus 225 gramos y tamaño contenido permiten que los más pequeños lo aceleren con comodidad, aunque requiere renovar el impulso con más frecuencia que cualquier modelo con rodamiento.",
+      "queryES": "Juggle Dream Jester diabolo",
+      "queryUS": "Juggle Dream Jester diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-triple-rodamiento-vs-eje-fijo",
+      "heading": "Cómo funciona el triple rodamiento frente al eje fijo.",
+      "level": 2,
+      "paragraphs": [
+        "En un diábolo de eje fijo tradicional, las dos copas están atornilladas rígidamente a un cilindro metálico central. Cuando envuelves el eje con la cuerda para hacer un truco como el ascensor o el trapecio, la cuerda roza directamente contra el metal que gira, actuando como un freno constante que consume velocidad en pocos segundos.",
+        "Un diábolo de triple rodamiento incorpora un embrague unidireccional dentro del eje. En una dirección (normalmente acelerando con la mano derecha hacia arriba) el rodamiento se bloquea y transmite toda tu fuerza a las copas; cuando dejas de acelerar o envuelves la cuerda para hacer un truco, el eje gira libre sobre bolas de acero reduciendo la fricción casi a cero."
+      ]
+    },
+    {
+      "id": "velocidad-aprendizaje-y-trucos",
+      "heading": "Velocidad de aprendizaje y trucos compatibles.",
+      "level": 2,
+      "paragraphs": [
+        "La curva de aprendizaje cambia por completo entre ambos sistemas. Con un triple rodamiento como el Cyclone Quartz V2, el diábolo conserva el giro durante minutos tras una buena serie de látigos de aceleración. Eso permite al principiante concentrarse en la coreografía del truco (por ejemplo, encadenar sol, látigo y grinder sobre la baqueta) sin sufrir porque el diábolo pierda equilibrio y se tumbe.",
+        "Sin embargo, el eje libre impone un par de límites técnicos importantes. Al girar solo en un sentido, no puedes frenar el diábolo en seco enroscando la cuerda en dirección contraria, ni ejecutar ciertos trucos de diábolo vertical (Excalibur) con la misma precisión que ofrece un eje fijo. Por eso muchos malabaristas de circo clásico mantienen ambos tipos en su mochila."
+      ],
+      "bullets": [
+        "Gana el triple rodamiento en: grinds largos, ascensor, nudos complejos y sesiones relajadas con un solo diábolo.",
+        "Gana el eje fijo en: 2 o 3 diábolos simultáneos, lanzamientos de vértigo y control milimétrico de la tensión de cuerda."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-ruido",
+      "heading": "Mantenimiento, arena y ruido al girar.",
+      "level": 2,
+      "paragraphs": [
+        "El eje fijo es un tanque mecánico: no tiene bolas internas ni pistas que puedan obstruirse. Si cae en la arena de la playa o en un charco, lo limpias con un trapo húmedo, cambias la cuerda cuando se deshilache y sigue rodando igual que el primer día.",
+        "El triple rodamiento requiere algo más de mimo en exteriores. Si entra polvo fino o pelos de hierba seca en el eje, el rodamiento empieza a sonar áspero y pierde fluidez, obligando a desmontar el tornillo central y limpiar la pieza con aire comprimido o alcohol isopropílico (nunca aceites densos que atraen más suciedad). Además, a altas revoluciones produce un zumbido característico más audible que el silencio de un eje fijo."
+      ],
+      "callout": {
+        "label": "Cuidado con el aceite",
+        "text": "Nunca eches aceite multiusos ni grasa espesa dentro de un diábolo de rodamientos; atrapará el polvo de la cuerda y frenará el giro en cuestión de días."
+      }
+    },
+    {
+      "id": "baquetas-y-cuerda-recomendadas",
+      "heading": "Qué baquetas y cuerda acompañan mejor a cada sistema.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si eliges rodamientos como eje fijo, la calidad de las baquetas y la cuerda influye tanto como el propio diábolo. Evita los palos de madera fina sin peso que suelen venir en kits de juguetería porque flexionan y rompen al hacer látigos. Para el Cyclone Quartz V2, unas baquetas de aluminio o fibra de vidrio de unos 32 cm permiten hacer grinds suaves sin arañar el eje.",
+        "En cuanto a la cuerda, el poliéster trenzado de 1,3 a 1,5 mm ofrece el mejor compromiso entre agarre para acelerar y deslizamiento para hacer nudos. Cambia el tramo en cuanto veas que las fibras se pelan: una cuerda gastada reduce a la mitad la eficiencia de aceleración en un eje fijo."
+      ]
+    },
+    {
+      "id": "veredicto-que-diabolo-comprar",
+      "heading": "Veredicto: ¿Triple rodamiento o eje fijo?",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a practicar con un único diábolo, buscas diversión inmediata desde el primer fin de semana y te ilusionan los trucos modernos de cuerda enredada y grinds largos, compra un triple rodamiento como el Juggle Dream Cyclone Quartz V2. Es el sistema que menos frustración genera y el más agradecido para aprender por tu cuenta viendo tutoriales.",
+        "Si por el contrario sueñas con lanzar dos o tres diábolos a la vez, trabajas en escuelas de circo donde el material se presta a decenas de manos sobre patios de cemento, o buscas un compañero indestructible para toda la vida, el eje fijo del Henrys Circus sigue siendo imbatible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: tamaño de copa y peso antes de elegir.",
+    "paragraphs": [
+      "Más allá del tipo de eje, fíjate siempre en el diámetro de las copas. Los diábolos medianos de 100 a 105 mm (como Cyclone Quartz V2 o Jester) son ágiles, ligeros y cómodos para niños o sesiones rápidas en parques. Los modelos grandes de 125 a 130 mm (como Henrys Circus) pesan entre 260 y 280 gramos, ofrecen un equilibrio mucho más estable en lanzamientos altos y se ven mejor a distancia, aunque exigen algo más de brazo al principio.",
+      "Comprueba también que las copas sean de caucho elástico o TPE semi-blando y nunca de plástico rígido quebradizo. Un diábolo bueno debe ceder ligeramente si lo aprietas con ambas manos y recuperar su forma circular al soltarlo; de lo contrario, se agrietará en la tercera caída sobre baldosa o asfalto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es hacer trampa usar un diábolo de triple rodamiento?",
+      "answer": "En absoluto. Es una evolución técnica legítima que abrió la puerta a toda una rama moderna de trucos de cuerda larga y grinds prolongados. Simplemente responde a objetivos distintos que el eje fijo tradicional, y muchos profesionales dominan ambos."
+    },
+    {
+      "question": "¿Cuánto dura un rodamiento antes de tener que cambiarlo?",
+      "answer": "Con un uso normal en parques limpios o interiores, un triple rodamiento de calidad dura varios años sin pérdida apreciable de rendimiento. Si se usa mucho en tierra o arena sin limpiar, puede requerir limpieza interna o sustitución del cartucho al cabo de uno o dos años."
+    },
+    {
+      "question": "¿Por qué mi diábolo de triple rodamiento no gira si lo acelero al revés?",
+      "answer": "Porque lleva un embrague unidireccional diseñado para enganchar en un solo sentido. Si eres zurdo o te resulta más cómodo acelerar hacia el otro lado, basta con darle la vuelta al diábolo (girándolo 180 grados sobre la cuerda) para que las flechas o marcas de sentido queden orientadas a tu mano dominante."
+    },
+    {
+      "question": "¿Puedo convertir un Henrys Circus de eje fijo en rodamiento?",
+      "answer": "Sí, Henrys vende kits de conversión de eje con rodamiento (free-hub) compatibles con el Circus, aunque el coste del kit más el diábolo supera al de comprar directamente un diábolo diseñado de fábrica con triple rodamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

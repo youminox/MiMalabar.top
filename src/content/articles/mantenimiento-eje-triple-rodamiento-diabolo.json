@@ -1,0 +1,197 @@
+{
+  "id": 154,
+  "slug": "mantenimiento-eje-triple-rodamiento-diabolo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Mantenimiento del Triple Rodamiento del Diábolo: Limpieza Segura",
+  "metaDescription": "Por qué nunca debes aplicar aceite espeso o WD-40 al rodamiento de tu diábolo y cómo limpiarlo en seco si entra arena o polvo del parque.",
+  "primaryKeyword": "mantenimiento rodamientos diabolo",
+  "secondaryKeywords": [
+    "mantenimiento rodamientos diabolo",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre mantenimiento rodamientos diabolo.",
+  "amazonBrandsModels": [
+    "Juggle Dream Cyclone Quartz V2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo con eje de rodamiento",
+    "weight": "230–270 g",
+    "dimensions": "105–130 mm de diámetro",
+    "material": "Copas de TPE con eje de triple rodamiento unidireccional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca apliques aceite espeso, grasa sólida ni WD-40 tradicional al triple rodamiento de tu diábolo, porque atraen el polvo convirtiéndolo en pasta abrasiva y hacen patinar el embrague unidireccional. Si entra arena del parque, desmonta las copas con una llave fija de 10 mm o Allen según el modelo, sopla el eje con aire comprimido y limpia los rodamientos sellados en seco con un paño de microfibra o alcohol isopropílico sin sumergir el embrague.",
+  "comparisonTable": {
+    "caption": "Guía de productos aptos y prohibidos para el mantenimiento del eje de diábolo.",
+    "headers": [
+      "Producto / Método",
+      "Apto para triple rodamiento",
+      "Efecto sobre el mecanismo",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Aire comprimido y brocha seca",
+        "Sí (Óptimo)",
+        "Expulsa arena y pelusas sin alterar el embrague",
+        "Limpieza habitual tras sesiones en parque o playa"
+      ],
+      [
+        "Alcohol isopropílico en paño",
+        "Sí (Uso externo)",
+        "Elimina restos de cera de cuerda y grasa acumulada",
+        "Limpieza profunda del canal metálico y arandelas"
+      ],
+      [
+        "WD-40 multiusos clásico",
+        "No (Prohibido)",
+        "Disuelve el lubricante interno y hace patinar el eje",
+        "Evitar siempre sobre cualquier rodamiento de diábolo"
+      ],
+      [
+        "Aceite espeso o grasa de bici",
+        "No (Prohibido)",
+        "Frena el giro libre y pega la arena al metal",
+        "Destruye la inercia del giro rápido en pocas horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Cyclone Quartz V2",
+      "badge": "Triple Rodamiento Fiable",
+      "bestFor": "Diabolistas intermedios y avanzados que buscan máxima duración de giro y eje desmontable fácil de limpiar",
+      "weightSpec": "238 g",
+      "sizeSpec": "105 mm · Tamaño mediano",
+      "materialSpec": "Copas de TPE translúcido + eje triple rodamiento",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Sistema de triple rodamiento con embrague unidireccional suave",
+        "Copas de TPE flexibles muy resistentes a impactos en asfalto",
+        "Tuercas de acero accesibles para desmontaje rápido con llave",
+        "Eje ancho que facilita trucos de dedos y grinds en palos"
+      ],
+      "pros": [
+        "Mantiene velocidades altas de rotación con mínimo esfuerzo de aceleración",
+        "Desmontaje sencillo para retirar hilos o polvo sin herramientas especiales",
+        "Compatible con kits LED opcionales para práctica nocturna"
+      ],
+      "cons": [
+        "El diámetro de 105 mm resulta algo más pequeño que los modelos de 130 mm para viento fuerte",
+        "Requiere respetar siempre el sentido de giro indicado por la flecha del eje"
+      ],
+      "analysis": "El Juggle Dream Cyclone Quartz V2 incorpora uno de los conjuntos de triple rodamiento más equilibrados para practicar trucos largos sin tener que acelerar constantemente. Su arquitectura permite acceder a las tuercas laterales con una llave estándar si alguna vez necesitas retirar un trozo de cuerda enrollada o limpiar granos de arena tras entrenar en exteriores. Las copas de TPE translúcido amortiguan muy bien las caídas desde gran altura sin desalinear el eje central, siempre que evites engrasar el mecanismo y mantengas limpia la garganta metálica donde apoya el hilo.",
+      "queryES": "Juggle Dream Cyclone Quartz V2 diabolo",
+      "queryUS": "Juggle Dream Cyclone Quartz V2 diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-triple-rodamiento-y-su-embrague",
+      "heading": "Cómo funciona el triple rodamiento y su embrague unidireccional.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un diábolo de eje fijo, un modelo de triple rodamiento combina dos rodamientos de bolas laterales encargados de sostener el giro libre con un rodamiento central de agujas (embrague unidireccional). Este embrague bloquea el eje cuando tiras de la cuerda en el sentido correcto para acelerar, y se suelta al instante en sentido contrario para que el diábolo gire casi sin fricción sobre el hilo.",
+        "Comprender esta pieza explica por qué su mantenimiento es tan delicado. Los rodillos del embrague necesitan un nivel mínimo de fricción controlada para morder el eje metálico al acelerar. Si aplicas cualquier lubricante penetrante o grasa pesada, los rodillos patinan en vacío y el diábolo deja de ganar velocidad cuando tiras de los palos."
+      ],
+      "bullets": [
+        "Los rodamientos laterales vienen sellados de fábrica con su lubricación exacta de por vida.",
+        "El canal metálico exterior solo debe estar limpio y completamente seco para que la cuerda traccione.",
+        "El ruido metálico leve al girar en vacío es normal; el sonido arenoso indica suciedad externa."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si tu diábolo gira suave pero patina cuando intentas acelerarlo, es señal de que ha entrado grasa o humedad en el embrague central, no de falta de aceite."
+      }
+    },
+    {
+      "id": "por-que-el-wd40-y-el-aceite-espeso-arruinan-el-eje",
+      "heading": "Por qué el WD-40 y el aceite espeso arruinan el mecanismo.",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo cuando un rodamiento empieza a sonar rasposo consiste en rociarlo con WD-40 multiusos. Aunque durante los primeros cinco minutos parezca girar más suelto, ese producto actúa como disolvente: barre la grasa interna sellada de las bolas laterales y deja el metal desprotegido frente al desgaste y la oxidación.",
+        "En el extremo opuesto, añadir aceite de cadena de bicicleta, vaselina o grasa sólida frena drásticamente la velocidad de rotación por viscosidad. Además, cualquier residuo aceitoso que salga por los laterales del eje atrapará el polvo fino del suelo y la pelusa de la cuerda, formando una pasta negra que acaba bloqueando el giro libre en cuestión de días."
+      ],
+      "bullets": [
+        "No rocíes sprays multiusos directamente sobre el eje montado.",
+        "Evita aceites vegetales o domésticos que se oxidan y se vuelven pegajosos.",
+        "No sumerjas el eje completo en agua ni lo laves bajo el grifo para quitar barro."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-limpiar-arena-y-polvo-en-seco",
+      "heading": "Protocolo paso a paso para limpiar arena y polvo en seco.",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas en parque de tierra o playa y escuchas un chasquido arenoso al girar el diábolo con los dedos, detén la sesión para no rayar las pistas internas. Para limpiarlo de forma segura, sujeta el eje con firmeza y afloja la tuerca lateral con una llave fija del tamaño adecuado (habitualmente 10 mm o llave Allen de 4 mm en ejes con tornillo interior), recordando el orden exacto de cada arandela.",
+        "Una vez separadas las copas y los espaciadores cónicos, utiliza un bote de aire comprimido o una brocha seca de cerdas suaves para expulsar la arena atrapada entre las caras del rodamiento y las copas de TPE. Limpia la superficie exterior del eje con un paño de microfibra apenas humedecido en alcohol isopropílico para retirar restos oscuros de cuerda quemada por fricción, deja secar por completo diez minutos y vuelve a ensamblar."
+      ],
+      "bullets": [
+        "Fotografía el orden de las arandelas antes de desmontar por completo el eje.",
+        "Nunca aprietes en exceso la tuerca final al montar: comprimirías las copas contra los rodamientos laterales frenando el giro.",
+        "Comprueba con la mano que el eje gira libre en un sentido y bloquea limpio en el contrario antes de volver a la cuerda."
+      ]
+    },
+    {
+      "id": "cuidados-de-la-cuerda-y-prevencion-de-atascos",
+      "heading": "Cuidados de la cuerda y prevención de hilos enrollados.",
+      "level": 2,
+      "paragraphs": [
+        "La segunda causa más frecuente de avería en un triple rodamiento no es la arena, sino los microfilamentos de una cuerda desgastada que se cuelan por el hueco entre el eje y la copa. Con la velocidad de rotación, esos hilos se enrollan alrededor del separador hasta frenar el rodamiento como un freno de disco.",
+        "Sustituye tu cuerda de diábolo en cuanto notes que el trenzado se deshilacha o pierde su tacto firme, normalmente cada quince a veinte horas de práctica intensa. Asimismo, evita dejar caer el diábolo directamente sobre tierra suelta cuando termines un truco alto; usar una cuerda limpia y guardarlo en una bolsa cerrada alarga la vida útil del rodamiento durante años."
+      ],
+      "bullets": [
+        "Revisa el hueco lateral del eje cada semana con buena luz para detectar pelusas o fibras.",
+        "Retira cualquier hilo enrollado con unas pinzas finas antes de que entre hacia las bolas.",
+        "Cambia la cuerda a tiempo para evitar que la fricción excesiva caliente las copas."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-el-kit-de-rodamiento",
+      "heading": "Cuándo conviene reemplazar el conjunto del rodamiento.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un mantenimiento impecable, los rodamientos mecánicos tienen una vida útil limitada tras cientos de horas de impactos y aceleraciones. Sabrás que ha llegado el momento de cambiar el núcleo central si, tras una limpieza en seco completa, el eje sigue vibrando al girar en tu mano, hace un ruido metálico seco irregular o el embrague patina de forma intermitente al acelerar fuerte.",
+        "La gran ventaja de marcas consolidadas como Juggle Dream o Sundia es que venden kits de eje de repuesto completos por una fracción del precio de un diábolo nuevo. Cambiar el conjunto entero lleva menos de cinco minutos y devuelve al aparato exactamente el mismo rendimiento de fábrica."
+      ],
+      "callout": {
+        "label": "Tip de revisión rápida",
+        "text": "Gira el diábolo con la mano pegado a tu oído: un zumbido uniforme y continuo indica rodamiento sano; un clic rítmico por vuelta delata una bola picada que conviene sustituir."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar lubricante seco de teflón (PTFE) en el eje del diábolo?",
+      "answer": "En la mayoría de diábolos de triple rodamiento tampoco es recomendable aplicar PTFE líquido en spray porque puede filtrarse al embrague unidireccional central y hacerlo resbalar. Lo más seguro es mantener el conjunto limpio en seco con aire comprimido y dejar la lubricación sellada de fábrica intacta."
+    },
+    {
+      "question": "¿Por qué mi diábolo deja de girar rápido después de cambiar las copas o apretar el tornillo?",
+      "answer": "Es casi seguro que has apretado demasiado la tuerca central o invertido una de las arandelas espaciadoras. Si la copa presiona directamente contra el anillo exterior del rodamiento, lo frena al instante. Afloja un cuarto de vuelta hasta notar que el eje gira libre sin holgura lateral."
+    },
+    {
+      "question": "¿Con qué frecuencia debo desmontar el eje para limpiarlo?",
+      "answer": "Si practicas en interior o sobre césped limpio, basta con revisar el exterior cada dos o tres meses. Solo debes desmontarlo de inmediato si entrenas sobre tierra o arena y notas un sonido rasposo al girar el eje con los dedos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

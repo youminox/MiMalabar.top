@@ -1,0 +1,240 @@
+{
+  "id": 272,
+  "slug": "trucos-basicos-trickline-saltos-slackline",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equilibrio-circense",
+  "title": "Primeros Trucos en Slackline: Rebotes, Giros 180° y Butt Bounce",
+  "metaDescription": "Cómo pasar de caminar en línea recta a rebotar con control en una cinta dinámica de 50 mm con altura y tensión ajustadas.",
+  "primaryKeyword": "trucos basicos trickline slackline",
+  "secondaryKeywords": [
+    "trucos basicos trickline slackline",
+    "equilibrio circense guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre trucos basicos trickline slackline.",
+  "amazonBrandsModels": [
+    "Gibbon JibLine"
+  ],
+  "propSpecBadge": {
+    "discipline": "Trickline y Slackline",
+    "weight": "2,8–3,5 kg (kit completo)",
+    "dimensions": "50 mm ancho · 15 m largo",
+    "material": "Poliéster dinámico + carraca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1881,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar los primeros trucos de trickline necesitas una cinta dinámica de 50 mm de ancho montada entre 70 y 90 cm del suelo con tensión firme. Empieza dominando el rebote estático (bounce) flexionando rodillas sin despegar los pies, pasa al giro de 180 grados en un solo impulso y progresa al butt bounce cayendo con la cadera alineada sobre el eje central de la cinta.",
+  "comparisonTable": {
+    "caption": "Progresión técnica de los primeros trucos en trickline de 50 mm.",
+    "headers": [
+      "Truco",
+      "Altura recomendada",
+      "Tensión de cinta",
+      "Punto clave de equilibrio"
+    ],
+    "rows": [
+      [
+        "Rebote controlado (Bounce)",
+        "60–70 cm",
+        "Media-alta (flecha 25 cm)",
+        "Empuje vertical desde los tobillos sin inclinar el torso"
+      ],
+      [
+        "Salto y aterrizaje (Air Bounce)",
+        "70–85 cm",
+        "Alta (carraca doble o firme)",
+        "Mantener pies paralelos a 45° y mirada fija en el anclaje"
+      ],
+      [
+        "Giro 180° (180° Spin)",
+        "75–90 cm",
+        "Alta",
+        "Rotación de hombros antes del despegue y brazos recogidos"
+      ],
+      [
+        "Butt Bounce (rebote sentado)",
+        "85–100 cm",
+        "Alta con elasticidad dinámica",
+        "Contacto con isquiones centrados y espalda ligeramente curvada"
+      ],
+      [
+        "Chest Bounce (rebote pectoral)",
+        "100–120 cm",
+        "Muy alta (12–15 m útiles)",
+        "Recepción con esternón firme, manos protegiendo y piernas extendidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gibbon JibLine 15m",
+      "badge": "Estándar Trickline",
+      "bestFor": "Quienes pasan de caminar en slackline a practicar rebotes, giros 180° y butt bounce.",
+      "weightSpec": "2,9 kg kit completo",
+      "sizeSpec": "15 m largo · 50 mm ancho",
+      "materialSpec": "Poliéster elástico con impresión antideslizante",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "Cinta de 50 mm de ancho con trama de alta elasticidad",
+        "Estampado de goma en relieve para mayor agarre de suela",
+        "Carraca metálica con bloqueo de seguridad y protección Ratpad",
+        "Carga de rotura certificada en 30 kN"
+      ],
+      "pros": [
+        "Retorno elástico predecible ideal para aprender el timing del rebote",
+        "El relieve superior evita resbalones en giros 180° con zapatillas planas",
+        "Longitud de 15 m perfecta para montar entre árboles cercanos en parques"
+      ],
+      "cons": [
+        "Con una sola carraca la tensión máxima se queda corta para trucos avanzados de pecho",
+        "El estampado de agarre se desgasta tras meses de uso intensivo"
+      ],
+      "analysis": "La Gibbon JibLine es la referencia histórica para dar el salto del equilibrio estático al trickline dinámico. Su tejido de poliéster ofrece un estiramiento aproximado del 12 al 15 % bajo carga, lo que permite comprimir la cinta con las rodillas y recibir un impulso vertical limpio sin necesitar sistemas de poleas complejos. El ancho de 50 mm aporta una plataforma generosa para aterrizar los pies tras un giro de 180 grados o apoyar la pelvis en el primer butt bounce. Además, la funda protectora de carraca incluida reduce el riesgo de golpes en el tobillo durante los fallos laterales.",
+      "queryES": "Gibbon JibLine 15m slackline",
+      "queryUS": "Gibbon JibLine slackline"
+    },
+    {
+      "name": "Gibbon ClassicLine 15m",
+      "badge": "Base de Equilibrio",
+      "bestFor": "Consolidar la caminata, giros caminando y sentadillas antes de pasar a saltos altos.",
+      "weightSpec": "2,7 kg kit completo",
+      "sizeSpec": "15 m largo · 50 mm ancho",
+      "materialSpec": "Poliéster de baja elasticidad",
+      "levelSpec": "Principiante",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Ancho estándar de 50 mm con menor estiramiento longitudinal",
+        "Carraca ergonómica de acero con seguro plástico",
+        "Compatible con protectores de árbol Treewear",
+        "Resistencia máxima de 40 kN"
+      ],
+      "pros": [
+        "Muy estable para dominar el equilibrio básico y las primeras sentadillas",
+        "Permite montarse a menor altura (40–50 cm) sin tocar el suelo",
+        "Durabilidad sobresaliente frente a rozaduras y humedad"
+      ],
+      "cons": [
+        "Apenas genera efecto trampolín en rebotes de cadera",
+        "Transmite un golpe más seco a las rodillas si se intenta saltar alto"
+      ],
+      "analysis": "Aunque no es una cinta diseñada para acrobacias aéreas, la Gibbon ClassicLine resulta muy útil en las dos primeras semanas de transición hacia el trickline. Su menor elasticidad frena las oscilaciones laterales violentas mientras automatizas la postura de carga y los primeros microdespegues de 5 a 10 centímetros. Una vez que encadenas diez rebotes seguidos sin bajar de la cinta, el paso a una JibLine te parecerá natural y mucho más fluido.",
+      "queryES": "Gibbon ClassicLine 15m slackline",
+      "queryUS": "Gibbon ClassicLine slackline"
+    }
+  ],
+  "sections": [
+    {
+      "id": "configuracion-cinta-altura-tension",
+      "heading": "Configuración previa de la cinta: altura, distancia y tensión.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de intentar cualquier truco dinámico, el montaje determina el 70 % de tu margen de seguridad y progresión. Una cinta pensada solo para caminar suele colocarse a 40 o 50 centímetros del suelo y con poca tensión; si intentas rebotar así, tocarás la hierba en el primer impulso y la cinta apenas te devolverá energía. Para tus primeros trucos en trickline, sitúa los anclajes entre 75 y 90 centímetros de altura sobre una superficie blanda como césped denso o colchonetas de búlder.",
+        "La distancia entre árboles o postes influye directamente en el ritmo del rebote. Un tramo útil de 10 a 12 metros ofrece un retorno rápido y fácil de leer para principiantes, mientras que 15 metros completos ralentizan el ciclo de compresión y elevan más el cuerpo. Asegura siempre protectores de corteza alrededor de los troncos y coloca la carraca cerca de uno de los anclajes para evitar que su masa metálica oscile justo debajo de tu zona de aterrizaje."
+      ],
+      "bullets": [
+        "Usa zapatillas de suela plana y flexible (tipo skate o lona fina) para sentir el borde de la cinta.",
+        "Comprueba que al subirte en el centro la cinta no baje a menos de 45 cm del suelo.",
+        "Realiza siempre un segundo punto de seguro (backup) uniendo la carraca al árbol con una cuerda auxiliar."
+      ],
+      "callout": {
+        "label": "Seguridad biomecánica",
+        "text": "Nunca bloquees las rodillas al recepcionar un salto. Mantén una microflexión constante de 15 a 20 grados para absorber el impacto con cuádriceps e isquiotibiales."
+      }
+    },
+    {
+      "id": "dominar-el-rebote-controlado-bounce",
+      "heading": "El rebote controlado (Bounce): tu motor vertical.",
+      "level": 2,
+      "paragraphs": [
+        "Todo el vocabulario del trickline nace de una sola habilidad: aprender a sincronizar tu peso con la frecuencia natural de la cinta. Colócate en el tercio central con el pie dominante ligeramente adelantado y el pie trasero girado unos 45 grados para ampliar la base de apoyo. Baja la cadera unos centímetros doblando rodillas y tobillos, y empuja hacia abajo justo cuando sientas que la cinta alcanza su punto más bajo.",
+        "Al principio no busques despegar los pies de la tela. Practica series de 15 rebotes continuos manteniendo las suelas pegadas a la cinta, con los brazos elevados a la altura de los hombros y la mirada clavada en el árbol delantero. Cuando controles esa oscilación vertical sin que la cinta vibre de lado a lado, aplica un pequeño impulso adicional en el cuarto rebote para elevarte 10 centímetros y volver a caer exactamente sobre la misma línea."
+      ],
+      "bullets": [
+        "Evita mirar hacia tus pies: la vista fija en el anclaje estabiliza el oído interno.",
+        "Acompaña el empuje hacia abajo exhalando aire para mantener el abdomen firme.",
+        "Si la cinta empieza a oscilar lateralmente, frena absorbiendo el siguiente rebote con una sentadilla profunda."
+      ]
+    },
+    {
+      "id": "giros-180-grados-en-el-aire",
+      "heading": "Giros de 180° en el aire sin perder el eje.",
+      "level": 2,
+      "paragraphs": [
+        "El salto con giro de 180 grados es la primera maniobra aérea que rompe la linealidad de la cinta. Para ejecutarlo con limpieza, parte de dos o tres rebotes preparatorios en posición perpendicular o semiabierta (surf stance). En la fase de bajada previa al salto, gira ligeramente los hombros en sentido contrario al giro que vas a realizar, acumulando torsión en el torso sin mover los pies de su sitio.",
+        "Al despegar, proyecta la cadera hacia arriba antes de iniciar la rotación y recoge los brazos cerca del pecho para acelerar el giro de forma compacta. La cabeza debe girar rápido para localizar el extremo opuesto de la cinta antes de que tus pies toquen de nuevo el poliéster. Si giras demasiado pronto con la cadera inclinada, saldrás despedido hacia un lateral; prioriza siempre subir primero y rotar en el punto muerto superior."
+      ],
+      "bullets": [
+        "Practica primero el movimiento completo en el suelo dibujando una línea recta con cinta adhesiva.",
+        "Empieza girando hacia tu lado natural (el mismo hacia el que miras al hacer surf o skate).",
+        "Aterriza amortiguando con las rodillas para convertir la caída en otro rebote suave."
+      ]
+    },
+    {
+      "id": "butt-bounce-rebote-sentado",
+      "heading": "Butt Bounce: cómo caer sentado y volver a los pies.",
+      "level": 2,
+      "paragraphs": [
+        "El butt bounce es el truco insignia del trickline intermedio y la puerta de entrada a combinaciones mucho más vistosas. Consiste en dejarte caer desde la posición de pie hasta impactar con los glúteos sobre la cinta, aprovechando su elasticidad para regresar de nuevo a la vertical. La clave psicológica y física está en no sentarse hacia atrás como en una silla, porque la cinta te expulsará fuera del eje.",
+        "Desde un rebote medio, adelanta ligeramente los pies y deja que la pelvis descienda verticalmente mientras inclinas el torso unos 20 grados hacia delante, con los brazos extendidos al frente para equilibrar. El contacto debe producirse sobre la parte carnosa de los glúteos y los isquiones, con las piernas extendidas o semiflexionadas hacia adelante. En cuanto la cinta te impulse hacia arriba, recoge las rodillas hacia el pecho y coloca los pies debajo de tu centro de gravedad para recepcionar de pie."
+      ],
+      "bullets": [
+        "Prueba primero a sentarte en la cinta desde parado y rebotar con manos apoyadas delante de ti.",
+        "Evita apoyar las manos por detrás de la cadera en el primer contacto para no forzar las muñecas.",
+        "Asegura un mínimo de 85 cm de altura en los anclajes para no golpear el suelo en la máxima flexión."
+      ],
+      "callout": {
+        "label": "Truco de entrenador",
+        "text": "Si te cuesta volver a los pies desde el butt bounce, realiza un rebote sentado doble: cae sentado, rebota sin intentar pararte y usa el segundo impulso más alto para recoger las piernas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-prevencion-lesiones",
+      "heading": "Errores frecuentes al empezar y cómo prevenir lesiones.",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de caídas bruscas en las primeras sesiones ocurren por intentar trucos con la cinta demasiado floja o por insistir cuando la fatiga muscular ya ha aparecido. Un músculo cansado pierde capacidad de respuesta en los tobillos y transforma un pequeño desequilibrio lateral en una caída descontrolada. Limita tus bloques de saltos a intervalos de 10 minutos con descansos de 3 minutos para caminar o estirar gemelos.",
+        "Otro fallo habitual es colocar la cinta cerca de raíces expuestas, piedras o bancos del parque. Al salir rebotado de un butt bounce mal centrado puedes desplazarte hasta dos metros hacia un costado. Despeja siempre un radio de seguridad limpio a ambos lados de la línea y revisa el estado de las costuras y la carraca antes de cada sesión para detectar cualquier hilo deshilachado."
+      ],
+      "bullets": [
+        "Calienta tobillos, rodillas y zona lumbar durante 5 minutos antes de subirte a la cinta.",
+        "Si fallas un truco tres veces seguidas, vuelve un paso atrás al rebote básico para recuperar sensaciones.",
+        "Nunca practiques trickline bajo lluvia intensa o con la cinta mojada, ya que el poliéster pierde fricción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden hacer trucos de trickline en una slackline básica de 15 metros?",
+      "answer": "Puedes practicar rebotes bajos y giros de 180 grados suaves en una cinta clásica como la ClassicLine, pero notarás poca devolución elástica. Para el butt bounce y saltos fluidos conviene usar una cinta dinámica específica de trickline con mayor elasticidad y carraca robusta."
+    },
+    {
+      "question": "¿A qué altura exacta debo montar la cinta para aprender el butt bounce?",
+      "answer": "La altura recomendada para principiantes oscila entre 85 y 100 centímetros en los anclajes. Con esa medida, al comprimirse la cinta bajo el peso de tu cadera en el punto más bajo del rebote, seguirás manteniendo entre 30 y 40 centímetros de margen libre respecto al suelo."
+    },
+    {
+      "question": "¿Es mejor practicar descalzo o con zapatillas?",
+      "answer": "Para caminar en slackline básico mucha gente prefiere ir descalza, pero en trickline es mucho más seguro usar zapatillas ligeras de suela plana. El calzado protege la planta del pie y los dedos frente a golpes secos contra la cinta al aterrizar de giros y saltos."
+    },
+    {
+      "question": "¿Cuánto peso soporta una cinta de trickline estándar?",
+      "answer": "Las cintas de 50 mm de marcas reconocidas tienen una carga de rotura mínima de entre 20 y 30 kN (aproximadamente 2.000 a 3.000 kg de fuerza). Aunque los saltos generan picos de tensión dinámica de varios cientos de kilos, el sistema trabaja con un amplio margen de seguridad si los anclajes son sólidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monociclos-aprender-circo-amazon",
+    "mejores-tablas-rola-bola-y-slacklines-equilibrio",
+    "qu-ax-luxus-20-monociclo",
+    "gibbon-classicline-15m-slackline"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": 147,
+  "slug": "diabolos-jumbo-vertax-multiples-diabolos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "diabolos",
+  "title": "Diábolos Jumbo y Vertax: Mejores Modelos para 2 y 3 Diábolos",
+  "metaDescription": "Selección de diábolos grandes de alta estabilidad para estilo vertical (Vertax) y rutinas con 2 diábolos en Amazon: Sundia, Henrys y Juggle Dream.",
+  "primaryKeyword": "diabolos grandes vertax 2 diabolos",
+  "secondaryKeywords": [
+    "diabolo jumbo 130mm",
+    "diabolo vertical excalibur",
+    "sundia shining super cyclone"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: diabolos grandes vertax 2 diabolos.",
+  "amazonBrandsModels": [
+    "Sundia Shining Triple Bearing",
+    "Sundia Fly",
+    "Juggle Dream Super Cyclone",
+    "Henrys Circus Free"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo Vertax y Múltiples",
+    "weight": "240–275 g",
+    "dimensions": "128–132 mm Ø · 145–152 mm largo",
+    "material": "TPE / Polipropileno + Eje Rodamientos o Fijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "13 min de lectura",
+  "wordCount": 2577,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para practicar Vertax (Excalibur) y rutinas con 2 o 3 diábolos simultáneos necesitas diábolos jumbo de entre 128 y 132 mm de diámetro, con copas semirrígidas y distribución de peso perimetral. El Sundia Shining Triple Bearing lidera por su inercia en eje vertical, mientras que el Sundia Fly y el Henrys Circus Free ofrecen el equilibrio clásico que exigen los shuffles de múltiples diábolos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de diábolos jumbo recomendados para Vertax y 2-3 diábolos.",
+    "headers": [
+      "Modelo",
+      "Diámetro / Largo",
+      "Peso",
+      "Tipo de Eje"
+    ],
+    "rows": [
+      [
+        "Sundia Shining Triple Bearing",
+        "128 mm / 146 mm",
+        "255 g",
+        "Triple rodamiento (unidireccional)"
+      ],
+      [
+        "Sundia Fly",
+        "128 mm / 148 mm",
+        "248 g",
+        "Eje fijo / Híbrido ligero"
+      ],
+      [
+        "Juggle Dream Super Cyclone",
+        "130 mm / 150 mm",
+        "265 g",
+        "Triple rodamiento ancho"
+      ],
+      [
+        "Henrys Circus Free",
+        "130 mm / 145 mm",
+        "275 g",
+        "Eje fijo Teflon / Libre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sundia Shining Triple Bearing",
+      "badge": "Ganador Vertax Pro",
+      "bestFor": "Malabaristas centrados en Vertax (eje vertical) y combos largos con un solo impulso.",
+      "weightSpec": "255 g",
+      "sizeSpec": "128 mm Ø · 146 mm largo",
+      "materialSpec": "Policarbonato / TPE translúcido + aluminio",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "55–72 € / USD",
+      "keySpecs": [
+        "Sistema de triple rodamiento sellado de baja fricción",
+        "Borde exterior reforzado con alta inercia rotacional",
+        "Compatible con kits LED internos de la marca",
+        "Eje estrecho optimizado para dedos y grinds"
+      ],
+      "pros": [
+        "Mantiene el giro hasta 4 veces más tiempo que un eje fijo en posición vertical",
+        "Copas semitranslúcidas muy resistentes a impactos sobre asfalto o tarima",
+        "Cero vibración a altas revoluciones gracias a su equilibrado CNC"
+      ],
+      "cons": [
+        "Requiere técnica precisa en 2 diábolos porque no permite acelerar hacia atrás",
+        "Precio superior a modelos de iniciación"
+      ],
+      "analysis": "El Sundia Shining Triple Bearing es una referencia indiscutible cuando el objetivo es sostener un diábolo en plano vertical (Vertax / Excalibur) durante secuencias de 20 o 30 segundos sin perder eje. Su secreto está en la combinación de un cuerpo de 128 mm con el peso concentrado en el labio exterior de las copas y un triple rodamiento unidireccional que elimina casi por completo el rozamiento de la cuerda en reposo. Al lanzar en vertical, la estabilidad giroscópica resulta asombrosa: el diábolo corrige pequeñas desviaciones de ángulo sin cabecear hacia los lados. Frente al Juggle Dream Super Cyclone, el Sundia se siente algo más ágil y compacto (10 gramos menos), lo que facilita las transiciones rápidas de horizontal a vertical mediante látigos o genocides. Su único límite aparece en el juego clásico de 2 diábolos en eje fijo si estás acostumbrado a frenar o corregir el giro invirtiendo el sentido de la cuerda, ya que el rodamiento libre gira solo en una dirección. Aun así, para Vertax puro y combinaciones modernas de 2 diábolos con rodamientos, ofrece la respuesta más limpia del mercado.",
+      "queryES": "Sundia Shining Triple Bearing diabolo",
+      "queryUS": "Sundia Shining Triple Bearing diabolo"
+    },
+    {
+      "name": "Sundia Fly",
+      "badge": "Mejor para 2 y 3 Diábolos",
+      "bestFor": "Rutinas dinámicas de 2 y 3 diábolos en shuffle bajo y alto con eje fijo.",
+      "weightSpec": "248 g",
+      "sizeSpec": "128 mm Ø · 148 mm largo",
+      "materialSpec": "Copas EVA / TPE flexible + eje aluminio",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "42–55 € / USD",
+      "keySpecs": [
+        "Eje fijo de aluminio anodizado con bujes de baja fricción",
+        "Peso contenido de 248 g que reduce fatiga en muñecas",
+        "Copas de dureza media que absorben choques entre diábolos",
+        "Perfil ligeramente abierto para facilitar capturas en altura"
+      ],
+      "pros": [
+        "Ligereza ideal para acelerar 2 o 3 diábolos en cascada continua",
+        "Excelente control bidireccional y corrección de inclinación instantánea",
+        "Resiste colisiones constantes entre copas sin deformarse"
+      ],
+      "cons": [
+        "En Vertax exige aceleración frecuente al no llevar rodamiento",
+        "Incluye baquetas básicas si se compra en pack estándar"
+      ],
+      "analysis": "Cuando pasas de un diábolo a dos o tres, la suma de peso en la cuerda y el impacto repetido en cada lanzamiento se convierten en el factor decisivo. El Sundia Fly fue diseñado precisamente para esa transición: pesa apenas 248 gramos, unos 25 a 30 gramos menos que un diábolo jumbo tradicional como el Henrys Circus, pero conserva los 128 mm de diámetro que aportan estabilidad en el aire. Sus copas tienen una elasticidad calibrada que amortigua los golpes cuando dos diábolos chocan en mitad de un shuffle bajo, evitando rebotes violentos que arruinan el patrón. Al montar eje fijo, permite corregir el plano al instante con un simple toque de baqueta delantera o trasera, algo fundamental cuando coordinas tres piezas a la vez y no puedes permitirte que una se incline. Comparado con el Henrys Circus Free, el Sundia Fly resulta mucho más amable para sesiones largas de entrenamiento técnico y para malabaristas de complexión media o ligera que notan sobrecarga en los antebrazos tras veinte minutos de cascada.",
+      "queryES": "Sundia Fly diabolo",
+      "queryUS": "Sundia Fly diabolo"
+    },
+    {
+      "name": "Juggle Dream Super Cyclone",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan máxima inercia en Vertax y tamaño jumbo real sin pagar gama alta asiática.",
+      "weightSpec": "265 g",
+      "sizeSpec": "130 mm Ø · 150 mm largo",
+      "materialSpec": "TPE de alta densidad + eje acero",
+      "levelSpec": "Principiante avanzado a Pro",
+      "priceRange": "38–48 € / USD",
+      "keySpecs": [
+        "Diámetro real jumbo de 130 mm y longitud de 150 mm",
+        "Triple rodamiento ancho de gran tolerancia al ángulo de entrada",
+        "Copas gruesas anti-deformación de 265 g",
+        "Gran visibilidad en escenario por sus colores brillantes"
+      ],
+      "pros": [
+        "Relación estabilidad-precio sobresaliente en Amazon",
+        "Garganta ancha que perdona imprecisiones al enganchar tras lanzamientos altos",
+        "Mantiene velocidades de giro altísimas para encadenar varios trucos seguidos"
+      ],
+      "cons": [
+        "Sus 265 g se notan pesados en sesiones largas de 3 diábolos",
+        "El plástico del borde tiende a marcarse si roza mucho con hormigón"
+      ],
+      "analysis": "El Juggle Dream Super Cyclone lleva años siendo la puerta de entrada más rentable al mundo de los diábolos jumbo con triple rodamiento. Con 130 mm de diámetro y 150 mm de longitud total, ofrece un volumen visual imponente que luce muy bien tanto en vídeo como en actuaciones de calle. Su garganta ligeramente más ancha que la del Sundia Shining facilita enormemente las capturas tras lanzamientos altos en 2 diábolos o al regresar de un suicide en Vertax. Gracias a sus 265 gramos, una vez que alcanzas buenas revoluciones mediante un acelerado tipo látigo chino o wrap, el diábolo conserva el momento angular con una contundencia notable. Es cierto que en maniobras de 3 diábolos su peso extra exige más fuerza de tracción en cada latigazo que un Sundia Fly, y sus acabados estéticos son algo más sencillos, pero en términos de rendimiento puro por euro invertido resulta muy difícil de superar para aprender Excalibur y transiciones verticales.",
+      "queryES": "Juggle Dream Super Cyclone diabolo",
+      "queryUS": "Juggle Dream Super Cyclone diabolo"
+    },
+    {
+      "name": "Henrys Circus Free",
+      "badge": "Clásico Indestructible",
+      "bestFor": "Malabaristas clásicos de 2 y 3 diábolos que priorizan durabilidad extrema y eje fijo de precisión.",
+      "weightSpec": "275 g",
+      "sizeSpec": "130 mm Ø · 145 mm largo",
+      "materialSpec": "Elastómero alemán Henrys + buje Free",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "45–58 € / USD",
+      "keySpecs": [
+        "Copas de elastómero prémium prácticamente irrompibles",
+        "Sistema de eje Free intercambiable compatible con kits Henrys",
+        "Peso de 275 g con gran presencia en el aire ante viento ligero",
+        "Fabricación alemana con tolerancias de equilibrado milimétricas"
+      ],
+      "pros": [
+        "Soporta caídas desde más de 6 metros sobre pavimento sin agrietarse",
+        "Estabilidad incomparable en exteriores con brisa moderada",
+        "Permite cambiar el núcleo interno o añadir aros de peso si lo deseas"
+      ],
+      "cons": [
+        "El peso de 275 g fatiga antes al acelerar 3 diábolos simultáneos",
+        "Sin kit de rodamiento adicional no es la mejor opción para Vertax prolongado"
+      ],
+      "analysis": "El Henrys Circus Free es la evolución moderna de uno de los diábolos más emblemáticos del circo contemporáneo. Fabricado en Alemania con un compuesto elastomérico propio, destaca por una resistencia mecánica fuera de lo común: puedes lanzarlo a ocho metros de altura en plaza abierta, fallar la recepción sobre adoquines y recogerlo intacto para seguir entrenando. Sus 275 gramos y 130 mm de ancho lo convierten en un tanque frente al viento, manteniendo la trayectoria vertical predecible cuando otros modelos más ligeros se desvían. La versión Free incorpora un eje con menor fricción que el Circus estándar, mejorando el deslizamiento en la cuerda durante shuffles de 2 diábolos y trucos de cuerda múltiple como los nudos mágicos. Aunque no compite en duración de giro libre contra un triple rodamiento como el Sundia Shining en modo Vertax, sigue siendo el favorito de muchos malabaristas de calle y escenario que ejecutan 2 y 3 diábolos en eje fijo y necesitan un aparato fiable que dure diez años de uso intensivo.",
+      "queryES": "Henrys Circus Free diabolo",
+      "queryUS": "Henrys Circus Free diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-tamano-jumbo-en-vertax",
+      "heading": "Por qué el diámetro de 128 a 132 mm domina el Vertax y los múltiples diábolos.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando giras un diábolo en plano horizontal convencional, la gravedad actúa perpendicularmente al eje de rotación y el propio peso en la cuerda ayuda a estabilizarlo. En el estilo Vertax o Excalibur, al inclinar el diábolo 90 grados para que el eje quede vertical, toda la física cambia: el centro de gravedad tiende a hacer que el aparato cabecee y pierda el plano en cuestión de segundos si no existe suficiente momento angular.",
+        "Un diábolo jumbo de 128 a 132 mm de diámetro aleja la masa del eje central mucho más que un modelo mediano de 105 mm. Según el principio de conservación del momento de inercia (I = m·r²), aumentar el radio apenas un 20 % incrementa de forma cuadrática la resistencia a perder el eje. Por eso los modelos grandes perdonan mucho mejor los pequeños tirones laterales de las baquetas durante un whip vertical o un sun.",
+        "En rutinas con 2 y 3 diábolos ocurre algo parecido: al lanzar varias piezas consecutivas a dos o tres metros de altura, necesitas una garganta amplia para recogerlas en la cuerda con margen de error y un peso suficiente para que la trayectoria parabólica no se vea alterada por corrientes de aire en sala o calle."
+      ],
+      "bullets": [
+        "Mayor momento de inercia: mantiene la rotación estable durante más trucos entre aceleraciones.",
+        "Garganta más ancha: facilita los reenganches tras lanzamientos altos en 2 y 3 diábolos.",
+        "Mejor visibilidad escénica: el público distingue con claridad la inclinación y los cruces de cuerda."
+      ]
+    },
+    {
+      "id": "eje-fijo-vs-triple-rodamiento-en-multiples",
+      "heading": "Eje fijo frente a triple rodamiento: qué elegir según tu objetivo.",
+      "level": 2,
+      "paragraphs": [
+        "La elección del eje divide por completo el entrenamiento avanzado. El eje con rodamiento unidireccional (triple bearing) como el del Sundia Shining o el Super Cyclone reduce la fricción de la cuerda cuando el diábolo no está siendo acelerado. Esto resulta determinante en Vertax, porque en vertical es mucho más complejo acelerar de forma continua y conviene aprovechar al máximo la velocidad acumulada antes de iniciar el patrón.",
+        "Sin embargo, al pasar a 2 diábolos en shuffle clásico o a 3 diábolos en cascada, muchos malabaristas prefieren el eje fijo de modelos como el Sundia Fly o el Henrys Circus Free. En un sistema de varios diábolos simultáneos, la fricción controlada del eje fijo permite corregir pequeñas desviaciones de ángulo simplemente adelantando o retrasando una baqueta, además de posibilitar giros en sentido inverso y aceleraciones limpias sin que la cuerda patine si pierdes tensión."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si tu prioridad es aprender Vertax (Excalibur, genocide vertical, sun vertical), compra un modelo con triple rodamiento. Si tu meta principal es el shuffle de 2 diábolos y llegar a 3 diábolos, elige eje fijo o híbrido ligero de 245 a 265 gramos."
+      }
+    },
+    {
+      "id": "peso-ideal-y-distribucion-de-masa",
+      "heading": "El peso exacto y la distribución de masa en las copas.",
+      "level": 2,
+      "paragraphs": [
+        "No todos los diábolos de 260 gramos se sienten iguales en la cuerda. Dos aparatos con el mismo peso en báscula pueden comportarse de forma opuesta según dónde esté repartido el material. Los modelos diseñados específicamente para Vertax y trucos modernos concentran más plástico en el anillo exterior de la copa y aligeran la zona próxima al eje central.",
+        "Para entrenar 2 y 3 diábolos, la horquilla óptima está entre 245 g y 275 g. Por debajo de 235 g en tamaño jumbo, las copas suelen ser demasiado finas y se deforman en los choques; por encima de 285 g, multiplicar ese peso por tres en la cuerda genera una carga notable en tendones de muñeca y codo tras sesiones de 30 minutos."
+      ],
+      "bullets": [
+        "245–255 g (Sundia Fly / Shining): agilidad alta, menor fatiga en 3 diábolos y aceleración rápida.",
+        "260–275 g (Super Cyclone / Henrys Circus): máxima pegada contra el viento y gran inercia en lanzamientos altos."
+      ]
+    },
+    {
+      "id": "baquetas-y-cuerda-para-vertax-y-2-diabolos",
+      "heading": "Qué baquetas y cuerda necesitas para sacar partido a un diábolo jumbo.",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un diábolo de gama alta y usarlo con baquetas cortas de plástico blando limita el rendimiento desde el primer minuto. En Vertax y en 2 diábolos necesitas baquetas de fibra de vidrio o carbono de entre 30 y 33 cm de longitud. La rigidez del carbono transmite cada micromovimiento de tu muñeca directo al diábolo, algo vital para corregir el plano vertical sin que el palo flexe.",
+        "Respecto a la cuerda, el grosor estándar de 1,35 mm en poliéster trenzado (como Henrys amarilla o Sundia Pro) ofrece el agarre necesario para acelerar dos diábolos a la vez sin quemar el eje ni resbalar. Conviene ajustarla ligeramente más corta para 2 diábolos (aproximadamente desde el suelo hasta el ombligo o unos centímetros por debajo) para que los bucles no se enreden al acelerar."
+      ]
+    },
+    {
+      "id": "progresion-practica-vertax-y-2-diabolos",
+      "heading": "Progresión recomendada para pasar de 1 diábolo a Vertax y 2 diábolos.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en un segundo diábolo idéntico, asegúrate de dominar la aceleración rápida en látigo chino (wrap acceleration) y el control de inclinación automático. En Vertax, comienza practicando el paso de horizontal a vertical mediante un whip controlado que envuelva el eje y lo levante 90 grados, manteniendo la baqueta superior firme como pivote.",
+        "Cuando empieces con 2 diábolos, recuerda que deben ser exactamente del mismo modelo, peso y desgaste. Mezclar un diábolo nuevo de 255 g con otro antiguo de 275 g provoca velocidades de caída distintas y descompensa el ritmo de tus manos desde el tercer lanzamiento."
+      ],
+      "bullets": [
+        "Paso 1: Domina 30 segundos de Vertax estable con un solo impulso previo.",
+        "Paso 2: Practica el lanzamiento alto y captura limpia en cuerda abierta antes de añadir el segundo.",
+        "Paso 3: Entrena 2 diábolos en shuffle bajo (low shuffle) alternando aceleración derecha-izquierda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar en tu compra de diábolos jumbo.",
+    "paragraphs": [
+      "Al elegir entre estos modelos en Amazon, define primero qué disciplina vas a entrenar durante los próximos seis meses. Si buscas un juego visual moderno con un solo diábolo en plano vertical, grinds largos en los dedos y trucos de látigo, un triple rodamiento como el Sundia Shining o el Juggle Dream Super Cyclone te ahorrará meses de frustración porque mantiene la rotación mientras aprendes el ángulo correcto de las baquetas.",
+      "Por el contrario, si ya sabes que quieres lanzarte a 2 o 3 diábolos en cascada, prioriza la uniformidad y compra dos unidades idénticas de eje fijo ligero como el Sundia Fly, o bien del indestructible Henrys Circus Free si entrenas habitualmente en parques con suelo duro. Verifica siempre que tu pedido incluya baquetas de aluminio, fibra o carbono y añade un rollo de cuerda de repuesto de 10 metros: los diábolos jumbo con rodamientos y aceleraciones potentes desgastan la cuerda mucho más rápido que los modelos infantiles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer Vertax con un diábolo de eje fijo como el Henrys Circus?",
+      "answer": "Sí es posible, pero resulta bastante más exigente. En plano vertical el eje fijo frena el giro con rapidez por el roce de la cuerda, obligándote a realizar aceleraciones verticales constantes cada pocos segundos. Para aprender Vertax con fluidez se recomienda empezar con un modelo de triple rodamiento como el Sundia Shining o el Super Cyclone."
+    },
+    {
+      "question": "¿Es obligatorio que los 2 o 3 diábolos sean exactamente el mismo modelo?",
+      "answer": "Sí, es fundamental. Si mezclas modelos con distinta anchura de garganta, diámetro de eje o diferencia de peso de apenas 15 gramos, cada diábolo acelerará a un ritmo distinto y caerá con diferente inercia en la cuerda, rompiendo la sincronía del shuffle."
+    },
+    {
+      "question": "¿Qué tamaño de diábolo es mejor para manos pequeñas o adolescentes?",
+      "answer": "Aunque midan entre 128 y 130 mm de diámetro, cualquier joven a partir de 10 u 11 años puede manejar un diábolo jumbo como el Sundia Fly de 248 g sin problema. Lo que conviene adaptar no es el diábolo, sino recortar la longitud de la cuerda a la altura entre la cintura y el pecho."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar la cuerda en diábolos con rodamiento?",
+      "answer": "Con entrenamiento regular de 3 a 4 sesiones semanales, una cuerda de poliéster suele durar entre 15 y 25 días antes de deshilacharse o perder agarre. En los modelos de rodamiento es clave cambiarla en cuanto notas que patina al acelerar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

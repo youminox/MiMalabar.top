@@ -1,0 +1,181 @@
+{
+  "id": 278,
+  "slug": "diferencias-inercia-tail-poi-sock-poi-orb-poi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Tail Poi, Sock Poi y Contact Orb Poi: Cómo Cambia la Inercia",
+  "metaDescription": "Análisis físico del reparto de masa en el extremo frente al arrastre aerodinámico de las colas de tela y cómo afecta a tu velocidad de giro.",
+  "primaryKeyword": "diferencias tipos de poi inercia",
+  "secondaryKeywords": [
+    "diferencias tipos de poi inercia",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre diferencias tipos de poi inercia.",
+  "amazonBrandsModels": [
+    "Flowtoys Podpoi v2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi y Flow Arts",
+    "weight": "90 g – 185 g por poi",
+    "dimensions": "Cuerda 55–68 cm / Esfera 80–100 mm",
+    "material": "Lycra elástica, nylon ripstop y silicona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Tail Poi frenan la velocidad de giro por el arrastre aerodinámico de sus cintas, creando trayectorias lentas y muy visuales; los Sock Poi reparten parte del peso en la funda elástica generando un estiramiento progresivo ideal para ralentizar antispins; y los Contact Orb Poi concentran casi toda la masa en la esfera terminal, maximizando la inercia rotacional para lanzamientos, aislamientos y rodamientos limpios.",
+  "comparisonTable": {
+    "caption": "Comparativa física y técnica entre Tail Poi, Sock Poi y Contact Orb Poi.",
+    "headers": [
+      "Tipo de Poi",
+      "Distribución de Masa",
+      "Arrastre del Aire",
+      "Velocidad y Control Técnico"
+    ],
+    "rows": [
+      [
+        "Tail Poi (con colas)",
+        "Media en cabeza + tela ligera atrás",
+        "Alto (frena en giros rápidos)",
+        "Lento, fluido, ideal para trazos amplios"
+      ],
+      [
+        "Sock Poi (calcetín elástico)",
+        "Distribuida a lo largo de la funda",
+        "Medio-bajo",
+        "Elástico; amortigua cambios de dirección"
+      ],
+      [
+        "Contact Orb Poi",
+        "Concentrada al 90% en la esfera",
+        "Mínimo",
+        "Alta inercia; preciso en lanzamientos y paradas"
+      ],
+      [
+        "Podpoi / Cápsula blanda",
+        "Concentrada en cápsula flexible",
+        "Bajo",
+        "Versátil; buen equilibrio entre peso e impacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flowtoys Podpoi v2",
+      "badge": "Referencia Versátil LED",
+      "bestFor": "Sentir una inercia equilibrada entre poi tradicional y poi de contacto con máxima durabilidad.",
+      "weightSpec": "140 g por poi",
+      "sizeSpec": "Cápsula 90 mm · Cuerda Smithy",
+      "materialSpec": "Carcasa de silicona blanda + núcleo LED",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "120–145 € / USD",
+      "keySpecs": [
+        "Carcasa de silicona translúcida en forma de lágrima que amortigua golpes",
+        "Cuerda Smithy de 10 mm con pomo Knob ajustable sin nudos sueltos",
+        "Núcleo LED recargable con más de 60 modos y sincronización inalámbrica",
+        "Compatible con fundas de tela o pomos pesados para ajustar el balance"
+      ],
+      "pros": [
+        "Inercia predecible tanto en giros lentos como en lanzamientos y stalls",
+        "Impacto muy suave si te golpeas accidentalmente al practicar trucos nuevos",
+        "Garantía de por vida del fabricante en cápsulas y electrónica"
+      ],
+      "cons": [
+        "Inversión inicial más alta que unos sock poi o tail poi de práctica",
+        "Su forma de lágrima rueda menos recto sobre el brazo que una esfera de contact poi"
+      ],
+      "analysis": "Los Flowtoys Podpoi v2 representan el punto intermedio perfecto para entender cómo afecta el reparto de masa a tu baile. Con unos 140 gramos por unidad y una cuerda gruesa de baja elasticidad, ofrecen suficiente momento angular para mantener planos limpios en flores de cuatro pétalos, pero sin la dureza de una esfera de silicona maciza de 180 gramos. Además, al contar con pomos ajustables, permiten experimentar con sueltas, gunslingers y paradas limpias (stalls) antes de dar el salto a un set pesado de contacto puro.",
+      "queryES": "Flowtoys Podpoi v2 led",
+      "queryUS": "Flowtoys Podpoi v2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-basica-del-momento-de-inercia",
+      "heading": "Por qué la distribución de masa cambia por completo cómo sientes el poi.",
+      "level": 2,
+      "paragraphs": [
+        "En física rotacional, el momento de inercia depende tanto de la masa total del objeto como de la distancia a la que esa masa se encuentra del eje de giro, es decir, de tu mano. Dos poi que pesen exactamente 150 gramos en la báscula se comportan de manera opuesta en el aire si uno concentra todo el peso en una esfera compacta y el otro lo reparte en tela y cintas.",
+        "Cuando toda la masa está en la punta y la cuerda es estática y fina, la fuerza centrífuga tira de tus dedos en una línea recta nítida y constante. Eso te permite sentir en todo momento la posición exacta de la cabeza sin mirarla. En cambio, cuando hay tela elástica o colas largas frenando detrás, la trayectoria pierde rigidez y la muñeca debe acompañar el movimiento de forma continua."
+      ],
+      "bullets": [
+        "Mayor masa en la punta facilita las paradas secas (stalls) y los cambios de sentido (caps).",
+        "Menor masa puntual exige acelerar ligeramente con el antebrazo para no perder el plano vertical."
+      ]
+    },
+    {
+      "id": "tail-poi-arrastre-aerodinamico",
+      "heading": "Tail Poi: cómo el arrastre del aire frena y suaviza tus giros.",
+      "level": 2,
+      "paragraphs": [
+        "Los Tail Poi llevan colas de gasa, seda o nylon ripstop de entre 60 y 120 centímetros cosidas a la cabeza. A nivel estético son espectaculares de día porque dibujan estelas continuas en el aire, pero a nivel físico introducen un freno aerodinámico constante. Cuanto más rápido intentas girar un weave o una espiral, mayor resistencia ofrece la tela contra el aire.",
+        "Ese arrastre tiene una consecuencia técnica muy clara: te obliga a bajar las revoluciones por minuto y a usar círculos más amplios desde el hombro. Por un lado ayuda a principiantes que tienden a girar demasiado rápido y perder el ritmo; por otro, limita trucos técnicos como los hiperloops, los lanzamientos largos o los pendulums rápidos, donde la cola tiende a enredarse sobre la cuerda."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si quieres practicar con Tail Poi sin que las colas se enreden en cada cambio de plano, reduce ligeramente la longitud de la cinta a unos 65 cm y mantén una tensión constante en la cuerda evitando giros muertos."
+      }
+    },
+    {
+      "id": "sock-poi-elasticidad-y-amortiguacion",
+      "heading": "Sock Poi: el efecto elástico de la funda y el reparto de peso.",
+      "level": 2,
+      "paragraphs": [
+        "Los Sock Poi sustituyen la cuerda por una manga de lycra o spandex elástico con una pelota de tenis, mijo o silicona en el fondo. A diferencia de una cuerda rígida, la tela se estira varios centímetros en función de la fuerza centrífuga que apliques en cada fase del giro. Cuando aceleras en la parte baja del círculo, el radio aumenta; cuando subes hacia una parada superior, la tela se contrae suavemente.",
+        "Esta elasticidad actúa como un amortiguador natural en tus muñecas y hace que los cambios de dirección (reversals) sean más permisivos, ya que el tejido absorbe el tirón brusco. Sin embargo, para trucos avanzados de precisión milimétrica como los aislamientos en dos manos o los lanzamientos con agarre al vuelo, ese radio variable resta exactitud porque la distancia entre tu mano y la pelota nunca es fija."
+      ],
+      "bullets": [
+        "Ideales para aprender antispins y flores porque el propio estiramiento marca los pétalos.",
+        "Evita dejar peso excesivo dentro de calcetines muy finos o perderán elasticidad en pocas semanas."
+      ]
+    },
+    {
+      "id": "contact-orb-poi-precision-y-lanzamientos",
+      "heading": "Contact Orb Poi: masa puntual, cuerda estática y rodamientos limpios.",
+      "level": 2,
+      "paragraphs": [
+        "Los Contact Orb Poi están diseñados específicamente para la escuela técnica moderna: combinan una esfera maciza o de silicona blanda de entre 85 y 100 mm con una cuerda gruesa estática (sin elasticidad) y un pomo contrapesado en el extremo de la mano. Aquí prácticamente el 90 % de la masa reside en la bola terminal y el arrastre aerodinámico es mínimo.",
+        "Gracias a esa concentración de peso, el poi conserva su momento angular incluso a velocidades bajísimas, permitiendo rodar la esfera por el antebrazo, la espalda o la nuca sin que la cuerda tire de ella fuera de sitio. Además, al soltar el pomo en un lanzamiento (throw) o en un gunslinger, el vuelo sigue una parábola limpia y predecible casi idéntica a la de una pelota de malabares."
+      ]
+    },
+    {
+      "id": "como-elegir-segun-tu-estilo",
+      "heading": "Qué tipo de poi elegir según tu objetivo de práctica actual.",
+      "level": 2,
+      "paragraphs": [
+        "No existe un único poi superior para todo, sino herramientas que potencian estilos distintos. Si estás empezando desde cero y buscas fluidez corporal, ritmo musical y una sensación suave sin miedo a golpearte la cara o los codos, unos Sock Poi con peso moderado (unos 110–130 g) te darán horas de disfrute inmediato.",
+        "Si tu prioridad es el espectáculo visual diurno en parque o playa con movimientos lentos y amplios, apuesta por unos Tail Poi con cabezas de al menos 120 gramos para que venzan la resistencia del viento. En cambio, si quieres construir un repertorio técnico de flores geométricas, aislamientos, sueltas y contacto corporal, da el salto directo a unos Contact Orb Poi o cápsulas equilibradas con cuerda estática y pomo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso ideal para empezar con poi sin lesionar las muñecas?",
+      "answer": "El rango más cómodo para principiantes está entre 110 y 150 gramos por cada poi. Modelos por debajo de 80 gramos flotan demasiado con cualquier brisa y no dan referencia táctil, mientras que esferas de contacto de más de 190 gramos fatigan rápido los tendones si aún no controlas los planos."
+    },
+    {
+      "question": "¿Se pueden hacer trucos de contacto con unos Sock Poi?",
+      "answer": "Se pueden intentar rodamientos básicos sobre la palma o el antebrazo aprovechando la fricción de la tela, pero la funda elástica tiende a frenar la pelota y no permite lanzamientos con pomo ni atrapadas limpias en el cuello como una esfera lisa de Contact Orb Poi."
+    },
+    {
+      "question": "¿Por qué mis Tail Poi se enredan constantemente al hacer giros?",
+      "answer": "Suele ocurrir por dos motivos: o bien la cola es demasiado larga respecto a la cuerda (más del doble), o bien estás deteniendo la rotación en la parte superior sin mantener tensión. Acorta ligeramente la tela o añade unos gramos extra en la cabeza para estabilizar el tirón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

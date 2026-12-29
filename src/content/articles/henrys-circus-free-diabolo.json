@@ -1,0 +1,247 @@
+{
+  "id": 75,
+  "slug": "henrys-circus-free-diabolo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "diabolos",
+  "title": "Henrys Circus (Fijo y Free): Análisis del Estándar Alemán",
+  "metaDescription": "Evaluamos el mítico Henrys Circus (270 g, 130 mm): estabilidad inigualable en lanzamientos altos, elastómero irrompible y kit de conversión Free.",
+  "primaryKeyword": "henrys circus diabolo",
+  "secondaryKeywords": [
+    "henrys circus free rodamientos",
+    "diabolo aleman indestructible",
+    "henrys circus 270g"
+  ],
+  "searchIntentSummary": "Análisis profundo de modelo específico henrys circus diabolo disponible en Amazon.",
+  "amazonBrandsModels": [
+    "Henrys Circus Free",
+    "Henrys Vision",
+    "Sundia Shining Triple Bearing"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "270 g (Fijo) / 275 g (Free)",
+    "dimensions": "130 × 145 mm",
+    "material": "Elastómero termoplástico (TPE) alemán"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "11 min de lectura",
+  "wordCount": 2177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Henrys Circus es el estándar alemán de referencia en diábolos de gran tamaño (130 mm y 270 g en eje fijo). Fabricado con copas gruesas de elastómero irrompible, destaca por su enorme estabilidad en lanzamientos altos, exteriores con viento y rutinas de 2 o 3 diábolos. Además, admite el kit modular Free Hub para transformarlo en un diábolo de rodamiento unidireccional cuando buscas giros largos con una sola pieza.",
+  "comparisonTable": {
+    "caption": "Comparativa del Henrys Circus frente a Henrys Vision y Sundia Shining Triple Bearing.",
+    "headers": [
+      "Modelo",
+      "Peso y Diámetro",
+      "Tipo de Eje",
+      "Fortaleza Principal"
+    ],
+    "rows": [
+      [
+        "Henrys Circus (Fijo / Free)",
+        "270–275 g · 130 mm",
+        "Eje fijo convertible con kit Free Hub",
+        "Resistencia extrema y estabilidad en exteriores"
+      ],
+      [
+        "Henrys Vision",
+        "250 g · 130 mm",
+        "Eje fijo / compatible con kits Henrys",
+        "Copas abiertas translúcidas para LED y menor peso"
+      ],
+      [
+        "Sundia Shining Triple Bearing",
+        "252 g · 128 mm",
+        "Triple rodamiento unidireccional de serie",
+        "Retención de giro y combos técnicos de 1 diábolo"
+      ],
+      [
+        "Henrys Jazz",
+        "235 g · 120 mm",
+        "Eje fijo de aluminio",
+        "Tamaño medio ágil para jóvenes y principiantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Circus Free",
+      "badge": "Estándar Indestructible",
+      "bestFor": "Malabaristas que entrenan al aire libre, lanzan a gran altura y quieren elegir entre eje fijo o rodamiento",
+      "weightSpec": "270 g (Fijo) / 275 g (con kit Free)",
+      "sizeSpec": "130 mm diámetro × 145 mm largo",
+      "materialSpec": "Copas de elastómero termoplástico (TPE) + eje acero/aluminio",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "50–70 € / USD",
+      "keySpecs": [
+        "Copas de TPE de pared gruesa prácticamente inmunes a grietas",
+        "130 mm de diámetro que aportan gran inercia rotacional",
+        "Sistema modular: pasa de eje fijo a rodamiento Free en 2 minutos",
+        "Fabricación alemana con tolerancias de centrado muy constantes"
+      ],
+      "pros": [
+        "Soporta caídas de diez metros sobre asfalto sin deformarse",
+        "Vence el viento lateral en calle o parque mucho mejor que diábolos ligeros",
+        "Versatilidad única al poder usarse en eje fijo para 2–3 diábolos o en Free para 1"
+      ],
+      "cons": [
+        "Sus 270–275 g pueden resultar exigentes para niños pequeños o sesiones largas de Vertax",
+        "La versión con kit Free ofrece algo menos de garganta útil que un Sundia de triple rodamiento"
+      ],
+      "analysis": "Pocas piezas de malabarismo han resistido tanto tiempo en lo más alto de las recomendaciones como el Henrys Circus. Al sostenerlo, transmite de inmediato una sensación de solidez mecánica: el elastómero de sus copas tiene el punto exacto de densidad para no abollarse bajo los dedos, pero absorbe impactos brutales contra el suelo sin sufrir fracturas. En su versión original de eje fijo (270 g), es uno de los mejores diábolos del planeta para lanzamientos altos, rebotes bidireccionales sobre la cuerda y juego con 2 o 3 diábolos, porque su masa de 270 g y sus 130 mm mantienen el plano estable incluso con brisa. Al instalarle el kit Henrys Free Hub (rodamiento unidireccional), el carácter cambia para favorecer combinaciones largas con un solo diábolo, nudos y grinds sin perder velocidad tan rápido. No es tan nervioso como un Sundia de 250 g en trucos técnicos rápidos, pero su fiabilidad a lo largo de los años es difícilmente igualable.",
+      "queryES": "Henrys Circus Free diabolo",
+      "queryUS": "Henrys Circus Free diabolo"
+    },
+    {
+      "name": "Henrys Vision",
+      "badge": "Alternativa Ligera e Iluminable",
+      "bestFor": "Quienes buscan diámetro de 130 mm con 20 g menos de peso y posibilidad de añadir módulos LED",
+      "weightSpec": "250 g",
+      "sizeSpec": "130 mm diámetro × 145 mm largo",
+      "materialSpec": "Copas de plástico translúcido con nervios abiertos + eje aluminio",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "42–55 € / USD",
+      "keySpecs": [
+        "20 gramos más ligero que el Circus clásico manteniendo 130 mm",
+        "Diseño de copas con aberturas para efectos visuales y LED",
+        "Menor fatiga en muñeca durante rutinas de 2 y 3 diábolos",
+        "Compatible con los mismos bujes y kits de eje Henrys"
+      ],
+      "pros": [
+        "Más ágil para acelerar y corregir en secuencias de varios diábolos",
+        "Excelente difusión de luz con kits LED en espectáculos nocturnos",
+        "Misma precisión de fabricación alemana que el Circus"
+      ],
+      "cons": [
+        "Copas algo menos tolerantes a golpes extremos en asfalto que el TPE macizo del Circus",
+        "Menor inercia en lanzamientos muy altos con viento"
+      ],
+      "analysis": "El Henrys Vision nació como respuesta directa dentro de la propia marca para quienes amaban el tamaño de 130 mm del Circus pero querían aligerar el conjunto hasta los 250 g. Esos 20 gramos de diferencia se notan claramente al trabajar con dos o tres diábolos en cascada alta, donde el cansancio de antebrazo llega más tarde y las correcciones de inclinación requieren menos esfuerzo. Sus copas translúcidas con estructura abierta también permiten instalar módulos de luz con un resultado visual muy limpio. A cambio, pierde parte de esa indestructibilidad legendaria del Circus en impactos violentos sobre piedra o cemento y tiene un punto menos de aplomo frente a rachas de viento. Si entrenas en interior o haces 2–3 diábolos, el Vision es tentador; para todo terreno y uso diario duro, el Circus sigue mandando.",
+      "queryES": "Henrys Vision diabolo",
+      "queryUS": "Henrys Vision diabolo"
+    },
+    {
+      "name": "Sundia Shining Triple Bearing",
+      "badge": "Rey del Rodamiento Técnico",
+      "bestFor": "Especialistas en 1 diábolo técnico, látigos, grinds y combinaciones rápidas de cuerda",
+      "weightSpec": "252 g",
+      "sizeSpec": "128 mm diámetro × 146 mm largo",
+      "materialSpec": "Copas de TPU translúcido + triple rodamiento unidireccional",
+      "levelSpec": "Principiante avanzado a Profesional",
+      "priceRange": "50–65 € / USD",
+      "keySpecs": [
+        "Triple rodamiento de serie con giro muy prolongado",
+        "Garganta ancha optimizada para múltiples vueltas de cuerda",
+        "Bujes lisos ideales para finger y stick grinds",
+        "252 g con distribución equilibrada"
+      ],
+      "pros": [
+        "Retención de velocidad claramente superior al Circus con kit Free",
+        "Más permisivo al encadenar varios trucos de cuerda sin reacelerar",
+        "Aceleración rápida y ligera con varillas de carbono"
+      ],
+      "cons": [
+        "No puede convertirse en eje fijo para practicar 2 o 3 diábolos",
+        "Copas más blandas que muestran más desgaste en suelo abrasivo"
+      ],
+      "analysis": "Comparar el Henrys Circus Free con el Sundia Shining Triple Bearing ayuda a entender dos escuelas distintas del diábolo. Mientras el Circus parte de un diseño de eje fijo robusto al que se le añade un rodamiento Free, el Sundia Shining fue concebido desde el primer boceto alrededor de un triple rodamiento ancho. En la práctica, el Shining mantiene las revoluciones durante más tiempo en combos modernos de cuerda, desliza con mayor suavidad sobre las varillas en grinds y facilita trucos con varias vueltas en el eje. Sin embargo, si un día decides practicar dos diábolos o lanzamientos brutales en un parking de asfalto, el Sundia muestra sus límites y el Circus Free saca pecho con su cuerpo de elastómero grueso y su modularidad.",
+      "queryES": "Sundia Shining Triple Bearing diabolo",
+      "queryUS": "Sundia Shining Triple Bearing diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-henrys-circus-es-un-clasico-aleman",
+      "heading": "Por qué el Henrys Circus sigue siendo el estándar alemán tras décadas en escena.",
+      "level": 2,
+      "paragraphs": [
+        "Hablar del Henrys Circus es hablar del diábolo que definió el formato grande moderno de 130 mm. Fabricado en Alemania con estándares de control muy estrictos, su fama no proviene de modas pasajeras, sino de una combinación difícil de igualar entre geometría, masa y durabilidad. Sus copas de elastómero termoplástico (TPE) tienen un grosor calculado para que el peso —270 g en versión de eje fijo— se distribuya de forma uniforme y genere una inercia noble desde las primeras aceleraciones.",
+        "A diferencia de los diábolos baratos de plástico rígido que vibran y rebotan de forma impredecible al golpear el suelo, el elastómero del Circus absorbe el choque sin agrietarse incluso en invierno con temperaturas bajas. Es habitual ver unidades con cinco o diez años de uso en convenciones de malabares que siguen girando perfectamente centradas tras miles de caídas."
+      ],
+      "bullets": [
+        "Diámetro de 130 mm: mayor momento de inercia y mejor visibilidad en escenario.",
+        "Peso de 270 g: aplomo sobresaliente en lanzamientos de gran altura y viento lateral.",
+        "Tornillería y bujes mecanizados de alta precisión que evitan holguras."
+      ]
+    },
+    {
+      "id": "eje-fijo-vs-kit-de-conversion-free",
+      "heading": "Eje fijo frente al kit de conversión Henrys Free Hub: dos personalidades en un cuerpo.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas del ecosistema Henrys es que no te obliga a elegir para siempre. El Circus estándar monta un eje fijo estrecho, perfecto para quienes valoran el control total en ambos sentidos de giro: puedes frenarlo, hacerlo rebotar en sentido inverso, trabajar con dos o tres diábolos a la vez y realizar correcciones instantáneas de inclinación. Además, un eje fijo exige acelerar con buena técnica, lo que construye una base sólida de muñeca.",
+        "Cuando quieres dar el salto a combinaciones más largas con un solo diábolo, entra en juego el kit Henrys Free Hub (o comprar directamente el modelo Henrys Circus Free). Este núcleo sustituye el eje fijo por un rodamiento unidireccional de bolas que desacopla el giro de la cuerda. El peso sube apenas unos 5 gramos hasta los 275 g y el tiempo de giro útil se multiplica, permitiendo encadenar nudos, látigos y grinds con mucha mayor holgura temporal."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si dudas entre comprar el Circus fijo o el Circus Free, recuerda que siempre puedes adquirir el Circus estándar y sumar el kit Free Hub aparte por unos 15–20 €. Así tendrás ambos ejes en tu mochila para adaptar el diábolo según la sesión."
+      }
+    },
+    {
+      "id": "comportamiento-en-lanzamientos-altos-y-exterior",
+      "heading": "Comportamiento en lanzamientos altos, calle y rutinas de varios diábolos.",
+      "level": 2,
+      "paragraphs": [
+        "Donde el Henrys Circus deja atrás a casi cualquier competidor ligero es en el aire libre. Cuando lanzas un diábolo de 210 o 225 gramos a ocho o diez metros en una plaza con algo de viento, la trayectoria suele desviarse con facilidad y la captura exige correr varios pasos. Los 270 g del Circus, sumados al perfil limpio de sus copas de 130 mm, cortan el aire con autoridad y caen prácticamente en la vertical esperada.",
+        "Esa misma inercia lo convierte en un favorito indiscutible para espectáculos de calle y para el trabajo con 2 diábolos en eje fijo. Aunque 270 g multiplicados por dos requieren cierta resistencia física, la estabilidad de cada unidad facilita mantener el ritmo de los lanzamientos altos sin que ninguno pierda el plano prematuramente."
+      ]
+    },
+    {
+      "id": "limitaciones-reales-del-circus-y-circus-free",
+      "heading": "Limitaciones reales que debes conocer antes de elegirlo.",
+      "level": 2,
+      "paragraphs": [
+        "Ningún diábolo es perfecto para todas las disciplinas, y el Circus tiene dos límites claros. El primero es el peso para manos jóvenes o sesiones maratonianas de Vertax: si tienes menos de 11 años o tu objetivo principal es hacer malabares verticales de alta velocidad con varillas muy finas, 270–275 g se sienten pesados y fatigan antes la muñeca que modelos de 240–250 g.",
+        "El segundo matiz afecta específicamente a la versión Circus Free frente a marcas asiáticas especializadas en rodamientos como Sundia. El kit Free Hub de Henrys funciona muy bien y es fiable, pero su garganta central es algo menos abierta y su rodamiento único no alcanza la suavidad extrema de un triple rodamiento diseñado desde cero. Cumple de sobra para un repertorio amplio con un diábolo, pero un competidor puro de trucos modernos de cuerda preferirá la geometría de un Sundia."
+      ]
+    },
+    {
+      "id": "comparativa-circus-free-vs-vision-vs-sundia",
+      "heading": "Comparativa en Amazon: Henrys Circus Free frente a Henrys Vision y Sundia Shining.",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo disponible en Amazon, el Henrys Circus Free compite directamente con el Henrys Vision y con el Sundia Shining Triple Bearing. Frente al Vision, el Circus gana en resistencia bruta y estabilidad con viento, mientras que el Vision ahorra 20 gramos de peso y permite añadir kits LED con mejor difusión luminosa gracias a sus copas caladas.",
+        "Frente al Sundia Shining Triple Bearing, la decisión se resume en entorno y disciplina. Si juegas principalmente en interior, haces un solo diábolo técnico con grinds largos y no necesitas eje fijo, el Sundia Shining te dará más segundos de giro por cada aceleración. Si entrenas en parques, pistas deportivas o asfalto, lanzas muy alto o quieres la opción de usar eje fijo en el futuro, el Henrys Circus es la inversión más longeva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir entre Henrys Circus fijo, Circus Free y accesorios.",
+    "paragraphs": [
+      "Al revisar las ofertas del Henrys Circus en Amazon, presta mucha atención a la descripción del eje. Muchos listados corresponden al Henrys Circus clásico de eje fijo (alrededor de 40–48 €) y otros incluyen ya el kit Free montado (entre 55 y 70 €). Si estás empezando y solo quieres un diábolo robusto para dominar la base, el eje fijo te enseñará mejor técnica; si ya sabes acelerar y quieres disfrutar de giros largos con una sola pieza desde el primer día, ve directo a por el Circus Free.",
+      "Completa el conjunto con unas buenas varillas de aluminio o fibra de carbono y cuerda trenzada de recambio. Los palos básicos de madera que suelen incluirse en packs muy baratos flexan demasiado bajo los 270 g del Circus y hacen que el conjunto pierda precisión en los lanzamientos altos. Con unas varillas rígidas de 32–35 cm sacarás todo el partido a su inercia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Henrys Circus incluye varillas y cuerda al comprarlo en Amazon?",
+      "answer": "Depende del vendedor. De fábrica, Henrys suele comercializar el diábolo suelto sin varillas, aunque muchos distribuidores en Amazon añaden un juego básico de varillas de madera o aluminio y un trozo de cuerda. Revisa siempre la ficha del producto antes de pagar para saber si necesitas pedir unas varillas aparte."
+    },
+    {
+      "question": "¿Puedo convertir un Henrys Circus normal en Henrys Circus Free más adelante?",
+      "answer": "Sí. El sistema de eje de Henrys es modular. Basta con adquirir el kit de conversión Henrys Free Hub, desenroscar las tuercas centrales de tu Circus de eje fijo y sustituir el núcleo central por el eje con rodamiento unidireccional. El proceso lleva apenas dos minutos con una llave fija."
+    },
+    {
+      "question": "¿Es demasiado pesado el Henrys Circus de 270 g para un niño?",
+      "answer": "Para niños menores de 10 o 11 años suele resultar algo pesado y grande, lo que puede cansar sus muñecas tras diez minutos de práctica. En esas edades funcionan mejor diábolos de tamaño medio en torno a 105–120 mm y 200–235 g, como el Henrys Jazz o el Juggle Dream Cyclone Quartz."
+    },
+    {
+      "question": "¿Qué tal aguanta el Henrys Circus los golpes contra asfalto o cemento?",
+      "answer": "Es probablemente el diábolo más resistente de su categoría. Las copas de elastómero termoplástico grueso absorben impactos desde gran altura sin partirse ni deformarse de manera permanente. Aparecerán roces estéticos en el plástico, pero su equilibrio de giro permanecerá intacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

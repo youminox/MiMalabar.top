@@ -1,0 +1,187 @@
+{
+  "id": 186,
+  "slug": "bloqueo-punta-varilla-plato-chino",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aros-y-platos-chinos",
+  "title": "Del Giro en Borde al Bloqueo Central en la Punta del Plato Chino",
+  "metaDescription": "El momento exacto de velocidad acústica en el que debes detener el círculo grande de muñeca para que el plato salte suavemente al centro.",
+  "primaryKeyword": "centrar plato chino en el palo",
+  "secondaryKeywords": [
+    "centrar plato chino en el palo",
+    "aros y platos chinos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre centrar plato chino en el palo.",
+  "amazonBrandsModels": [
+    "Play Spinning Plate"
+  ],
+  "propSpecBadge": {
+    "discipline": "Platos chinos (Spinning Plate)",
+    "weight": "105–125 g por plato",
+    "dimensions": "240–255 mm diámetro · Varilla 50–60 cm",
+    "material": "Polipropileno flexible / TPE y madera o fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para centrar el plato chino en el palo debes acelerar en círculos amplios hasta que el roce en el borde emita un zumbido agudo y continuo. En ese instante, frena de golpe el movimiento circular de la muñeca, baja la mano dos centímetros y deja la varilla completamente vertical. La fuerza centrífuga empujará el borde hacia arriba y la punta encajará sola en la cúpula central.",
+  "comparisonTable": {
+    "caption": "Fases biomecánicas del centrado del plato chino según velocidad angular y señal acústica.",
+    "headers": [
+      "Fase del giro",
+      "Diámetro de muñeca",
+      "Señal acústica y táctil",
+      "Acción correcta"
+    ],
+    "rows": [
+      [
+        "Arranque lento",
+        "18–22 cm",
+        "Golpeteo grave e irregular en el borde",
+        "Acompañar el plato sin forzar ni dar tirones"
+      ],
+      [
+        "Aceleración media",
+        "12–15 cm",
+        "Chasquido rápido, el plato empieza a horizontalizarse",
+        "Mantener el círculo plano paralelo al suelo"
+      ],
+      [
+        "Umbral de centrado",
+        "6–8 cm a 0 cm",
+        "Zumbido agudo constante y vibración fina",
+        "Detener la muñeca en seco y alinear varilla a 90°"
+      ],
+      [
+        "Bloqueo en cúpula",
+        "0–2 cm (microajuste)",
+        "Silencio limpio; el plato gira plano y estable",
+        "Sostener firme y añadir pequeños impulsos si decae"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Spinning Plate (Plato + Varilla)",
+      "badge": "Referencia de Escuela",
+      "bestFor": "Aprendizaje preciso del centrado y trucos de equilibrio",
+      "weightSpec": "115 g (plato) · 35 g (varilla)",
+      "sizeSpec": "250 mm de diámetro · Varilla de 55 cm",
+      "materialSpec": "Polipropileno blando con varilla de madera de haya",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Cúpula central cónica profunda que perdona errores de ángulo",
+        "Borde interior acanalado para guiar la punta durante la aceleración",
+        "Plástico semiblando que absorbe caídas sobre baldosa o asfalto",
+        "Varilla de madera en dos piezas con casquillo metálico opcional"
+      ],
+      "pros": [
+        "Transición muy predecible del borde al centro gracias al perfil interno",
+        "Peso equilibrado que mantiene la inercia sin cansar la muñeca",
+        "Punta redondeada de madera que evita perforar el plástico"
+      ],
+      "cons": [
+        "La varilla de madera ofrece menos flexión que una de fibra de vidrio",
+        "En exteriores con viento lateral pierde estabilidad antes que modelos pesados"
+      ],
+      "analysis": "El Play Spinning Plate destaca en talleres y escuelas de circo porque su geometría interna resuelve el mayor cuello de botella del principiante: el salto del borde a la cúpula. Muchos platos baratos tienen un escalón abrupto entre la pista periférica y el cono central; en este modelo de 250 mm, la pendiente es progresiva y permite sentir con claridad el momento en que la punta abandona el carril exterior. La varilla de madera de 55 cm transmite cada vibración directamente a los dedos, lo que educa el oído y el tacto para detectar el zumbido agudo exacto antes de frenar la muñeca.",
+      "queryES": "Play Spinning Plate plato chino malabares",
+      "queryUS": "Play juggling spinning plate stick"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-plato-no-se-centra-solo-al-principio",
+      "heading": "Por qué el plato chino se queda atrapado en el borde.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas a girar un plato chino, la punta de la varilla apoya en el surco interior del borde exterior, no en el centro. A baja velocidad, la gravedad domina sobre la fuerza centrífuga y el plato cuelga inclinado unos 35 o 45 grados respecto al suelo. Si intentas detener la mano en ese punto para que se centre, el plato simplemente resbalará por la varilla o caerá de lado porque todavía no tiene suficiente momento angular para sostener su propio plano horizontal.",
+        "El error más frecuente consiste en ampliar el círculo de la muñeca cuando el plato ya va rápido. Cuanto mayor es el radio que dibujas con la punta del palo, mayor es la fuerza lateral que empuja la punta contra el borde exterior. Mientras sigas trazando círculos grandes, estarás clavando la varilla en la pista periférica e impidiendo físicamente que la punta viaje hacia la cúpula central."
+      ],
+      "bullets": [
+        "Sujeta la varilla como un lápiz o un florete, con el índice ligeramente adelantado para dirigir el ángulo.",
+        "Mantén el codo pegado al costado y genera el movimiento desde la muñeca, no desde el hombro.",
+        "Evita inclinar la varilla hacia adelante; el eje de giro debe apuntar hacia el techo."
+      ]
+    },
+    {
+      "id": "la-senal-acustica-y-tactil-del-umbral-de-velocidad",
+      "heading": "Cómo identificar la velocidad acústica exacta antes de frenar.",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas mirar el reloj ni contar vueltas para saber cuándo centrar: el propio plato te avisa mediante el sonido. Durante las primeras diez o quince rotaciones, escucharás un golpeteo rítmico grave producido por el rozamiento irregular entre la punta de madera o plástico y la pared interna del borde. A medida que aceleras la muñeca, esa frecuencia sube de tono hasta convertirse en un zumbido continuo, agudo y limpio.",
+        "Al mismo tiempo, notarás en las yemas de los dedos que la resistencia lateral desaparece de golpe. El plato se ha levantado hasta quedar casi paralelo al suelo y su centro de gravedad empieza a alinearse sobre la vertical. Ese segundo exacto en que el zumbido se estabiliza es tu ventana de oportunidad para ejecutar el bloqueo central."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Practica diez veces seguidas el arranque con los ojos cerrados. Escuchar la transición del traqueteo grave al zumbido agudo entrena tu oído mucho más rápido que intentar observar el ángulo del plato."
+      }
+    },
+    {
+      "id": "tecnica-del-frenado-en-seco-y-descenso-de-muneca",
+      "heading": "El frenado en seco y el microdescenso de dos centímetros.",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto percibas el zumbido agudo, detén por completo el movimiento circular de la muñeca. No vayas reduciendo el círculo poco a poco durante cinco segundos, porque eso disipa energía por fricción. Un frenado limpio y firme deja la punta fija en un punto del espacio mientras el plato sigue girando a altas revoluciones por pura inercia.",
+        "Para ayudar a que la punta cruce el escalón interno sin rebotar, acompaña el frenado con un microdescenso vertical de la mano de apenas uno o dos centímetros. Al bajar ligeramente la varilla, liberas la presión contra la pared exterior y permites que la cúpula central del plato descienda y atrape la punta. En menos de medio segundo el ruido cesará por completo y verás el plato girando en silencio absoluto."
+      ],
+      "bullets": [
+        "Frena en un punto neutro frente a tu esternón, con el antebrazo paralelo al suelo.",
+        "Si el plato rebota y vuelve al borde, significa que frenaste con demasiada brusquedad lateral o que aún le faltaba velocidad.",
+        "Una vez centrado, no muevas la varilla durante dos segundos para dejar que el giro se asiente."
+      ]
+    },
+    {
+      "id": "correcciones-cuando-el-plato-pierde-estabilidad-en-la-cupula",
+      "heading": "Cómo reimpulsar sin perder el bloqueo central.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un plato perfectamente centrado pierde velocidad por la resistencia del aire y el mínimo rozamiento en la punta de la cúpula. A los quince o veinte segundos observarás una ligera precesión: el borde empieza a oscilar arriba y abajo como una peonza cansada. Si esperas demasiado, caerá; si actúas a tiempo, puedes devolverle revoluciones sin sacarlo del centro.",
+        "Para reimpulsarlo desde la cúpula, realiza círculos diminutos —de apenas dos o tres centímetros de diámetro— con la muñeca muy relajada, sintiendo el ritmo de giro del plato. En platos de polipropileno blando, también puedes dar un pequeño toque tangencial en el borde con la mano libre o con una segunda varilla, siempre en el mismo sentido de rotación."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-progresion-de-entrenamiento",
+      "heading": "Errores comunes que arruinan el centrado y cómo corregirlos.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más persistente en autodidactas es usar el brazo entero como si batieran un caldero. Al mover el codo y el hombro, el círculo resultante supera los treinta centímetros de diámetro y resulta imposible frenar en seco sin provocar un latigazo en la punta de la varilla. Si te ocurre, apoya el codo contra las costillas o entrena sentado para aislar exclusivamente la articulación de la muñeca.",
+        "Otro problema habitual aparece al utilizar varillas demasiado flexibles o deformadas. Una varilla curvada introduce vibraciones parásitas justo en el instante del frenado y escupe el plato fuera de la cúpula. Revisa que tu palo esté recto antes de cada sesión y limpia el polvo de la cúpula interior para mantener un rozamiento predecible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado debo girar la muñeca para centrar el plato chino?",
+      "answer": "Si eres diestro, lo más natural es girar en sentido horario (visto desde arriba) o antihorario según te resulte más cómodo en la flexión de muñeca; ambos funcionan exactamente igual porque los platos son simétricos. Lo único importante es no invertir el sentido una vez iniciado el giro."
+    },
+    {
+      "question": "¿Por qué el plato sale volando cuando freno la mano?",
+      "answer": "Suele ocurrir porque al frenar realizas un pequeño tirón hacia atrás o hacia arriba con el brazo. La detención debe ser firme pero neutra, acompañada de un ligero descenso de uno o dos centímetros para que la cúpula encaje sobre la punta."
+    },
+    {
+      "question": "¿Es mejor aprender a centrar con varilla de madera o de fibra de vidrio?",
+      "answer": "La madera de haya ofrece mayor rigidez y transmite con más nitidez el zumbido del borde, facilitando aprender el momento exacto del bloqueo. La fibra de vidrio amortigua más los rebotes y resulta útil después para lanzamientos y rebotes."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda un principiante en lograr su primer bloqueo limpio?",
+      "answer": "Con un plato de 240 a 255 mm y cúpula bien definida, la mayoría de personas consigue su primer centrado estable en una sesión de quince a veinte minutos dedicando atención al sonido del borde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aros-de-malabares-amazon",
+    "mejores-platos-chinos-de-malabares",
+    "henrys-aros-malabares-32cm",
+    "juggle-dream-plato-chino-varilla"
+  ]
+}

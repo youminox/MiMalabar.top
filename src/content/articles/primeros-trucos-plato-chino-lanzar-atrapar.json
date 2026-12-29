@@ -1,0 +1,221 @@
+{
+  "id": 44,
+  "slug": "primeros-trucos-plato-chino-lanzar-atrapar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aros-y-platos-chinos",
+  "title": "Primeros Trucos con Plato Chino: Lanzar, Pasar Bajo la Pierna y Más",
+  "metaDescription": "Aprende a lanzar el plato chino al aire y volver a calzarlo en la varilla, cambiarlo de mano y pasarlo por debajo de la pierna sin que pierda giro.",
+  "primaryKeyword": "trucos con plato chino malabares",
+  "secondaryKeywords": [
+    "trucos con plato chino malabares",
+    "aros y platos chinos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre trucos con plato chino malabares.",
+  "amazonBrandsModels": [
+    "Henrys Spinning Plate"
+  ],
+  "propSpecBadge": {
+    "discipline": "Plato Chino / Spinning Plate",
+    "weight": "105–125 g",
+    "dimensions": "25 cm diámetro · varilla 50 cm",
+    "material": "Polipropileno flexible + varilla de fibra o madera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1603,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar los primeros trucos con plato chino necesitas una velocidad de rotación alta antes de liberar la varilla y un eje perfectamente vertical. Empieza lanzando el plato a apenas 40 centímetros de altura mediante un impulso seco de muñeca hacia arriba, recibe el centro del hueco con la punta de la varilla acompañando la caída con una ligera flexión de rodillas y mantén siempre la vista en el borde inferior del disco.",
+  "comparisonTable": {
+    "caption": "Progresión técnica de los cinco primeros trucos con plato chino.",
+    "headers": [
+      "Truco",
+      "Velocidad previa",
+      "Altura / Amplitud",
+      "Punto crítico de fallo"
+    ],
+    "rows": [
+      [
+        "Lanzar y calzar básico",
+        "Media-alta (sin bamboleo)",
+        "40–60 cm sobre la punta",
+        "Golpear el borde en lugar del cono central"
+      ],
+      [
+        "Paso por debajo de la pierna",
+        "Alta (giro estable)",
+        "Elevación de rodilla a 90°",
+        "Inclinar el torso y perder la vertical de la varilla"
+      ],
+      [
+        "Cambio de mano (Body Transfer)",
+        "Media-alta",
+        "Transferencia a altura del pecho",
+        "Frenar el giro al soltar la primera varilla"
+      ],
+      [
+        "Giro en el dedo (Finger Spin)",
+        "Máxima",
+        "A la altura del rostro",
+        "Uña o yema descentrada del eje cónico"
+      ],
+      [
+        "Lanzamiento detrás de la espalda",
+        "Alta",
+        "70–90 cm en vertical",
+        "Lanzar con ángulo hacia atrás en lugar de recto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Spinning Plate",
+      "badge": "Estándar Profesional",
+      "bestFor": "Malabaristas que buscan estabilidad giroscópica para lanzamientos",
+      "weightSpec": "110 g (plato)",
+      "sizeSpec": "25 cm diámetro · varilla de 50 cm",
+      "materialSpec": "Plástico blando TPE/PP con varilla de madera",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": [
+        "Centro cónico profundo de 14 mm",
+        "Borde exterior grueso para mayor inercia",
+        "Varilla de madera de haya de 8 mm",
+        "Resistente a caídas sobre asfalto"
+      ],
+      "pros": [
+        "Mantiene la rotación durante más segundos que los platos rígidos baratos",
+        "El cono central guía la punta de la varilla en las recepciones aéreas",
+        "Material flexible que no se agrieta en exteriores"
+      ],
+      "cons": [
+        "La varilla de madera puede astillarse si se pisa con fuerza",
+        "No incluye estuche de transporte"
+      ],
+      "analysis": "El plato chino de Henrys destaca por su distribución de masa perimetral: concentra el peso en el anillo exterior para generar un efecto volante mucho más duradero. Cuando practicas lanzamientos y recepciones, ese extra de inercia te regala dos o tres segundos adicionales para corregir el ángulo de entrada. Su copa central tiene una pendiente suave que perdona pequeños errores de puntería al volver a calzar la varilla en movimiento.",
+      "queryES": "Henrys Spinning Plate plato chino malabares",
+      "queryUS": "Henrys Spinning Plate juggling"
+    },
+    {
+      "name": "Juggle Dream Spinning Plate + Varilla de Fibra",
+      "badge": "Mejor para Exteriores",
+      "bestFor": "Quienes entrenan lanzamientos altos y pasos bajo la pierna",
+      "weightSpec": "115 g",
+      "sizeSpec": "25,5 cm · varilla de fibra de 52 cm",
+      "materialSpec": "Polipropileno flexible + varilla de fibra de vidrio",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Varilla flexible irrompible en dos tramos o pieza única",
+        "Punta redondeada de baja fricción",
+        "Alta visibilidad en colores neón",
+        "Labio interior antideslizante para arranque rápido"
+      ],
+      "pros": [
+        "La varilla de fibra amortigua el impacto al atrapar el plato",
+        "Muy fácil de acelerar en menos de tres segundos",
+        "Precio accesible para practicar con dos platos a la vez"
+      ],
+      "cons": [
+        "La flexión excesiva de la varilla exige muñeca firme al lanzar",
+        "Se raya antes que los modelos de goma blanda"
+      ],
+      "analysis": "Este conjunto resulta muy cómodo para aprender trucos aéreos porque la varilla de fibra de vidrio actúa como un pequeño muelle al recibir el plato. En lugar de rebotar de forma seca cuando el disco cae con fuerza, la punta cede unos milímetros y facilita el encaje en el hueco central. Además, su borde interior ofrece buen agarre para relanzar el giro mediante un movimiento circular corto después de cada truco.",
+      "queryES": "Juggle Dream plato chino varilla fibra",
+      "queryUS": "Juggle Dream spinning plate fiberglass stick"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-velocidad-y-eje-vertical",
+      "heading": "Preparación antes de soltar: velocidad de giro y eje vertical.",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier truco aéreo con plato chino falla si intentas ejecutarlo mientras el disco todavía oscila como una campana. Antes de pensar en lanzar o mover la varilla por debajo de una pierna, necesitas generar un giro limpio y silencioso. Sujeta la varilla a unos diez centímetros de la base, dibuja círculos amplios con la muñeca y ve reduciendo el radio hasta que el plato se nivele por completo en horizontal.",
+        "Una vez centrado, dedica tres o cuatro segundos extra a acelerar el giro mediante pequeños toques circulares con la punta en el borde interno del cono. Si el plato pesa unos 110 gramos, ese impulso adicional crea suficiente estabilidad giroscópica para que mantenga su plano horizontal durante cinco a siete segundos en el aire sin cabecear."
+      ],
+      "bullets": [
+        "Detén el movimiento de muñeca medio segundo antes de lanzar para verificar que la varilla está vertical.",
+        "Comprueba que no hay viento lateral fuerte si practicas en parque, ya que desestabiliza la caída.",
+        "Mantén el codo pegado al costado al inicio para evitar impulsos diagonales involuntarios."
+      ]
+    },
+    {
+      "id": "lanzar-y-atrapar-en-la-varilla",
+      "heading": "Cómo lanzar el plato al aire y calzarlo en la varilla.",
+      "level": 2,
+      "paragraphs": [
+        "El primer lanzamiento debe ser modesto: entre 40 y 60 centímetros por encima de la punta de la varilla. Empuja el plato hacia arriba con una extensión vertical del antebrazo y un leve golpe seco de muñeca al final del recorrido, sin inclinar el palo hacia delante ni hacia atrás. Cuanto más recta sea la subida, más predecible será la trayectoria de descenso.",
+        "Para atraparlo, no dejes la varilla rígida esperando el choque. Coloca la punta justo debajo del centro del plato y, en el instante en que haga contacto con el cono inferior, acompaña la caída bajando la mano unos diez centímetros y flexionando ligeramente las rodillas. Esa amortiguación absorbe la energía cinética del descenso e impide que el plato rebote fuera del eje."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si fallas las recepciones sistemáticamente hacia delante, mira el punto brillante del centro inferior del plato en lugar del borde exterior; tu mano seguirá automáticamente la línea de tu mirada."
+      }
+    },
+    {
+      "id": "paso-por-debajo-de-la-pierna",
+      "heading": "Paso por debajo de la pierna sin perder la horizontal.",
+      "level": 2,
+      "paragraphs": [
+        "El paso bajo la pierna puede hacerse con el plato apoyado en la varilla o mediante un pequeño lanzamiento. Para la versión con apoyo continuo, eleva la rodilla derecha hacia el pecho manteniendo la espalda erguida, sin encorvarte hacia el suelo. Con la mano izquierda sosteniendo la varilla en vertical, pásala por debajo del muslo levantado y recíbela con la mano derecha al otro lado.",
+        "La clave biomecánica está en el intercambio de manos justo debajo de la pierna: la mano que entrega no debe inclinar el palo más de cinco grados. Si practicas con una varilla de unos 50 centímetros, tendrás margen suficiente para deslizarla por debajo del muslo sin rozar la rodilla ni el gemelo. Una vez dominado el cruce limpio, añade un pequeño salto o combina el paso con un lanzamiento vertical sobre el muslo."
+      ],
+      "bullets": [
+        "Eleva la pierna hacia la varilla, nunca bajes la varilla hacia una pierna a medio levantar.",
+        "Realiza el cambio de mano con un agarre suave usando solo pulgar, índice y corazón.",
+        "Recupera la velocidad de giro inmediatamente al salir del cruce con dos vueltas rápidas de muñeca."
+      ]
+    },
+    {
+      "id": "cambio-de-mano-y-giro-en-el-dedo",
+      "heading": "Cambio de mano, detrás de la espalda y giro en el dedo.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya atrapas con seguridad lanzamientos bajos, el siguiente paso natural es pasar el plato de la varilla a tu dedo índice. Acelera el plato al máximo, lánzalo apenas 30 centímetros y sustituye rápidamente la varilla por la punta del dedo índice ligeramente flexionado, manteniendo la uña hacia abajo para reducir la fricción. La piel seca desliza peor que la uña o un dedal de tela fina, así que procura tocar el centro cónico con la zona más lisa de la falange.",
+        "Para el truco detrás de la espalda, gira los hombros unos treinta grados y realiza el lanzamiento con la mano dominante desde atrás hacia arriba, buscando que el plato aparezca por encima de tu hombro contrario. Este ajuste de ángulo visual te permite ver el disco en el punto más alto de la parábola y recibirlo delante del pecho con la varilla lista en la mano contraria."
+      ]
+    },
+    {
+      "id": "rutina-de-encadenamiento-y-errores",
+      "heading": "Rutina de encadenamiento y errores técnicos más comunes.",
+      "level": 2,
+      "paragraphs": [
+        "Unir tres trucos seguidos sin que el plato caiga requiere gestionar la energía restante. Cada recepción consume entre un 15 % y un 25 % de la velocidad de rotación por el roce en la punta. Por eso conviene intercalar tres giros de muñeca de recarga entre un lanzamiento y un paso bajo la pierna. Una secuencia sólida para tu primera rutina consiste en: arranque limpio, lanzamiento bajo, tres vueltas de recarga, paso por debajo de la pierna derecha y transferencia final al dedo índice.",
+        "El error más habitual al empezar es mover todo el brazo como un remo en lugar de aislar la muñeca durante la recarga, lo que introduce vibraciones laterales difíciles de corregir. El segundo fallo frecuente es mirar la mano que sostiene la varilla en vez del plato: confía en la propiocepción de tu brazo y mantén siempre los ojos en el centro del disco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el plato rebota cuando intento atraparlo con la varilla?",
+      "answer": "Ocurre porque mantienes el brazo rígido en el momento del impacto o porque la punta golpea fuera del cono central. Para evitarlo, acompaña el descenso bajando la mano unos centímetros justo al tocar el plato y flexiona suavemente las rodillas para absorber la caída."
+    },
+    {
+      "question": "¿Es mejor una varilla de madera o de fibra de vidrio para hacer trucos?",
+      "answer": "La varilla de fibra de vidrio ofrece una ligera flexión que perdona mejor los impactos al atrapar lanzamientos altos y soporta golpes sin romperse. La de madera ofrece un tacto más rígido y preciso para giros muy rápidos o trucos de equilibrio en la barbilla, aunque es algo más frágil."
+    },
+    {
+      "question": "¿Cuánto tiempo gira un plato chino antes de perder estabilidad?",
+      "answer": "Un plato de unos 110 gramos con buen peso perimetral puede girar entre 20 y 35 segundos sin impulso adicional una vez estabilizado en horizontal. Si realizas lanzamientos o transferencias, la fricción reduce ese margen, por lo que conviene recargar el giro cada dos trucos."
+    },
+    {
+      "question": "¿Puedo aprender estos trucos con un plato rígido de juguete?",
+      "answer": "Es posible hacer lanzamientos muy bajos, pero los platos rígidos y ligeros (menos de 80 gramos) pierden velocidad enseguida y se rompen con facilidad al caer sobre suelo duro. Un plato flexible de polipropileno o TPE de 25 centímetros facilita muchísimo la progresión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aros-de-malabares-amazon",
+    "mejores-platos-chinos-de-malabares",
+    "henrys-aros-malabares-32cm",
+    "juggle-dream-plato-chino-varilla"
+  ]
+}

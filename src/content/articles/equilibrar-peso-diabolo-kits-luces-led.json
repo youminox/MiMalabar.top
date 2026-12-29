@@ -1,0 +1,183 @@
+{
+  "id": 252,
+  "slug": "equilibrar-peso-diabolo-kits-luces-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Cómo Montar y Equilibrar Kits LED en tu Diábolo sin Vibraciones",
+  "metaDescription": "Ajuste de tornillería central y distribución simétrica de baterías al añadir módulos luminosos laterales para evitar bamboleo en giros rápidos.",
+  "primaryKeyword": "equilibrar diabolo con luces led",
+  "secondaryKeywords": [
+    "equilibrar diabolo con luces led",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre equilibrar diabolo con luces led.",
+  "amazonBrandsModels": [
+    "Juggle Dream LED Diabolo Kit"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo LED",
+    "weight": "+28–45 g extra por par de kits",
+    "dimensions": "Compatible con diábolos estándar de 120–135 mm",
+    "material": "Policarbonato + placa LED + baterías LiPo / botón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para equilibrar un diábolo con luces LED sin vibraciones, ambos módulos deben tener el mismo peso exacto (diferencia menor a 1 gramo) y montarse centrados sobre el eje sin holguras. Aprieta la tuerca central de forma progresiva hasta que los discos LED queden firmes contra las cazoletas, asegurando que las pilas o baterías estén simétricas respecto al eje de rotación.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de vibraciones al montar kits LED en un diábolo y cómo corregirlas.",
+    "headers": [
+      "Síntoma al acelerar",
+      "Causa mecánica probable",
+      "Impacto en el giro",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Bamboleo rápido (wobble) constante",
+        "Placa LED descentrada respecto al eje",
+        "Pérdida rápida de velocidad y ruido en la cuerda",
+        "Aflojar tuerca, centrar disco guía y volver a apretar"
+      ],
+      [
+        "El diábolo se inclina hacia un lado",
+        "Desequilibrio de peso entre copa izquierda y derecha",
+        "Corrección continua en el plano vertical",
+        "Pesar ambos kits con pilas y compensar con arandela"
+      ],
+      [
+        "Zumbido metálico al alcanzar alta RPM",
+        "Tuerca central floja o placa vibrando contra el TPE",
+        "Riesgo de soltarse en lanzamientos altos",
+        "Añadir junta tórica de goma y apretar con llave de vaso"
+      ],
+      [
+        "Apagado intermitente en golpes",
+        "Contacto flojo en portapilas tipo botón",
+        "Fallo visual durante trucos de impacto",
+        "Usar kits recargables USB o calzar batería con espuma EVA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Kit de Luces LED para Diábolo",
+      "badge": "Kit Universal Fiable",
+      "bestFor": "Transformar diábolos translúcidos (Cyclone, Sundia o Henrys) en equipos luminosos equilibrados",
+      "weightSpec": "32 g el par completo",
+      "sizeSpec": "Diámetro 56 mm · rosca M6 estándar",
+      "materialSpec": "Policarbonato transparente + diodos multicolor",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Compatible con la mayoría de ejes estándar de diábolo",
+        "Baterías internas recargables o de botón según versión",
+        "Peso ligero de unos 16 g por módulo lateral",
+        "Instalación directa sustituyendo los tapones laterales"
+      ],
+      "pros": [
+        "Añade masa en los extremos aumentando la inercia de giro",
+        "Muy luminoso en diábolos de copas traslúcidas",
+        "Fácil de desmontar para entrenar de día sin peso extra"
+      ],
+      "cons": [
+        "Requiere llave de vaso de 10 mm para un apriete firme",
+        "Los impactos directos contra cemento pueden dañar el interruptor"
+      ],
+      "analysis": "El kit de luces LED de Juggle Dream es la solución estándar para iluminar diábolos de tamaño medio y grande con copas traslúcidas. Al sustituir los tapones plásticos originales por estas placas electrónicas, añades alrededor de 16 gramos en cada lateral. Lejos de ser un problema, ese peso extra en el perímetro exterior ayuda a que el diábolo mantenga la estabilidad giroscópica durante más tiempo, siempre y cuando ambos módulos queden perfectamente centrados sobre la tornillería.",
+      "queryES": "Juggle Dream kit luces LED diabolo",
+      "queryUS": "Juggle Dream LED diabolo light kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-equilibrio-rotacional-diabolo",
+      "heading": "Por qué un gramo de desajuste arruina el giro a altas revoluciones.",
+      "level": 2,
+      "paragraphs": [
+        "Un diábolo bien acelerado supera con facilidad las 1,500 revoluciones por minuto. A esa velocidad angular, cualquier pequeña asimetría en la distribución de masa genera una fuerza centrífuga desequilibrada que se traduce en vibraciones perceptibles en las baquetas. Cuando montas un kit LED lateral, estás añadiendo placas electrónicas, diodos y baterías justo en los extremos del eje.",
+        "Si uno de los dos módulos pesa dos gramos más que el otro, o si el orificio central del kit queda desplazado medio milímetro respecto al eje de acero, el diábolo empezará a cabecear (wobble). Además de resultar molesto al tacto, esa vibración disipa energía cinética y hace que pierdas velocidad de giro mucho antes de terminar tu combinación."
+      ],
+      "bullets": [
+        "Comprueba que las copas del diábolo sean translúcidas o semitransparentes para dejar pasar la luz.",
+        "Pesa ambos módulos con sus pilas puestas en una báscula de precisión antes de montarlos.",
+        "Asegúrate de que no falte ninguna arandela de goma entre el módulo y la copa."
+      ]
+    },
+    {
+      "id": "preparacion-y-desmontaje-eje",
+      "heading": "Preparación del eje y desmontaje seguro de los tapones.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de instalar el kit luminoso, limpia a fondo la cuerda y desmonta las tuercas laterales del diábolo con una llave de vaso adecuada (normalmente de 10 mm o 13 mm según la marca). Coloca todas las piezas en orden sobre una mesa para no perder las arandelas metálicas ni los espaciadores internos del rodamiento.",
+        "Revisa el estado de las cazoletas de plástico: si tu diábolo tiene muchas caídas y los bordes interiores donde apoya la tuerca están deformados, líjalos suavemente para que la placa LED asiente totalmente plana. Nunca montes un módulo luminoso sobre rebabas de plástico o restos de arena."
+      ],
+      "callout": {
+        "label": "Precaución de montaje",
+        "text": "En diábolos con triple rodamiento (como Sundia o Cyclone Quartz), ten cuidado de no apretar la tuerca tan fuerte que bloquees el giro libre del carrete central."
+      }
+    },
+    {
+      "id": "montaje-simetrico-y-ajuste-tornilleria",
+      "heading": "Montaje simétrico y apriete progresivo de la tornillería.",
+      "level": 2,
+      "paragraphs": [
+        "Coloca cada módulo LED en su lateral comprobando que el anillo central encaja sin holguras sobre la rosca del eje. Si notas un pequeño juego radial, envuelve la base de la rosca con una vuelta fina de cinta de teflón o usa una arandela centradora de plástico para eliminar cualquier desplazamiento lateral.",
+        "Aprieta las tuercas de ambos lados de forma alterna: media vuelta en el lado izquierdo, media vuelta en el derecho. Una vez que ambos kits hagan tope contra las copas, da un último cuarto de vuelta firme. En los modelos con baterías tipo botón, verifica antes de cerrar que las pilas no bailen dentro de su alojamiento."
+      ],
+      "bullets": [
+        "Alinea los interruptores de encendido en la misma posición relativa en ambas copas.",
+        "Si el kit usa batería recargable por USB, deja libre el acceso al puerto sin forzar el plástico.",
+        "Comprueba que el eje gire suave con los dedos antes de subir el diábolo a la cuerda."
+      ]
+    },
+    {
+      "id": "prueba-dinamica-y-correccion-wobble",
+      "heading": "Prueba dinámica: cómo detectar y corregir el bamboleo.",
+      "level": 2,
+      "paragraphs": [
+        "Enciende ambos kits y acelera el diábolo en la cuerda hasta alcanzar una velocidad media-alta. Observa el perfil del diábolo desde un lateral y escucha el sonido que produce: un diábolo equilibrado emite un silbido limpio y uniforme, mientras que uno descentrado genera un zumbido intermitente y hace vibrar las baquetas.",
+        "Para localizar qué lado está provocando el desequilibrio, apoya suavemente la uña o la punta de una baqueta cerca del borde exterior de cada copa mientras gira. Si una copa dibuja un círculo perfecto y la otra oscila hacia los lados, detén el diábolo, afloja ligeramente ese módulo, gíralo 90 grados sobre el eje y vuelve a apretar."
+      ]
+    },
+    {
+      "id": "cuidado-baterias-y-lanzamientos-altos",
+      "heading": "Mantenimiento de baterías y protección en lanzamientos altos.",
+      "level": 2,
+      "paragraphs": [
+        "Los kits LED añaden peso útil para mantener la inercia, pero también hacen que las caídas sobre suelo duro sean más exigentes para la electrónica. Si practicas lanzamientos altos (high toss) o látigos en exterior, entrena sobre césped o tarima y evita golpes secos directos sobre las tapas transparentes.",
+        "Cuando termines la sesión nocturna, apaga siempre ambos módulos y no dejes las baterías LiPo descargadas durante semanas. Un par de minutos de revisión de tornillería antes de cada espectáculo te garantizará un giro sedoso, silencioso y sin sorpresas a oscuras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cualquier diábolo sirve para instalar un kit de luces LED?",
+      "answer": "No todos. Necesitas un diábolo con copas translúcidas o transparentes (como el Juggle Dream Cyclone Quartz o Sundia Shining) para que la luz atraviese el plástico, y un diámetro de rosca compatible con el orificio del kit."
+    },
+    {
+      "question": "¿Afecta el peso del kit LED al aprendizaje de trucos?",
+      "answer": "Un par de kits suele sumar entre 28 y 45 gramos en total. Al estar repartido en los extremos, aporta mayor estabilidad giroscópica y hace que el diábolo tarde más en frenarse, aunque requiere algo más de esfuerzo en aceleraciones iniciales."
+    },
+    {
+      "question": "¿Es mejor un kit LED recargable por USB o uno de pilas de botón?",
+      "answer": "Los kits recargables por USB ofrecen mayor potencia lumínica y evitan comprar pilas constantemente, además de sufrir menos falsos contactos tras los golpes. Los de pilas de botón son más ligeros y económicos para uso ocasional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 170,
+  "slug": "patrones-passing-3-y-4-malabaristas-feed",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Patrones de Passing para 3 y 4 Malabaristas: Feed en Y y Estrella",
+  "metaDescription": "Diagrama de tiempos para el feed clásico de 1 alimentador y 2 receptores, rotaciones en triángulo y estrella sincronizada de 4 personas.",
+  "primaryKeyword": "patrones passing 3 malabaristas feed",
+  "secondaryKeywords": [
+    "patrones passing 3 malabaristas feed",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre patrones passing 3 malabaristas feed.",
+  "amazonBrandsModels": [
+    "Play PX3 Sirius"
+  ],
+  "propSpecBadge": {
+    "discipline": "Passing con clavas",
+    "weight": "210–225 g por clava",
+    "dimensions": "52 cm de largo",
+    "material": "Alma PX3 y cuerpo polietileno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El feed en Y para 3 malabaristas se ejecuta en ritmo 4-count (cada cuatro tiempos de mano derecha) alternando el pase entre dos receptores: el alimentador (feeder) lanza un pase al receptor A en el tiempo 1, hace tres lanzamientos propios (selfs) y pasa al receptor B en el siguiente ciclo. En 4 personas, la estrella sincronizada cruza pases diagonales en 2-count o 4-count manteniendo una distancia de 2,8 a 3,2 metros entre líneas.",
+  "comparisonTable": {
+    "caption": "Esquema de ritmos y distancias para patrones de passing con 3 y 4 malabaristas.",
+    "headers": [
+      "Patrón",
+      "Nº Malabaristas",
+      "Clavas totales",
+      "Ritmo de pase"
+    ],
+    "rows": [
+      [
+        "Feed en Y clásico (4-count)",
+        "3 personas",
+        "9 clavas",
+        "Feeder pasa cada 2 tiempos; receptores cada 4"
+      ],
+      [
+        "Triángulo rotativo (runaround)",
+        "3 personas",
+        "9 clavas",
+        "Pase cada 4 tiempos con desplazamiento"
+      ],
+      [
+        "Estrella sincronizada (4-count)",
+        "4 personas",
+        "12 clavas",
+        "Pases cruzados en diagonal cada 4 tiempos"
+      ],
+      [
+        "Feed de 1 a 3 en abanico",
+        "4 personas",
+        "12 clavas",
+        "Feeder en 2-count; receptores en 6-count"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Sirius",
+      "badge": "Estándar de Passing",
+      "bestFor": "Malabaristas de grupo y convenciones",
+      "weightSpec": "220 g c/u",
+      "sizeSpec": "52 cm · Cuerpo corto",
+      "materialSpec": "Alma flexible PX3 + mango envuelto",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "85–105 € / USD (set 3)",
+      "keySpecs": [
+        "Alma interna irrompible de poliamida PX3",
+        "Mango envuelto en cinta acolchada de 1,8 mm",
+        "Giro rápido gracias al cuerpo corto Sirius",
+        "Topes de goma EPDM absorbentes de impacto"
+      ],
+      "pros": [
+        "Absorbe vibraciones en recepciones fuertes de passing",
+        "Mantiene el equilibrio incluso tras cientos de caídas en asfalto",
+        "Colores flúor de alta visibilidad para pases largos"
+      ],
+      "cons": [
+        "Precio superior a modelos escolares de una pieza",
+        "El cuerpo corto gira más rápido que una Henrys Pirouette"
+      ],
+      "analysis": "En sesiones grupales de passing, las clavas sufren colisiones constantes en el aire y recepciones descentradas por el mango o el cuerpo. La Play PX3 Sirius destaca precisamente por su alma flexible de poliamida: en lugar de astillarse como la madera de haya ante un choque cruzado, flexiona ligeramente y vuelve a su eje recto. Su peso de 220 gramos y longitud de 52 centímetros ofrecen suficiente inercia para cruzar 3,5 metros con viento suave sin resultar pesadas para la muñeca durante ensayos de una hora.",
+      "queryES": "Play PX3 Sirius clavas malabares",
+      "queryUS": "Play PX3 Sirius juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-del-feed-en-y",
+      "heading": "Arquitectura temporal del feed en Y para 3 malabaristas.",
+      "level": 2,
+      "paragraphs": [
+        "El feed en Y (también llamado Y-feed o triángulo con alimentador) resuelve el problema de repartir 9 clavas entre tres personas con un ritmo estable y predecible. En la configuración estándar, un malabarista actúa como alimentador (feeder) situado en el vértice frontal, mientras los otros dos receptores (A y B) se colocan formando un ángulo de unos 60 grados respecto al eje del alimentador, separados entre 2,5 y 3 metros entre sí.",
+        "La clave matemática del patrón reside en la asimetría de frecuencias. Si trabajamos sobre base 4-count (donde cada receptor realiza un pase con su mano derecha cada cuatro lanzamientos totales), el alimentador tiene que enviar un pase en cada ciclo de 2-count: derecha hacia A, izquierda propia, derecha hacia B, izquierda propia. De este modo, mientras el receptor A ejecuta sus tres lanzamientos propios (izquierda, derecha, izquierda), el alimentador ya ha completado su intercambio con B y vuelve a estar disponible para recibir el retorno de A."
+      ],
+      "bullets": [
+        "Inicio sincronizado: los tres participantes arrancan con dos clavas en mano derecha y una en izquierda, lanzando el primer pase del feeder hacia el receptor A.",
+        "Altura de referencia: los pases deben alcanzar entre 1,8 y 2,2 metros sobre el nivel de los hombros para dar margen de lectura.",
+        "Rotación única (single spin): la clava completa exactamente una vuelta de 360 grados desde que sale de la mano hasta que llega al receptor."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si uno de los receptores pierde el compás, el alimentador nunca debe detener sus lanzamientos propios: mantén la cascada base de 3 clavas en tu sitio y reengancha el pase contando en voz alta «y-uno, dos, tres, ¡va!»."
+      }
+    },
+    {
+      "id": "comunicacion-y-correcion-de-angulo",
+      "heading": "Líneas de tiro, contacto visual y corrección de ángulos.",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente cuando tres personas pasan clavas por primera vez es girar el torso en exceso al alternar entre el receptor izquierdo y el derecho. Si el alimentador rota la cadera 45 grados hacia A, su lanzamiento propio siguiente saldrá desviado hacia ese lado y llegará tarde al cambio hacia B. La postura correcta exige mantener las caderas apuntando exactamente a la bisectriz del triángulo (el punto medio entre A y B) y dirigir el pase únicamente con la orientación del antebrazo y la muñeca.",
+        "Para los receptores, el punto de mira no es la mano del alimentador, sino su hombro izquierdo (si ambos pasan con mano derecha en pases rectos). Al apuntar ligeramente a la izquierda del pecho del compañero, la trayectoria natural de la mano derecha deposita el mango justo en la mano izquierda receptora sin obligar al compañero a cruzar el cuerpo."
+      ],
+      "bullets": [
+        "Distancia óptima de iniciación: 2,8 metros medidos desde los pies del alimentador a cada receptor.",
+        "Señal de parada limpia: acordad un «collect» en un tiempo concreto cuando falten 4 pases para cerrar el patrón sin clavas por el suelo."
+      ]
+    },
+    {
+      "id": "triangulo-rotativo-y-runarounds",
+      "heading": "Del feed estático al triángulo rotativo en movimiento.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el trío domina 20 ciclos seguidos de feed en Y sin caídas, el siguiente paso natural es introducir desplazamientos. En el triángulo rotativo, el alimentador lanza un pase doble (double spin) alto y cruzado a uno de los receptores y aprovecha ese tiempo extra en el aire para caminar o trotar hacia la posición vacía, mientras el receptor que recibió el pase alto asume el rol de nuevo alimentador.",
+        "El pase doble añade aproximadamente 0,45 segundos de margen adicional frente al pase simple de 1 giro. Para que el cambio de sitio funcione sin colisiones físicas, los desplazamientos siempre se realizan por el exterior del triángulo o siguiendo el sentido de las agujas del reloj, manteniendo la cabeza erguida y las clavas propias ligeramente más altas durante la caminata."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un pase simple a 3 metros tarda unos 0,65 segundos en volar; un pase doble bien ejecutado eleva el tiempo de vuelo hasta 1,10 segundos, suficiente para dar tres pasos firmes."
+      }
+    },
+    {
+      "id": "estrella-sincronizada-de-4-malabaristas",
+      "heading": "La estrella sincronizada y el feed en abanico con 4 personas.",
+      "level": 2,
+      "paragraphs": [
+        "Con 4 malabaristas y 12 clavas en juego, los patrones más agradecidos visualmente son la estrella sincronizada (cuadrado con pases diagonales) y el feed de 1 contra 3 en abanico. En la estrella sincronizada, los cuatro malabaristas forman un cuadrado de 3 metros de lado mirando hacia el centro. Para evitar que las clavas choquen en el centro exacto del cuadrado, se utiliza una regla de desfases: la pareja Norte-Sur pasa en el tiempo 1, mientras la pareja Este-Oeste espera dos tiempos (pasa en el tiempo 3).",
+        "Por su parte, el feed de 1 a 3 coloca al alimentador frente a un arco de tres receptores (izquierda, centro y derecha). Aquí el alimentador trabaja en 2-count continuo —pasa en cada lanzamiento de mano derecha— mientras cada receptor solo pasa cada 6 tiempos (6-count). Este esquema exige al alimentador una lectura periférica muy afinada y lanzamientos extremadamente limpios para no perder el ritmo."
+      ],
+      "bullets": [
+        "Estrella en 4-count alternado: pareja 1 pasa en tiempos 1-5-9; pareja 2 pasa en tiempos 3-7-11.",
+        "Cruce seguro: cuando dos pases comparten espacio central, uno debe ir ligeramente más alto (double) o desfasado medio segundo."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-rutina-de-ensayo",
+      "heading": "Errores habituales al pasar en grupo y rutina de calentamiento.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno en grupos principiantes es acelerar el tempo cuando un pase llega ligeramente corto. En lugar de dar un paso adelante para atrapar el mango y seguir lanzando al mismo pulso, el receptor se apresura a devolver la clava antes de tiempo, rompiendo la sincronía del alimentador. La regla de oro en passing es respetar el metrónomo interno aunque tengas que mover los pies medio metro para rescatar un lanzamiento impreciso.",
+        "Antes de entrar en patrones de 3 o 4 personas, conviene dedicar cinco minutos a pasar en parejas en 4-count y 2-count lanzando pases planos y precisos al pecho del compañero. Trabajar con clavas idénticas en peso y longitud (como un juego completo de 52 cm y 215–225 gramos) evita que un malabarista reciba de golpe una clava ultraligera después de dos modelos pesados, lo que desajusta la fuerza de la muñeca al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas clavas hacen falta para hacer passing entre 3 malabaristas?",
+      "answer": "El estándar clásico requiere 9 clavas (3 por persona) para mantener una cascada individual continua con intercambios. También existen variantes de iniciación con 7 u 8 clavas para practicar la lectura de tiempos dejando un hueco rítmico, aunque el feed en Y completo funciona con 9 unidades homogéneas."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre 4-count y 2-count en passing?",
+      "answer": "En 4-count (every others), cada malabarista realiza un pase con su mano derecha cada cuatro lanzamientos totales (pase, izquierda, derecha, izquierda). En 2-count, se pasa con la mano derecha en cada ciclo alterno (pase, izquierda, pase, izquierda), duplicando la velocidad del intercambio y reduciendo el margen de error."
+    },
+    {
+      "question": "¿Qué distancia es la ideal para empezar a pasar clavas en grupo?",
+      "answer": "Entre 2,5 y 3,2 metros entre líneas es la medida óptima para pases de rotación única (single spin). Si te colocas demasiado cerca (menos de 2 metros), la clava no tiene tiempo de completar su giro limpio; si te alejas más de 3,5 metros, tendrás que forzar el brazo o pasar a giro doble."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

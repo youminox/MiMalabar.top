@@ -1,0 +1,183 @@
+{
+  "id": 176,
+  "slug": "tecnica-multiplex-lanzar-dos-pelotas-vez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Multiplex en Malabares: Cómo Lanzar Dos Pelotas con Una Mano",
+  "metaDescription": "Técnica de agarre apilado y dividido (split multiplex) para lanzar dos pelotas a la vez con control de separación vertical y salidas espectaculares.",
+  "primaryKeyword": "multiplex malabares dos pelotas",
+  "secondaryKeywords": [
+    "multiplex malabares dos pelotas",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre multiplex malabares dos pelotas.",
+  "amazonBrandsModels": [
+    "Play Sil-X 75mm"
+  ],
+  "propSpecBadge": {
+    "discipline": "Pelotas (Multiplex y Siteswap)",
+    "weight": "120–150 g por pelota",
+    "dimensions": "67–75 mm de diámetro",
+    "material": "PVC blando con silicona líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El multiplex en malabares consiste en lanzar dos o más pelotas simultáneamente desde una misma mano (notado en Siteswap entre corchetes, como [33] o [43]). Para lograr una separación limpia en el aire, coloca una pelota ligeramente adelantada hacia los dedos y la segunda apoyada en la base de la palma: al soltar, la pelota frontal sube más alta o cruza primero, evitando colisiones en el ápice.",
+  "comparisonTable": {
+    "caption": "Principales tipos de lanzamiento multiplex con dos pelotas y su notación Siteswap.",
+    "headers": [
+      "Tipo de multiplex",
+      "Siteswap típico",
+      "Agarre en mano",
+      "Trayectoria de salida"
+    ],
+    "rows": [
+      [
+        "Apilado vertical (Stacked)",
+        "[43] o [52]",
+        "Una encima de otra o punta/talón",
+        "Una sube alta y la otra sale baja"
+      ],
+      [
+        "Dividido lateral (Split)",
+        "[33] o [44]",
+        "Lado a lado en la palma",
+        "Se separan en V hacia lados opuestos"
+      ],
+      [
+        "Multiplex de captura (Catch)",
+        "4[33] o 5[44]",
+        "Recepción conjunta en nido",
+        "Ambas caen al mismo tiempo en la palma"
+      ],
+      [
+        "Duplex paralelo (2up)",
+        "[44] síncrono",
+        "Dos en paralelo sin cruce",
+        "Suben juntas a igual altura para 5+ bolas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Sil-X 75mm",
+      "badge": "Favorita para Multiplex",
+      "bestFor": "Multiplex limpios, rebotes y 3–5 pelotas",
+      "weightSpec": "150 g c/u",
+      "sizeSpec": "75 mm de diámetro",
+      "materialSpec": "PVC rotomoldeado + silicona líquida",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "32–42 € / USD (set 3)",
+      "keySpecs": [
+        "Relleno de silicona líquida al 33% del volumen interno",
+        "Diámetro amplio de 75 mm muy visible en escenario",
+        "Superficie lisa de PVC con agarre neutro sin pegajosidad",
+        "Absorción de impacto al atrapar dos bolas a la vez"
+      ],
+      "pros": [
+        "El relleno líquido amortigua la recepción doble sin rebotes bruscos",
+        "Su forma esférica perfecta sale limpia en lanzamientos apilados",
+        "Muy duradera frente a golpes entre pelotas en el aire"
+      ],
+      "cons": [
+        "75 mm puede resultar grande para manos muy pequeñas",
+        "Rueda si cae al suelo en suelos inclinados"
+      ],
+      "analysis": "Al practicar multiplex, el mayor enemigo es el choque entre pelotas dentro de la mano o en el momento de atrapar dos bolas seguidas en la misma palma. Las Play Sil-X de 75 mm funcionan de maravilla en esta técnica porque su relleno parcial de silicona líquida desplaza el centro de gravedad hacia abajo en el instante del contacto, absorbiendo la energía cinética sin expulsar la segunda pelota de la mano. Además, su diámetro de 75 mm ofrece una referencia táctil muy clara para separar la pelota delantera de la trasera.",
+      "queryES": "Play Sil-X 75mm pelotas malabares",
+      "queryUS": "Play Sil-X 75mm juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-del-agarre-apilado",
+      "heading": "Biomecánica del agarre apilado: punta de dedos frente a palma.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que dos pelotas lanzadas a la vez no choquen entre sí a medio metro de tu mano está en la posición inicial dentro de la palma. En el agarre apilado longitudinal (el más útil para multiplex asimétricos como el [43] o el [52]), la primera pelota se sujeta suavemente entre las yemas del índice, corazón y pulgar, mientras la segunda pelota reposa pegada detrás, sobre el talón de la palma y sujeta por el anular y el meñique.",
+        "Cuando ejecutas el lanzamiento ascendente con el antebrazo, la pelota delantera abandona los dedos una fracción de segundo antes y recibe mayor palanca de muñeca, subiendo más alta (un 4 o un 5 en Siteswap). La pelota trasera sale con menos velocidad y un ángulo más abierto, dibujando un arco bajo y corto (un 2 o un 3). Esa diferencia milimétrica de ángulo y velocidad crea dos carriles independientes en el aire."
+      ],
+      "bullets": [
+        "Nunca aprietes las dos pelotas con fuerza una contra otra: si las comprimes, la fricción hará que salgan pegadas y choquen arriba.",
+        "Practica primero con la mano dominante lanzando una arriba (4) y otra cruzada (3) para atrapar una en cada mano."
+      ]
+    },
+    {
+      "id": "split-multiplex-separacion-en-v",
+      "heading": "Split multiplex: cómo dividir dos pelotas hacia lados opuestos.",
+      "level": 2,
+      "paragraphs": [
+        "El split multiplex (lanzamiento dividido en V) es uno de los recursos más vistosos con 3 y 4 pelotas, ya que da la sensación de que una sola bola se multiplica en el aire. Para ejecutarlo, coloca ambas pelotas lado a lado transversalmente en tu mano: una apoyada entre el pulgar e índice, y la otra entre el corazón, anular y meñique.",
+        "Al lanzar, abre los dedos hacia los lados al tiempo que impulsas hacia arriba: la pelota del lado del pulgar saldrá inclinada unos 20 grados hacia el interior, mientras la del lado del meñique saldrá unos 20 grados hacia el exterior. La clave está en mantener la muñeca plana respecto al suelo en el instante de soltar; si inclinas la mano hacia dentro, ambas pelotas cruzarán juntas y perderás la apertura en V."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si las pelotas chocan justo al salir en el split multiplex, prueba a girar ligeramente los dedos hacia afuera justo en el último centímetro del impulso, como si abrieras un abanico."
+      }
+    },
+    {
+      "id": "progresion-paso-a-paso-con-3-pelotas",
+      "heading": "Progresión en 4 pasos para dominar tu primer multiplex con 3 pelotas.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter el multiplex dentro de una cascada continua de 3 pelotas, conviene aislar el lanzamiento doble con solo dos bolas en la mano derecha y la mano izquierda vacía. Lanza el multiplex [43] de modo que la pelota alta (4) caiga de nuevo en tu mano derecha y la pelota cruzada (3) vaya limpia hacia tu mano izquierda. Repite diez veces seguidas hasta que ambas recepciones sean silenciosas y sin pasos adelante.",
+        "El segundo paso consiste en sostener las 3 pelotas (dos en derecha, una en izquierda), lanzar el multiplex [43] desde la derecha y, mientras ambas vuelan, pasar la pelota única de la mano izquierda hacia la derecha (un 3 normal). Si mantienes la cadencia, habrás ejecutado el patrón clásico 33[43], que vuelve a tu cascada estándar de 3 pelotas de forma fluida."
+      ],
+      "bullets": [
+        "Paso 1: Aísla [43] con 2 pelotas (mano derecha lanza, ambas manos atrapan).",
+        "Paso 2: Ejecuta [43] + lanzamiento simple desde la mano opuesta (33[43]).",
+        "Paso 3: Encadena dos multiplex seguidos alternando derecha e izquierda.",
+        "Paso 4: Prueba el multiplex de salida con 4 pelotas (inicio en [44] o 53[44])."
+      ]
+    },
+    {
+      "id": "recepcion-doble-sin-rebotes",
+      "heading": "Cómo atrapar dos pelotas juntas en la misma mano sin que reboten.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos malabaristas saben lanzar un multiplex aceptable, pero fallan al intentar recoger dos pelotas seguidas en la misma mano (necesario para cerrar trucos o mantener patrones de 4 y 5 bolas). El secreto de la recepción doble reside en amortiguar el primer impacto acompañando la caída con la mano hacia abajo (unos 10–15 cm) y deslizar esa primera bola hacia el hueco del meñique.",
+        "De este modo, la parte frontal de la palma (pulgar e índice) queda libre para recibir la segunda pelota apenas 0,15 segundos después. Aquí es donde unas pelotas blandas tipo beanbag rellenas de mijo o unas híbridas de silicona líquida marcan la diferencia frente a pelotas duras de goma: al no rebotar entre sí dentro de la palma, la segunda bola se asienta suavemente sobre la primera."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-eleccion-de-diametro",
+      "heading": "Errores comunes en multiplex y qué tamaño de pelota facilita el truco.",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al aprender multiplex es lanzar demasiado bajo por miedo a perder el control. Un lanzamiento tímido reduce el tiempo de vuelo y obliga a las manos a correr para atrapar las dos bolas antes de que se separen lo suficiente. Sube la trayectoria de la pelota alta unos 25 centímetros por encima de tu cascada normal para regalar tiempo visual a tus ojos.",
+        "Respecto al tamaño, unas pelotas de 65 a 70 mm resultan más cómodas para manos medianas o pequeñas al alojar dos unidades a la vez. Si prefieres pelotas de escenario de 75 mm, busca modelos de carcasa flexible o beanbags de 12 paneles que se compriman ligeramente en el agarre apilado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se escribe un lanzamiento multiplex en notación Siteswap?",
+      "answer": "En Siteswap se colocan entre corchetes las alturas de todas las pelotas lanzadas simultáneamente desde la misma mano. Por ejemplo, [43] indica que una pelota sale a altura 4 (misma mano) y la otra a altura 3 (cruzada a la mano contraria)."
+    },
+    {
+      "question": "¿Es mejor aprender multiplex con pelotas beanbag o con pelotas duras de escenario?",
+      "answer": "Para empezar, las beanbags rellenas de mijo o las híbridas de silicona líquida (como Sil-X) son mucho más agradecidas porque no rebotan cuando dos pelotas chocan dentro de la palma al atraparlas o al preparar el agarre."
+    },
+    {
+      "question": "¿Se puede hacer multiplex con clavas o aros además de pelotas?",
+      "answer": "Sí, el multiplex con clavas (como los doubles o triples planos desde una mano) y con aros (split rings) es muy habitual en rutinas avanzadas, aunque exige mayor control de ángulo para que los mangos no se enganchen al soltar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

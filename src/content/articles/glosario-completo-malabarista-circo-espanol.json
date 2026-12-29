@@ -1,0 +1,259 @@
+{
+  "id": 273,
+  "slug": "glosario-completo-malabarista-circo-espanol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-y-manipulacion",
+  "title": "Glosario Completo del Malabarista: Más de 60 Términos Técnicos",
+  "metaDescription": "Diccionario práctico español-inglés con todos los conceptos que encontrarás en tutoriales: Cascade, Multiplex, Vertax, Passing, Stall, Qualify y más.",
+  "primaryKeyword": "glosario terminos malabares circo",
+  "secondaryKeywords": [
+    "glosario terminos malabares circo",
+    "accesorios y manipulacion guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre glosario terminos malabares circo.",
+  "amazonBrandsModels": [
+    "Zeekio Pro Juggling Kit"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares y Artes Circenses",
+    "weight": "Multidisciplina",
+    "dimensions": "60+ conceptos técnicos",
+    "material": "Referencia bilingüe ES-EN"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 1974,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vocabulario técnico del malabarismo combina términos en español e inglés procedentes de convenciones circenses internacionales. Conceptos como Cascade (cascada), Flash (lanzar y recoger una vuelta), Qualify (doble ronda completa), Multiplex (varios objetos desde una mano) o Passing (intercambio en pareja) permiten descifrar cualquier tutorial, notación Siteswap o ficha de trucos sin barreras de idioma.",
+  "comparisonTable": {
+    "caption": "Equivalencias clave entre el vocabulario español e inglés en malabares.",
+    "headers": [
+      "Término inglés",
+      "Equivalente en español",
+      "Disciplina principal",
+      "Significado práctico"
+    ],
+    "rows": [
+      [
+        "Cascade",
+        "Cascada",
+        "Pelotas / Clavas / Aros",
+        "Patrón base impar donde cada objeto cruza de una mano a la otra"
+      ],
+      [
+        "Fountain",
+        "Fuente",
+        "Pelotas / Clavas / Aros",
+        "Patrón base par en el que los objetos no cruzan de mano"
+      ],
+      [
+        "Qualify",
+        "Cualificar",
+        "Números altos",
+        "Realizar al menos el doble de capturas que objetos en el aire"
+      ],
+      [
+        "Multiplex",
+        "Multiplex / Múltiple",
+        "Pelotas / Clavas",
+        "Lanzar dos o más objetos simultáneamente desde la misma mano"
+      ],
+      [
+        "Vertax / Excalibur",
+        "Diábolo vertical",
+        "Diábolo",
+        "Girar el diábolo con su eje en posición vertical en lugar de horizontal"
+      ],
+      [
+        "Stall",
+        "Frenada / Parada",
+        "Contact / Poi / Sombreros",
+        "Detener un objeto en equilibrio estático sobre el cuerpo o un punto muerto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeekio Pro Juggling Kit",
+      "badge": "Kit Multidisciplina",
+      "bestFor": "Quienes desean experimentar con pelotas, clavas y aros usando un vocabulario técnico común.",
+      "weightSpec": "120 g pelotas · 215 g clavas",
+      "sizeSpec": "67 mm pelotas · 52 cm clavas · 32 cm aros",
+      "materialSpec": "Cuero sintético, polipropileno y nylon",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Incluye 3 pelotas tipo beanbag, 3 clavas de cuerpo sólido y 3 aros",
+        "Bolsa de transporte con cordón para llevar todo el set",
+        "Pesos calibrados para transición suave entre prop y prop",
+        "Colores de alto contraste visibles en exterior e interior"
+      ],
+      "pros": [
+        "Permite practicar cascadas, fuentes, giros simples y lanzamientos de aros en un solo paquete",
+        "Ahorra frente a comprar cada juego de tres unidades por separado",
+        "Las clavas toleran caídas frecuentes sobre hierba o suelo de gimnasio"
+      ],
+      "cons": [
+        "Las clavas de una pieza son algo más rígidas que las de alma flexible PX3",
+        "Los aros de 32 cm se quedan cortos para trucos de aislamiento corporal amplio"
+      ],
+      "analysis": "Contar con un set variado como el Zeekio Pro Juggling Kit facilita traducir la teoría de este glosario a la práctica inmediata. Con las tres pelotas de mijo puedes medir la diferencia exacta entre un Flash y un Qualify o probar tus primeros Multiplex. Al pasar a las clavas entenderás de inmediato qué significa un lanzamiento en Single Spin frente a un Double Spin o un Flat, mientras que los aros de 32 cm te permiten ensayar Pancakes, Pull Downs y bloqueos limpios. Es una opción muy práctica para talleres circenses y autodidactas.",
+      "queryES": "Zeekio Pro Juggling Kit malabares",
+      "queryUS": "Zeekio Pro Juggling Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "patrones-base-y-lanzamientos",
+      "heading": "Patrones base, lanzamientos y conteos fundamentales.",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los tutoriales internacionales dan por sentado que conoces la diferencia entre los patrones impares y pares, así como las unidades mínimas para validar un récord. Dominar estos veinte conceptos básicos te permitirá seguir vídeos en cualquier idioma sin perderte en explicaciones largas.",
+        "Presta especial atención a la distinción entre Flash y Qualify, ya que en competiciones y retos comunitarios determinan si un truco se considera logrado o solo esbozado."
+      ],
+      "bullets": [
+        "Cascade (Cascada): Patrón básico para números impares (3, 5, 7) donde los objetos cruzan por debajo de los que caen.",
+        "Reverse Cascade: Cascada inversa; los objetos se lanzan por fuera del patrón hacia el centro.",
+        "Fountain (Fuente): Patrón base para números pares (4, 6, 8) en columnas paralelas sin cruce entre manos.",
+        "Shower (Ducha): Patrón circular en el que una mano lanza alto por arriba y la otra pasa rápido por debajo.",
+        "Half-Shower: Variante donde solo los lanzamientos de una mano pasan por encima del patrón.",
+        "Flash: Lanzar todos los objetos una sola vez y atraparlos limpiamente (en 5 pelotas son 5 lanzamientos).",
+        "Qualify: Completar al menos el doble de lanzamientos y capturas que objetos tienes en el patrón (10 capturas con 5 pelotas).",
+        "Run (Serie): Mantener un patrón de forma continua más allá del Qualify.",
+        "Collect (Recogida): Forma limpia y controlada de terminar un patrón atrapando todos los objetos.",
+        "Drop (Caída): Cualquier fallo en el que un objeto toca el suelo.",
+        "Dwell Time: Tiempo que un objeto permanece en contacto con la mano entre la recepción y el siguiente lanzamiento.",
+        "Scoop: Movimiento curvo de la mano hacia el centro del cuerpo para lanzar en cascada.",
+        "Column (Columna): Lanzamiento completamente vertical sin desplazamiento lateral.",
+        "Factory / Piston: Patrones donde una mano mueve un objeto en línea recta mientras las otras columnas suben y bajan.",
+        "Mills Mess: Patrón rítmico de 3 objetos con cruces constantes de brazos de izquierda a derecha.",
+        "Rubenstein's Revenge: Variación compleja del Mills Mess con lanzamientos por debajo del brazo y florituras."
+      ]
+    },
+    {
+      "id": "siteswap-y-manipulacion-avanzada",
+      "heading": "Notación Siteswap y técnicas de manipulación.",
+      "level": 2,
+      "paragraphs": [
+        "El Siteswap es el lenguaje matemático universal del malabarismo. Cada número indica cuántos tiempos tarda en volver a lanzarse un objeto: un 3 equivale a un lanzamiento estándar de cascada de tres pelotas, un 4 es una columna al mismo lado, un 5 es un lanzamiento más alto que cruza y un 0 indica una mano vacía.",
+        "Junto al Siteswap clásico, existen modificadores que describen lanzamientos simultáneos, rebotes o capturas atípicas que verás constantemente en fichas técnicas."
+      ],
+      "bullets": [
+        "Vanilla Siteswap: Notación básica asíncrona (una mano lanza después de la otra), como 441 o 531.",
+        "Synchronous (Síncrono): Ambas manos lanzan a la vez; se escribe entre paréntesis, como (4,4) o (4,2x).",
+        "Crossing Throw (x): En notación síncrona, indica que el objeto cambia de mano al cruzar.",
+        "Multiplex ([ ]): Lanzar dos o más objetos a la vez desde una misma mano; se anota entre corchetes, como [33]33.",
+        "Split Multiplex: Lanzamiento múltiple donde los objetos salen separados en altura o dirección.",
+        "Squeeze Catch: Atrapar dos objetos en una misma mano simultáneamente o casi a la vez.",
+        "Active 2: En lugar de sostener un objeto durante un tiempo 2, realizar una floritura rápida o un toque.",
+        "Blind Throw: Lanzamiento ejecutado sin mirar el objeto, guiado por memoria muscular.",
+        "Behind the Back (BTB): Lanzamiento por detrás de la espalda.",
+        "Under the Leg (UTL): Lanzamiento o recepción pasando por debajo de la pierna elevada.",
+        "Neck Catch: Atrapar una pelota en el hueco trasero del cuello inclinando ligeramente la cabeza.",
+        "Body Throw: Cualquier lanzamiento que rodea una parte del cuerpo (hombro, cuello o espalda)."
+      ]
+    },
+    {
+      "id": "vocabulario-de-clavas-y-aros",
+      "heading": "Términos específicos de clavas, aros y passing.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias las pelotas por clavas o aros, entra en juego la rotación sobre el eje del objeto. El mismo lanzamiento a igual altura puede hacerse con un giro simple, doble o plano, lo que multiplica las posibilidades coreográficas y el vocabulario del passing en grupo.",
+        "En el passing (malabares compartidos entre dos o más personas), la precisión de los conteos determina si el ritmo fluye o choca."
+      ],
+      "bullets": [
+        "Single / Double / Triple Spin: Número de vueltas completas de 360° que da la clava en el aire antes de volver a la mano.",
+        "Flat (Plano): Lanzamiento de clava sin rotación longitudinal, manteniéndola paralela al suelo o vertical.",
+        "Self: Lanzamiento hacia uno mismo dentro de una secuencia de passing.",
+        "Pass: Lanzamiento dirigido al compañero en pareja o grupo.",
+        "Every Others (2-count): Ritmo de passing donde pasas una vez cada dos lanzamientos de tu mano derecha.",
+        "4-count (Ultimate): Pasar cada cuatro tiempos (un pase seguido de tres lanzamientos propios).",
+        "1-count (Singles): Pasar en cada lanzamiento continuo sin hacer selfs intermedios.",
+        "Feed (Alimentador): En passing de tres o más personas, el malabarista central que reparte pases a todos los demás.",
+        "Takeout / Steal: Robar una clava del patrón de un compañero sin interrumpir su ritmo.",
+        "Pancake (Aros): Giro del aro sobre su plano horizontal, quedando plano en el punto más alto.",
+        "Pull Down: Recoger varios aros apilados en la mano tirando hacia abajo con un golpe seco.",
+        "Balance: Mantener una clava o aro en equilibrio vertical sobre la frente, barbilla, nariz o un dedo."
+      ]
+    },
+    {
+      "id": "diabolo-poi-y-malabares-de-contacto",
+      "heading": "Diábolo, poi, flower sticks y malabares de contacto.",
+      "level": 2,
+      "paragraphs": [
+        "Las artes de flujo y manipulación de un solo objeto comparten términos técnicos centrados en los planos geométricos, la inercia y los puntos de contacto corporal. Muchos de estos conceptos nacieron en el poi maorí y en la escena asiática de diábolo.",
+        "Conocer estos nombres te ahorrará horas buscando tutoriales en YouTube, ya que casi todos los trucos modernos se etiquetan directamente con su nombre técnico en inglés."
+      ],
+      "bullets": [
+        "Wrap / Trap (Diábolo): Envolver la cuerda alrededor del eje para ganar tracción o bloquear el truco.",
+        "Whip Catch: Atrapar un diábolo en el aire mediante un látigo rápido de la cuerda.",
+        "Sun (Sol): Giro circular amplio del diábolo alrededor del cuerpo o de una extremidad.",
+        "Grind: Deslizar el eje del diábolo sobre uno de los palos mientras gira a gran velocidad.",
+        "Vertax / Excalibur: Modalidad de diábolo girando con el eje vertical.",
+        "Genocide: Truco clásico de diábolo donde se suelta un palo y la cuerda gira libremente antes de reenganchar.",
+        "Plane (Plano - Poi/Aros): Superficie imaginaria en la que gira el objeto (plano frontal, lateral o de techo).",
+        "Stall (Poi/Contact): Frenar el movimiento de golpe para detener el objeto en un punto muerto.",
+        "Isolation (Contact/Aros): Ilusión óptica en la que la mano se mueve alrededor del objeto mientras este parece fijo en el espacio.",
+        "Body Roll: Deslizar una pelota acrílica de contacto por brazos, pecho y hombros sin perder el contacto.",
+        "Butterfly / Palm Spin: Girar dos o más pelotas de contacto en la palma de la mano sin que choquen.",
+        "Tick-Tock (Flower Stick): Movimiento pendular básico manteniendo el palo central en el aire entre las dos baquetas."
+      ],
+      "callout": {
+        "label": "Consejo de búsqueda",
+        "text": "Cuando busques un truco en vídeo, escribe el término en inglés seguido del nombre del objeto (por ejemplo: 'diabolo whip catch tutorial' o '3 ball mills mess slow motion')."
+      }
+    },
+    {
+      "id": "materiales-y-construccion-de-objetos",
+      "heading": "Términos de equipamiento, pesos y materiales.",
+      "level": 2,
+      "paragraphs": [
+        "Leer la ficha técnica de un producto de circo exige entender de qué están hechos los objetos y cómo responde cada material al impacto o al agarre. Dos pelotas del mismo diámetro pueden comportarse de forma opuesta según su relleno y costura.",
+        "Estos últimos términos resumen el vocabulario que encontrarás en tiendas especializadas y reseñas de equipamiento."
+      ],
+      "bullets": [
+        "Beanbag: Pelota blanda de paneles cosidos rellena de mijo, semillas o microesferas plásticas; no rueda al caer.",
+        "Stage Ball: Pelota esférica hueca de PVC semirrígido diseñada para visibilidad escénica.",
+        "Russian Ball: Pelota de plástico hueco parcialmente rellena de arena o sal para estabilizar el centro de gravedad.",
+        "Sil-X: Pelota de PVC rellena de silicona líquida que ofrece efecto similar a la rusa sin perder redondez.",
+        "DX / PX3 / PX4: Tipos de alma interna en clavas (tubo de PVC flexible o fibra de vidrio) que absorben vibraciones.",
+        "Wrapped Handle: Mango de clava enrollado en espiral con cinta blanda, más cómodo en recepciones.",
+        "Bearing (Rodamiento): Mecanismo unidireccional en el eje de un diábolo que multiplica el tiempo de giro.",
+        "Fixed Axle: Eje fijo tradicional en diábolos sin rodamiento, obligatorio para trucos de giro inverso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué casi todos los términos técnicos de malabares están en inglés?",
+      "answer": "Gran parte de la estandarización moderna del malabarismo, incluida la notación Siteswap y los nombres de patrones como Mills Mess o Rubenstein's Revenge, surgió en convenciones de Estados Unidos y Reino Unido entre las décadas de 1970 y 1990. Por ello la comunidad internacional conserva esos nombres originales."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre Cascade y Fountain?",
+      "answer": "En la Cascade (para 3, 5 o 7 objetos) cada lanzamiento cruza de una mano a la otra formando un ocho tumbado en el aire. En la Fountain (para 4, 6 u 8 objetos) cada mano lanza y recoge sus propios objetos en el mismo lado sin cruzarlos."
+    },
+    {
+      "question": "¿Qué significa exactamente hacer un Qualify?",
+      "answer": "Un Qualify consiste en completar un número mínimo de capturas igual al doble de objetos con los que estás malabareando, seguido de una recogida limpia. Por ejemplo, para cualificar 5 pelotas necesitas realizar al menos 10 lanzamientos y 10 atrapadas consecutivas sin caídas."
+    },
+    {
+      "question": "¿Es obligatorio aprender Siteswap para mejorar en malabares?",
+      "answer": "No es obligatorio para disfrutar ni para aprender trucos básicos, pero resulta muy práctico a nivel intermedio. Entender los números básicos (del 1 al 5) te permite leer secuencias nuevas en segundos e inventar transiciones propias sin depender siempre de un vídeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panuelos-de-malabares-ninos-educacion",
+    "mejores-bolsas-mochilas-accesorios-malabaristas",
+    "juggle-dream-panuelos-malabares-60cm",
+    "zeekio-pro-juggling-kit-completo"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 222,
+  "slug": "practicar-lanzamientos-altos-diabolo-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Cómo Controlar Lanzamientos Altos de Diábolo con Viento Exterior",
+  "metaDescription": "Ajuste de ángulo de salida, lectura de la deriva lateral en parques y cómo amortiguar la recepción elástica con la cuerda abierta.",
+  "primaryKeyword": "lanzamientos altos diabolo viento",
+  "secondaryKeywords": [
+    "lanzamientos altos diabolo viento",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre lanzamientos altos diabolo viento.",
+  "amazonBrandsModels": [
+    "Henrys Vision"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo en exteriores",
+    "weight": "240–275 g recomendados",
+    "dimensions": "130–145 mm diámetro de copa",
+    "material": "Copas TPU/TPE y baquetas de carbono"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar lanzamientos altos de diábolo con viento exterior debes orientar tu torso ligeramente a favor o de espaldas a la racha, lanzar con un ángulo compensado de 5 a 15 grados hacia barlovento y acelerar el eje antes de soltar para aumentar el efecto giroscópico. En la caída, abre la cuerda en diagonal alta y amortigua el impacto descendiendo ambas baquetas al unísono.",
+  "comparisonTable": {
+    "caption": "Ajustes técnicos recomendados según la intensidad del viento en parques o plazas.",
+    "headers": [
+      "Intensidad del viento",
+      "Altura máxima segura",
+      "Compensación de ángulo",
+      "Tensión de cuerda en recepción"
+    ],
+    "rows": [
+      [
+        "Brisa suave (5–12 km/h)",
+        "6 a 8 metros",
+        "3°–5° hacia el origen del viento",
+        "Apertura media con descenso de 30 cm"
+      ],
+      [
+        "Viento moderado (13–22 km/h)",
+        "4 a 5 metros",
+        "8°–12° contra el viento y paso previo",
+        "Cuerda amplia alta, seguimiento activo del eje"
+      ],
+      [
+        "Rachas variables (23–30 km/h)",
+        "2.5 a 3.5 metros",
+        "Lanzamientos cortos en plano bajo",
+        "Recepción rápida cerca del cuerpo y corrección inmediata"
+      ],
+      [
+        "Viento fuerte (>30 km/h)",
+        "No recomendado en altura",
+        "Practicar trucos de cuerda y vértax bajos",
+        "Evitar lanzamientos altos por riesgo de impacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Vision Diábolo Profesional",
+      "badge": "Estabilidad en Exteriores",
+      "bestFor": "Lanzamientos altos en parque gracias a su masa periférica",
+      "weightSpec": "265 g",
+      "sizeSpec": "130 mm de diámetro x 145 mm de ancho",
+      "materialSpec": "Copas de elastómero translúcido + eje de aluminio",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "38–48 € / USD",
+      "keySpecs": [
+        "Peso de 265 g con masa concentrada en los bordes de las copas",
+        "Eje fijo de aluminio pulido para mínimo rozamiento en cuerda",
+        "Copas flexibles que resisten caídas sobre asfalto o césped",
+        "Diámetro contenido de 130 mm que ofrece menor resistencia al aire"
+      ],
+      "pros": [
+        "Su peso elevado corta el viento mucho mejor que diábolos ligeros de 200 g",
+        "Mantiene la estabilidad giroscópica en lanzamientos superiores a seis metros",
+        "Muy duradero frente a golpes contra bancos o farolas"
+      ],
+      "cons": [
+        "Requiere más aceleración inicial que un diábolo con rodamiento",
+        "No incluye baquetas ni cuerda en algunas configuraciones básicas"
+      ],
+      "analysis": "Cuando sopla viento en exteriores, un diábolo ligero por debajo de 220 gramos sufre una deriva lateral impredecible al alcanzar el punto muerto superior. El Henrys Vision compensa este problema gracias a sus 265 gramos repartidos estratégicamente hacia el borde exterior de sus copas de elastómero. Esa distribución incrementa la inercia rotacional, estabiliza el eje frente a rachas laterales y hace que la trayectoria descendente resulte mucho más limpia y predecible para atraparlo con seguridad.",
+      "queryES": "Henrys Vision diabolo",
+      "queryUS": "Henrys Vision diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-diabolo-bajo-viento",
+      "heading": "Cómo afecta el viento real a un diábolo en el aire.",
+      "level": 2,
+      "paragraphs": [
+        "Un diábolo en vuelo no se comporta como una pelota maciza: sus dos copas cónicas actúan como pequeñas velas laterales y el hueco entre ellas genera turbulencias si el eje pierde velocidad. Cuando el diábolo sube, su velocidad vertical disminuye hasta detenerse un instante en el ápice; en ese segundo de velocidad vertical casi nula, cualquier racha lateral de 15 kilómetros por hora desplaza el aparato varios metros fuera de tu vertical.",
+        "Además, el viento rara vez es constante a ras de suelo y a siete metros de altura. Los edificios, árboles y muros crean remolinos en altura que pueden girar el eje del diábolo o hacerlo cabecear. Por eso, el primer paso antes de lanzar alto en un parque consiste en observar las copas de los árboles cercanos y soltar un par de lanzamientos de prueba a media altura para medir cuánto deriva realmente."
+      ],
+      "bullets": [
+        "A mayor velocidad de giro inicial, mayor resistencia a que el viento incline el eje horizontal.",
+        "Los diábolos con copas muy abiertas y ligeras sufren hasta el doble de deriva lateral que los modelos compactos de 250 gramos o más.",
+        "Una cuerda demasiado larga actúa como una cometa y vibra al abrirla para recibir."
+      ]
+    },
+    {
+      "id": "orientacion-corporal-y-angulo-salida",
+      "heading": "Orientación del cuerpo y ajuste del ángulo de salida.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es lanzar con el cuerpo perpendicular al viento, recibiendo la racha de costado sobre la superficie ancha de una de las copas. Siempre que el espacio lo permita, colócate de cara o de espaldas a la dirección dominante del aire. De este modo, el flujo golpea de forma más simétrica sobre ambas copas y reduce la inclinación indeseada del eje durante el descenso.",
+        "Si lanzas con viento de frente, apunta el disparo ligeramente hacia adelante, entre cinco y doce grados según la fuerza de la racha, para que el aire empuje el diábolo de vuelta hacia tus pies al caer. Si lanzas de espaldas al viento, deberás compensar dando un par de pasos hacia adelante tras el disparo, ya que la racha alejará el diábolo frente a ti y te obligará a perseguirlo."
+      ],
+      "callout": {
+        "label": "Regla de oro en parque",
+        "text": "Nunca lances un diábolo alto si tienes espectadores, niños o bicicletas a sotavento a menos de diez metros; una racha inesperada puede desviarlo en segundos."
+      }
+    },
+    {
+      "id": "aceleracion-previa-y-eleccion-cuerda",
+      "heading": "Aceleración previa y preparación de la cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "Un lanzamiento alto con viento exige un extra de velocidad angular respecto a un entrenamiento en pabellón cerrado. Antes de abrir los brazos para disparar, dedica tres o cuatro latigazos adicionales o un acelerador circular chino para llevar el diábolo al límite de su estabilidad. Un eje rápido mantiene su orientación paralela al suelo incluso tras recibir un golpe de aire en la cima de la parábola.",
+        "Respecto al cordel, utiliza una cuerda de poliéster trenzado ligeramente más corta de lo habitual, ajustada entre el ombligo y el esternón. Las cuerdas excesivamente largas flamean con el viento, forman panzas que dificultan apuntar al centro del eje y te obligan a separar demasiado los brazos para tensarlas en el momento crítico de la recepción."
+      ],
+      "bullets": [
+        "Sustituye la cuerda en cuanto notes pelusa excesiva, ya que aumenta el rozamiento con el aire.",
+        "Las baquetas de fibra de carbono o aluminio delgado cortan mejor el viento lateral que las de madera gruesa."
+      ]
+    },
+    {
+      "id": "recepcion-elastica-con-cuerda-abierta",
+      "heading": "Cómo amortiguar la recepción elástica con la cuerda abierta.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el diábolo cae desde seis metros empujado por el aire, su velocidad vertical se suma al desplazamiento lateral. Si mantienes la cuerda tensa como un cable rígido a la altura de la cintura, el eje rebotará hacia afuera en cuanto toque el hilo. En su lugar, eleva las puntas de las baquetas por encima de los hombros formando una V abierta y sigue la trayectoria del diábolo con todo tu cuerpo antes de que haga contacto.",
+        "Justo en la décima de segundo previa al contacto con la cuerda, desciende ambas manos de forma paralela acompañando la caída durante unos treinta o cuarenta centímetros mientras dejas ceder un poco la tensión con las muñecas. Esa desaceleración progresiva absorbe la energía cinética, evita que el diábolo salga despedido y te deja en posición inmediata para corregir cualquier inclinación del eje."
+      ],
+      "callout": {
+        "label": "Tip de precisión",
+        "text": "Fija la mirada exclusivamente en el eje metálico central, nunca en los bordes exteriores de las copas; así alinearás la cuerda con precisión milimétrica."
+      }
+    },
+    {
+      "id": "progresion-practica-y-seguridad",
+      "heading": "Progresión segura para entrenar altura sin frustración.",
+      "level": 2,
+      "paragraphs": [
+        "Construye la confianza en días ventosos con una progresión escalonada de cuatro niveles. Empieza con diez recepciones limpias a dos metros de altura enfocándote en amortiguar con suavidad. Sube luego a tres metros y medio, introduciendo pequeños desplazamientos laterales con los pies para colocar tu centro de gravedad debajo del eje antes de que caiga.",
+        "Solo cuando encadenes cinco recepciones seguidas sin que el diábolo rebote ni pierda el plano horizontal, intenta lanzamientos de cinco o seis metros. Si fallas dos seguidos por culpa de rachas impredecibles, baja de nuevo la altura o cambia a trucos de cuerda cercanos al cuerpo como nudos, trapecios o elevadores hasta que el viento amaine."
+      ],
+      "bullets": [
+        "Practica sobre césped o tierra compacta siempre que ensayes lanzamientos altos con viento.",
+        "Si el diábolo llega inclinado en el aire, corrige el eje inmediatamente al recogerlo inclinando hacia adelante o atrás la baqueta dominante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un diábolo con rodamiento o de eje fijo para lanzar alto con viento?",
+      "answer": "Ambos funcionan bien si superan los 245 gramos, aunque el diábolo con rodamiento permite alcanzar velocidades de giro altísimas con menos esfuerzo previo, lo que aporta mayor estabilidad giroscópica arriba. Sin embargo, el eje fijo ofrece una sensación más directa al corregir la inclinación tras recepciones descentradas por el viento."
+    },
+    {
+      "question": "¿Qué hago si el viento gira el diábolo de lado en mitad del aire?",
+      "answer": "No intentes atraparlo con la cuerda perfectamente horizontal. Gira tus hombros y ajusta el ángulo de la cuerda para entrar lo más paralelo posible al nuevo plano del eje. Una vez recogido sobre el hilo, realiza una corrección rápida deslizando la mano dominante hacia adelante o atrás para enderezarlo."
+    },
+    {
+      "question": "¿A partir de qué velocidad de viento conviene dejar de hacer lanzamientos altos?",
+      "answer": "Por encima de los 25 a 30 kilómetros por hora en rachas sostenidas, la deriva se vuelve errática y el riesgo de que el diábolo golpee objetos, árboles o personas aumenta demasiado. En esas condiciones es mucho más productivo trabajar aceleraciones, látigos cortos y combos técnicos de cuerda baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

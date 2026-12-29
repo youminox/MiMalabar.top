@@ -1,0 +1,197 @@
+{
+  "id": 50,
+  "slug": "primeros-5-trucos-kendama-big-cup-spike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Los 5 Primeros Trucos de Kendama: Big Cup, Moshikame y Spike",
+  "metaDescription": "Progresión exacta para principiantes: Big Cup, Small Cup, Base Cup, el ritmo continuo Moshikame y el primer Pull-Up Spike con control de giro.",
+  "primaryKeyword": "primeros trucos kendama principiantes",
+  "secondaryKeywords": [
+    "primeros trucos kendama principiantes",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre primeros trucos kendama principiantes.",
+  "amazonBrandsModels": [
+    "Krom Kendama Pop"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama · Progresión inicial",
+    "weight": "140–155 g",
+    "dimensions": "18 cm · Tama 60 mm",
+    "material": "Madera de haya con pintura mate"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1422,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cinco primeros trucos de kendama siguen una progresión lógica de coordinación: 1) Big Cup para dominar el tirón vertical y la amortiguación con rodillas; 2) Small Cup para afinar la puntería; 3) Base Cup para controlar el giro de muñeca; 4) Moshikame, el paso rítmico continuo entre Big Cup y Base Cup; y 5) Pull-Up Spike, clavar la espiga eliminando el balanceo de la bola.",
+  "comparisonTable": {
+    "caption": "Hoja de ruta recomendada para tus primeros 5 trucos de kendama.",
+    "headers": [
+      "Orden",
+      "Truco",
+      "Agarre ideal",
+      "Clave biomecánica principal"
+    ],
+    "rows": [
+      [
+        "1",
+        "Big Cup (Ozara)",
+        "Ken Grip",
+        "Tirón vertical sin balanceo + flexión de rodillas al recibir"
+      ],
+      [
+        "2",
+        "Small Cup (Kozara)",
+        "Ken Grip",
+        "Centrar la bola sobre un diámetro 4 mm menor sin bajar la mirada"
+      ],
+      [
+        "3",
+        "Base Cup (Chuzara)",
+        "Sara Grip",
+        "Rotación limpia de antebrazo sin golpear la cuerda"
+      ],
+      [
+        "4",
+        "Moshikame",
+        "Sara Grip",
+        "Cadencia de rebote constante entre copa grande y copa base"
+      ],
+      [
+        "5",
+        "Pull-Up Spike",
+        "Ken Grip",
+        "Subir la Tama sin rotación lateral y acompañar con la punta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Krom Kendama Pop",
+      "badge": "Favorito para Empezar",
+      "bestFor": "Quienes buscan copas generosas y pintura mate antideslizante",
+      "weightSpec": "145 g aprox.",
+      "sizeSpec": "18 cm alto · Tama 61 mm",
+      "materialSpec": "Madera de haya con pintura goma mate",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "20–26 € / USD",
+      "keySpecs": [
+        "Copas anchas tipo CK Shape",
+        "Pintura mate LOL Clear / goma suave",
+        "Línea de seguimiento alrededor del Bevel",
+        "Incluye cuerda extra y pegatinas"
+      ],
+      "pros": [
+        "El diámetro ligeramente mayor de sus copas perdona fallos iniciales",
+        "La pintura mate ofrece buena fricción sin resultar pegajosa",
+        "Línea visual clara para alinear el orificio en Pull-Up Spike"
+      ],
+      "cons": [
+        "La pintura goma puede pelarse si se golpea repetidamente contra piedra",
+        "La madera de haya es algo más blanda que el arce en la punta del Spike"
+      ],
+      "analysis": "El Krom Pop destaca en sesiones de iniciación porque combina unas copas ligeramente ensanchadas con una línea de contraste alrededor del orificio de la bola. Ese detalle visual resulta decisivo en el quinto truco de esta guía, el Pull-Up Spike: cuando tiras de la bola hacia arriba, sabes al instante si el agujero se mantiene mirando al suelo para recibir la espiga. Su peso contenido evita fatiga en muñeca durante series largas de Moshikame.",
+      "queryES": "Krom Kendama Pop",
+      "queryUS": "Krom Kendama Pop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-1-big-cup-y-amortiguacion",
+      "heading": "1. Big Cup: el tirón vertical y la regla de las rodillas.",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo intenta subir la bola dando un tirón brusco con el brazo hacia delante, lo que provoca un péndulo incontrolable. Para ejecutar Big Cup con precisión, empieza en Ken Grip con la bola colgando completamente quieta y las rodillas ligeramente flexionadas. Estira las piernas hacia arriba mientras acompañas el movimiento con el antebrazo en línea recta, como si levantaras la Tama por un ascensor invisible.",
+        "Cuando la bola alcance la altura de tu barbilla, desliza la copa grande justo debajo de su trayectoria y vuelve a flexionar las rodillas en el segundo exacto del contacto. Esa doble flexión —una para impulsar, otra para recibir— elimina el rebote seco contra la madera y deja la bola asentada en la copa."
+      ],
+      "bullets": [
+        "Espera dos segundos con la bola quieta antes de cada intento para no heredar balanceos previos.",
+        "Mantén el codo cerca del costado; si separas el brazo hacia fuera, la bola describirá un arco lateral.",
+        "Objetivo de dominio: encadenar 10 Big Cups seguidas sin que la Tama caiga."
+      ]
+    },
+    {
+      "id": "truco-2-small-cup-precision",
+      "heading": "2. Small Cup: afinar la puntería en menos superficie.",
+      "level": 2,
+      "paragraphs": [
+        "Small Cup aplica exactamente la misma mecánica que Big Cup, pero girando la muñeca hacia el lado contrario para ofrecer la copa pequeña (Kozara). Al reducirse el diámetro en unos 4 o 5 milímetros, cualquier inclinación lateral del Sarado hará que la bola toque el borde y salga despedida.",
+        "Para superar esta barrera sin frustración, concentra la mirada en el borde superior de la copa pequeña justo antes de que llegue la bola, no en la bola entera. Una vez que domines la recepción directa desde abajo, practica el pase directo Around the Block: sube a Big Cup y, con un pequeño salto de rodillas sin soltar la mano, cambia a Small Cup en el aire."
+      ]
+    },
+    {
+      "id": "truco-3-base-cup-y-giro-de-muneca",
+      "heading": "3. Base Cup: transición al Sara Grip y control del mango.",
+      "level": 2,
+      "paragraphs": [
+        "La tercera copa está en el extremo inferior del mango, por lo que intentar atraparla en Ken Grip resulta incómodo. Aquí es donde entra el Sara Grip: abraza el Sarado entre el pulgar y el índice dejando la parte inferior libre. Desde esa posición, realiza el tirón vertical de rodillas y gira la muñeca hacia arriba para presentar la Chuzara horizontalmente bajo la bola.",
+        "El reto técnico de Base Cup es evitar que la cuerda enganche la bola durante la subida. Mantén el Ken ligeramente inclinado unos 15 grados hacia delante mientras tiras, y nivélalo a cero grados justo antes del aterrizaje. Recuerda acompañar el peso hacia abajo con las piernas para que la base no expulse la Tama."
+      ],
+      "callout": {
+        "label": "Error habitual en Base Cup",
+        "text": "Girar la muñeca demasiado pronto hace que el mango golpee la bola en pleno vuelo. Gira solo cuando la Tama esté en su punto muerto superior."
+      }
+    },
+    {
+      "id": "truco-4-moshikame-ritmo-continuo",
+      "heading": "4. Moshikame: el ejercicio rítmico que construye memoria muscular.",
+      "level": 2,
+      "paragraphs": [
+        "Moshikame —llamado así por una canción infantil japonesa que marca su compás— consiste en alternar de forma ininterrumpida Big Cup y Base Cup sin dejar caer la bola ni hacer pausas. Sujeta el kendama en Sara Grip con la Big Cup mirando al techo y la bola ya posada en ella. Da un pequeño impulso con las rodillas para elevar la bola unos 10 centímetros y, mientras está en el aire, gira la muñeca 180 grados para recibirla en Base Cup.",
+        "Sin detener el rebote, vuelve a impulsar con las rodillas y gira otros 180 grados en sentido inverso para regresar a Big Cup. Al principio basta con lograr 4 o 6 cambios seguidos; cuando alcances los 20 o 30 toques continuos sin mirar la mano, habrás desarrollado el tacto fino necesario para trucos intermedios."
+      ],
+      "bullets": [
+        "No lances la bola muy alto: entre 8 y 12 cm de elevación es la altura más fácil de controlar.",
+        "Usa un metrónomo mental de unos 100–110 golpes por minuto para mantener una cadencia fluida.",
+        "Asegúrate de que el pulgar y el índice no invadan el borde de ninguna de las dos copas al girar."
+      ]
+    },
+    {
+      "id": "truco-5-pull-up-spike-sin-giro",
+      "heading": "5. Pull-Up Spike: cómo clavar la espiga sin que la bola rote.",
+      "level": 2,
+      "paragraphs": [
+        "El Pull-Up Spike suele intimidar porque requiere que el orificio de la Tama entre justo en la punta del Ken. El secreto no está en tener puntería de cirujano, sino en evitar que la bola dé vueltas sobre sí misma mientras sube. Colócate en Ken Grip, deja la bola quieta y asegúrate de que el orificio apunte verticalmente hacia el suelo.",
+        "Tira hacia arriba con suavidad usando las piernas y un gesto recto de muñeca, sin dar tirones laterales. Si el tirón es limpio, la bola subirá con el agujero mirando hacia abajo durante todo el trayecto. En el instante en que la Tama alcanza su punto más alto —cuando parece flotar un instante—, alinea la espiga justo debajo del Bevel y acompaña ligeramente hacia abajo al entrar para evitar que rebote."
+      ],
+      "bullets": [
+        "Si la bola gira rápido en el aire, significa que tiraste con el brazo hacia delante o que la Tama no estaba quieta al salir.",
+        "Como paso intermedio, practica primero Big Cup to Spike: coloca la bola en la copa grande con el agujero mirando hacia ti y haz un giro suave para clavarla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en aprender estos 5 primeros trucos?",
+      "answer": "Con sesiones cortas de 15 a 20 minutos diarios, la mayoría de principiantes domina Big Cup y Small Cup en los primeros dos o tres días. Base Cup, Moshikame fluido y el primer Pull-Up Spike limpio suelen consolidarse entre la primera y la segunda semana de práctica constante."
+    },
+    {
+      "question": "¿Es trampa girar la bola con efecto (Earth Turn o spin) para hacer el Spike?",
+      "answer": "No es trampa: dar un ligero giro horizontal controlado a la bola (como una peonza) estabiliza el orificio por efecto giroscópico y es una técnica legítima muy usada en Japón. Aun así, conviene aprender primero el Pull-Up Spike sin giro para educar el tirón vertical."
+    },
+    {
+      "question": "¿Qué hago si el agujero de la bola queda mirando hacia arriba en la Big Cup?",
+      "answer": "Es la situación normal tras una recepción limpia. Desde ahí puedes dar un pequeño toque inclinando el Ken hacia ti para que la bola ruede suavemente hasta dejar el orificio apuntando hacia la espiga antes de intentar pasar de Big Cup a Spike."
+    },
+    {
+      "question": "¿Por qué me duele la muñeca después de practicar Moshikame?",
+      "answer": "Suele ocurrir por girar solo la articulación de la muñeca con tensión rígida y sin usar las piernas. Relaja los dedos en el Sara Grip, acompaña cada lanzamiento con una flexión suave de rodillas y limita las primeras series a tandas de dos minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

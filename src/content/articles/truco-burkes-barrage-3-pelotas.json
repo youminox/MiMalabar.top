@@ -1,0 +1,184 @@
+{
+  "id": 90,
+  "slug": "truco-burkes-barrage-3-pelotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Burke's Barrage con 3 Pelotas: Técnica de Arrastre y Fluidez",
+  "metaDescription": "Aprende uno de los trucos más elegantes del malabarismo moderno: ritmo de 423 con acarreo circular sobre el arco de la pelota contraria.",
+  "primaryKeyword": "burkes barrage malabares tutorial",
+  "secondaryKeywords": [
+    "burkes barrage malabares tutorial",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre burkes barrage malabares tutorial.",
+  "amazonBrandsModels": [
+    "Higgins Brothers Pro 130g"
+  ],
+  "propSpecBadge": {
+    "discipline": "3 Pelotas / Trucos de Patrón Cruzado",
+    "weight": "120–135 g por pelota",
+    "dimensions": "62–67 mm de diámetro",
+    "material": "Vinilo o polipiel con relleno de mijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Burke's Barrage es un truco simétrico de 3 pelotas basado en el ritmo Siteswap 423. Consiste en lanzar una columna vertical (4), sostener la segunda pelota en la mano contraria realizando un barrido circular por encima de la tercera pelota que cruza por debajo (3), y soltarla en el lado opuesto creando la ilusión visual de que una pelota persigue y cubre a la otra.",
+  "comparisonTable": {
+    "caption": "Desglose temporal del patrón Siteswap 423 aplicado a Burke's Barrage.",
+    "headers": [
+      "Tiempo / Beat",
+      "Valor Siteswap",
+      "Acción de la mano derecha",
+      "Acción de la mano izquierda"
+    ],
+    "rows": [
+      [
+        "Beat 1",
+        "4 (Columna)",
+        "Lanza pelota A en vertical recta (lado derecho)",
+        "Sostiene pelota B lista para cruzar"
+      ],
+      [
+        "Beat 2",
+        "2 (Acarreo/Carry)",
+        "Lanza pelota C en arco bajo hacia la izquierda",
+        "Lleva pelota B por encima de C hacia la derecha"
+      ],
+      [
+        "Beat 3",
+        "3 (Cruce)",
+        "Atrapa pelota A en el lado derecho",
+        "Completa el arco por arriba y vuelve a su lado"
+      ],
+      [
+        "Beat 4 (Simetría)",
+        "4 (Columna)",
+        "Sostiene pelota para el acarreo inverso",
+        "Lanza pelota B en vertical recta (lado izquierdo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Higgins Brothers Pro 130g",
+      "badge": "Óptima para Acarreos y Cruces",
+      "bestFor": "Malabaristas que entrenan trucos de brazos cruzados y Siteswap 423 como Burke's Barrage o Mills Mess",
+      "weightSpec": "130 g c/u",
+      "sizeSpec": "63 mm · 4 paneles",
+      "materialSpec": "Vinilo de tacto mate + relleno de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "28–36 € / USD (set de 3)",
+      "keySpecs": [
+        "Diámetro compacto de 63 mm que evita choques al cruzar brazos",
+        "Peso de 130 g estable en columnas verticales (lanzamiento 4)",
+        "Textura antideslizante para sujeción segura en el carry",
+        "Colores de alto contraste para distinguir cada trayectoria"
+      ],
+      "pros": [
+        "Tamaño contenido que facilita pasar una mano por encima de otra sin roces",
+        "No rebota en la palma al recibir lanzamientos verticales altos",
+        "Gran visibilidad en exteriores e interiores"
+      ],
+      "cons": [
+        "Requiere unas horas de uso para alcanzar su flexibilidad ideal",
+        "Al ser mate, acumula algo de polvo si se practica en suelo sucio"
+      ],
+      "analysis": "En trucos de brazos cruzados como Burke's Barrage, el diámetro de la pelota marca la diferencia entre un patrón limpio y colisiones constantes en el aire. Las Higgins Brothers Pro de 63 mm ofrecen un perfil compacto que pasa con holgura entre los antebrazos durante el acarreo superior, mientras que sus 130 gramos de mijo mantienen la columna vertical (el 4 del Siteswap) estable frente a ligeras corrientes de aire. Usar tres colores distintos ayuda además a leer qué pelota hace el barrido.",
+      "queryES": "Higgins Brothers pelotas malabares 130g",
+      "queryUS": "Higgins Brothers juggling balls 130g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-siteswap-423",
+      "heading": "La estructura rítmica oculta: Siteswap 423.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque visualmente Burke's Barrage parece un torbellino continuo de manos entrelazadas, su esqueleto matemático es uno de los más accesibles del malabarismo de tres pelotas: el Siteswap 423. Si ya dominas el Fake Mess o la columna con falso cruce, tienes más de la mitad del camino recorrido.",
+        "En un 423 estándar, el '4' es un lanzamiento vertical que vuelve a la misma mano que lo lanzó; el '2' es una pausa activa donde la pelota no abandona la mano; y el '3' es un lanzamiento normal de cascada que cruza de una mano a la otra. La magia de Burke's Barrage reside en transformar ese '2' estático en un amplio movimiento circular por encima del lanzamiento '3'."
+      ],
+      "bullets": [
+        "El 4 (columna): debe subir recto y un poco más alto que una cascada normal para darte tiempo a ejecutar el cruce.",
+        "El 2 (carry o arrastre): es una sujeción activa en la palma; la mano dibuja un arco amplio rodeando la trayectoria contraria.",
+        "El 3 (cruce inferior): viaja por debajo del brazo que realiza el arrastre, sin tocarlo."
+      ]
+    },
+    {
+      "id": "requisitos-previos-antes-de-empezar",
+      "heading": "Trucos previos que aceleran el aprendizaje.",
+      "level": 2,
+      "paragraphs": [
+        "Intentar Burke's Barrage directamente desde una cascada básica suele generar confusión de ritmo porque el brazo tiende a bloquear la visión de la pelota entrante. Dedica diez minutos previos a consolidar dos patrones puente que aíslan los movimientos por separado.",
+        "Primero, practica el 423 normal haciendo pausas limpias en el '2'. Segundo, entrena el 'Takeout' o robo básico con dos pelotas: lanza una en columna vertical y rodea la pelota con la mano libre mientras está en el aire. Eso entrenará la coordinación ojo-mano para mover un brazo alrededor de una trayectoria sin golpear la pelota."
+      ]
+    },
+    {
+      "id": "progresion-en-cuatro-fases",
+      "heading": "Progresión paso a paso desde 2 pelotas hasta el patrón continuo.",
+      "level": 2,
+      "paragraphs": [
+        "Dividir el patrón en un solo lado antes de hacerlo simétrico evita que tu cerebro colapse intentando cruzar ambos brazos a la vez. Coloca dos pelotas en la mano derecha (A y C) y una en la mano izquierda (B).",
+        "Ejecuta primero el medio ciclo derecho y detente por completo para evaluar la limpieza de las alturas. Solo cuando encadenes diez repeticiones seguidas sin choques por un lado, repite el proceso exactamente igual empezando desde la mano izquierda."
+      ],
+      "bullets": [
+        "Fase 1 (Columna + Cruce con 2 pelotas): sin usar la tercera pelota, lanza A en vertical (4) con la derecha y pasa la mano izquierda por encima dibujando un arco mientras la derecha lanza otro objeto imaginario.",
+        "Fase 2 (Un solo ciclo de 3 pelotas): lanza A en vertical con la derecha. Mientras A sube, lanza C con la derecha hacia la izquierda (3) y pasa la mano izquierda (con B) por encima de C hacia el centro, volviendo rápido a su lado para lanzar B como nueva columna.",
+        "Fase 3 (Doble alterno): conecta un ciclo derecho con un ciclo izquierdo y vuelve a la cascada normal para recuperar el control.",
+        "Fase 4 (Burke's Barrage continuo): enlaza los ciclos sin pausa. La mano que termina el acarreo superior lanza inmediatamente su pelota en columna vertical (4) para iniciar el lado contrario."
+      ],
+      "callout": {
+        "label": "Clave visual del truco",
+        "text": "El lanzamiento vertical (4) siempre se hace en el lado exterior del patrón, nunca hacia el centro. Eso deja un pasillo libre en medio del pecho para el acarreo circular."
+      }
+    },
+    {
+      "id": "estetica-del-barrido-y-diferencias-con-mills-mess",
+      "heading": "Diferencias técnicas frente a Mills Mess y Rubenstein's Revenge.",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir Burke's Barrage con Mills Mess porque ambos emplean cruces constantes de brazos frente al torso. Sin embargo, en Mills Mess todas las pelotas se lanzan y ninguna se mantiene sujeta en un '2' largo; además, el ritmo de Mills Mess es una cascada de 3 constante (333) con brazos cruzados.",
+        "En Burke's Barrage, el ritmo es 423 y la ilusión óptica nace del contraste entre una pelota sostenida en la mano que describe un arco lento y amplio, y una pelota lanzada que pasa rápida justo por debajo. Si consigues que la mano del acarreo siga casi la misma velocidad que la pelota que vuela debajo, parecerá que ambas flotan unidas por un hilo invisible antes de separarse en dirección a las columnas exteriores."
+      ]
+    },
+    {
+      "id": "correccion-de-errores-frecuentes",
+      "heading": "Solución a los tres fallos más habituales.",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo clásico es lanzar la columna (4) hacia dentro en lugar de recta hacia arriba. Si la columna se desvía al centro, chocarás con el brazo que hace el acarreo. Practica pegado imaginariamente a una pared lateral para obligar a cada columna a subir en su propio carril.",
+        "El segundo problema es acelerar demasiado el ritmo y convertir el '2' en un golpe nervioso. Respira y alarga el movimiento del brazo en el acarreo: tienes todo el tiempo de vuelo de la columna vertical para completar el arco superior con elegancia. Por último, evita mirar tus manos; mantén la vista a la altura de los ojos donde culminan las columnas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más difícil Burke's Barrage o Mills Mess?",
+      "answer": "La mayoría de malabaristas encuentran Burke's Barrage ligeramente más fácil de entender al principio porque tiene una estructura 423 repetitiva y menos cambios de cruce por segundo que Mills Mess, aunque ambos exigen buena coordinación de brazos cruzados."
+    },
+    {
+      "question": "¿Qué altura debe tener la columna (lanzamiento 4) en este truco?",
+      "answer": "Debe ser entre 15 y 25 centímetros más alta que tu cascada normal de 3 pelotas. Si la lanzas demasiado baja, no tendrás tiempo para completar el arco de acarreo y recibir la pelota a tiempo."
+    },
+    {
+      "question": "¿Se puede hacer Burke's Barrage con clavas o mazas?",
+      "answer": "Sí, de hecho es un truco muy vistoso con clavas, pero exige ampliar mucho el arco del acarreo superior para que el cuerpo de la clava sujeta no choque con la clava que gira por debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 275,
+  "slug": "trucos-soles-brazos-pierna-diabolo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Soles Alrededor del Brazo y la Pierna con Diábolo: Progresión",
+  "metaDescription": "Cómo mantener la fuerza centrífuga constante al girar el diábolo en círculos completos por fuera del brazo y bajo la pierna.",
+  "primaryKeyword": "soles con el diabolo tutorial",
+  "secondaryKeywords": [
+    "soles con el diabolo tutorial",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre soles con el diabolo tutorial.",
+  "amazonBrandsModels": [
+    "Henrys Beach"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "240–270 g",
+    "dimensions": "120–130 mm diámetro copa",
+    "material": "TPE flexible + eje acero/aluminio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1800,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los soles con el diábolo (Around the World, Around the Arm y Around the Leg) mantienen el diábolo pegado a la cuerda mediante fuerza centrífuga continua mientras describes un círculo completo. El secreto técnico es acelerar bien el eje antes de iniciar el giro, tensar la cuerda sin tirones en la parte superior de la órbita y alinear las puntas de las baquetas en el mismo plano frontal.",
+  "comparisonTable": {
+    "caption": "Progresión técnica de soles con diábolo según plano y complejidad.",
+    "headers": [
+      "Truco",
+      "Dirección del giro",
+      "Velocidad previa",
+      "Punto crítico de control"
+    ],
+    "rows": [
+      [
+        "Sol frontal (Around the World)",
+        "Círculo completo frente al torso",
+        "Media",
+        "No aflojar la cuerda al pasar por las 12 en punto"
+      ],
+      [
+        "Sol alrededor del brazo (Arm Sun)",
+        "Órbita alrededor de un brazo extendido",
+        "Media-alta",
+        "Cruce limpio de la baqueta guía por debajo del codo"
+      ],
+      [
+        "Sol bajo la pierna (Leg Sun)",
+        "Órbita pasando por debajo del muslo",
+        "Media-alta",
+        "Elevar la rodilla hacia el pecho sin bajar el torso"
+      ],
+      [
+        "Doble sol continuo",
+        "Dos vueltas seguidas sin pausa",
+        "Alta",
+        "Mantener el plano paralelo para no enredar el eje"
+      ],
+      [
+        "Sol inverso / Cambio de sentido",
+        "Frenado en altura y retorno contrario",
+        "Muy alta",
+        "Amortiguar la caída en el punto muerto superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Beach",
+      "badge": "Clásico Alemán",
+      "bestFor": "Practicar soles, aceleraciones estables y trucos de cuerda sin rodamientos frágiles.",
+      "weightSpec": "265 g",
+      "sizeSpec": "120 mm copa · 138 mm largo",
+      "materialSpec": "Elastómero TPE resistente",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "28–36 € / USD",
+      "keySpecs": [
+        "Copas de elastómero TPE prácticamente irrompibles",
+        "Eje fijo ancho de acero inoxidable con gran estabilidad",
+        "Peso de 265 g ideal para conservar inercia en soles amplios",
+        "Fabricación alemana con equilibrio de masas muy preciso"
+      ],
+      "pros": [
+        "Su peso de 265 g genera una fuerza centrífuga muy noble y fácil de sentir en la cuerda",
+        "Resiste impactos duros contra pavimento si el diábolo se suelta en un giro",
+        "El eje fijo permite practicar tanto soles normales como inversos sin bloqueos"
+      ],
+      "cons": [
+        "No incluye baquetas de aluminio en el paquete básico (suelen comprarse aparte)",
+        "Al ser eje fijo requiere acelerar con más frecuencia que un modelo con rodamiento"
+      ],
+      "analysis": "El Henrys Beach es un diábolo excelente para dominar los soles alrededor del cuerpo porque combina dos cualidades clave: unas copas flexibles que perdonan los golpes contra el suelo y una masa de 265 gramos muy bien repartida en los bordes. Esa inercia periférica hace que el diábolo tense la cuerda con claridad durante toda la circunferencia del sol, ayudándote a percibir exactamente dónde debes acelerar el movimiento circular. Además, su eje ancho ofrece un margen generoso para corregir pequeñas desviaciones de plano cuando pasas la cuerda alrededor del brazo o por debajo de la pierna.",
+      "queryES": "Henrys Beach diabolo",
+      "queryUS": "Henrys Beach diabolo"
+    },
+    {
+      "name": "Juggle Dream Cyclone Quartz V2",
+      "badge": "Con Rodamiento",
+      "bestFor": "Encadenar varios soles consecutivos sin perder velocidad de rotación del eje.",
+      "weightSpec": "255 g",
+      "sizeSpec": "105 mm copa · 122 mm largo",
+      "materialSpec": "TPE translúcido + triple rodamiento",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Eje con triple rodamiento unidireccional de giro prolongado",
+        "Copas de TPE de tamaño mediano muy manejables",
+        "Compatible con kits de luces LED para práctica nocturna",
+        "Baja fricción en la cuerda durante giros múltiples"
+      ],
+      "pros": [
+        "Mantiene la rotación hasta 4 veces más tiempo que un eje fijo estándar",
+        "Facilita encadenar soles de brazo y pierna seguidos sin tener que parar a acelerar",
+        "Tamaño de 105 mm muy ágil para pasar por debajo de la pierna"
+      ],
+      "cons": [
+        "Requiere cuidar que no entre arena fina dentro del rodamiento",
+        "No permite girar en sentido contrario al bloqueo unidireccional"
+      ],
+      "analysis": "Si tu objetivo es encadenar combinaciones fluidas de Around the Arm y Around the Leg sin interrupciones para acelerar, un diábolo con rodamiento como el Cyclone Quartz V2 marca una diferencia notable. Al reducir casi a cero la fricción entre la cuerda y el eje, el diábolo conserva su estabilidad giroscópica durante toda la secuencia, evitando que se incline hacia adelante o hacia atrás tras completar dos o tres soles seguidos.",
+      "queryES": "Juggle Dream Cyclone Quartz diabolo",
+      "queryUS": "Juggle Dream Cyclone Quartz diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-sol-fuerza-centrifuga-y-plano",
+      "heading": "La física del sol: fuerza centrífuga y control del plano.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes piensan que el diábolo se cae en lo alto del círculo porque le falta velocidad de giro sobre su propio eje, pero en realidad el fallo suele estar en la falta de velocidad orbital. Para que el diábolo no se despegue de la cuerda al pasar por encima de tu cabeza, la fuerza centrífuga generada por tu movimiento circular debe superar a la gravedad en todo momento.",
+        "Antes de rodear extremidades, domina el Around the World (sol frontal completo). Acelera el diábolo, junta ligeramente las puntas de las baquetas para reducir la holgura de la cuerda y balancéalo hacia un lado hasta lanzar un círculo amplio frente a tu cuerpo. Mantén la cuerda tensa durante los 360 grados dibujando un círculo continuo con las muñecas, sin frenar en la parte superior."
+      ],
+      "bullets": [
+        "Ajusta la longitud de la cuerda a la distancia entre tu hombro y el suelo; una cuerda demasiado larga roza el pavimento.",
+        "Empieza girando hacia el lado donde sientas la aceleración más natural (normalmente de izquierda a derecha para diestros).",
+        "Acompaña el círculo mirando el diábolo solo en la mitad inferior; en la superior confía en la tensión de la cuerda."
+      ],
+      "callout": {
+        "label": "Clave de precisión",
+        "text": "Si el diábolo se inclina hacia adelante durante el giro, adelanta ligeramente una baqueta respecto a la otra para corregir el eje en la bajada."
+      }
+    },
+    {
+      "id": "sol-alrededor-del-brazo-around-the-arm",
+      "heading": "Sol alrededor del brazo (Around the Arm) paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El sol alrededor del brazo convierte un giro amplio en un truco visualmente cerrado. Para ejecutarlo siendo diestro (girando en sentido antihorario visto desde frente), acelera bien el diábolo y realiza un balanceo hacia tu lado izquierdo. En lugar de pasar ambas baquetas por delante del torso, extiende el brazo izquierdo lateralmente casi recto y lleva la mano derecha por debajo de ese brazo extendido.",
+        "En ese instante, la cuerda queda montada sobre el antebrazo o el bíceps izquierdo mientras el diábolo describe una órbita limpia alrededor del brazo. La baqueta derecha sigue guiando el círculo pasando por encima y cerrando la vuelta, mientras la mano izquierda permanece firme sosteniendo su baqueta como eje de giro. Al completar la vuelta, saca la mano derecha por delante y deja que el diábolo caiga suavemente de nuevo sobre la cuerda abierta."
+      ],
+      "bullets": [
+        "Ensaya el movimiento completo con el diábolo quieto en el suelo o sin girar para memorizar qué mano cruza por debajo.",
+        "Mantén el brazo eje separado del cuerpo unos 45 grados para que el diábolo no golpee tu hombro o costado.",
+        "Evita doblar la muñeca del brazo extendido hacia adentro, o la cuerda se deslizará hacia el codo."
+      ]
+    },
+    {
+      "id": "sol-alrededor-de-la-pierna-around-the-leg",
+      "heading": "Sol alrededor de la pierna (Around the Leg) sin perder el equilibrio.",
+      "level": 2,
+      "paragraphs": [
+        "El sol bajo la pierna sigue exactamente la misma lógica geométrica que el del brazo, pero exige coordinar la elevación de la rodilla con el paso de la baqueta. Acelera el diábolo a buena velocidad, balancéalo hacia el lado de la pierna que vas a levantar y, justo cuando empiece a subir por ese lateral, eleva la rodilla hacia tu pecho manteniendo el torso erguido.",
+        "Pasa la baqueta del mismo lado por debajo del muslo elevado para entregarla hacia el centro o simplemente cruza la baqueta guía alrededor de la pierna sin soltar ninguna mano. El diábolo pasará rozando por debajo de tu muslo en la mitad inferior de la órbita y subirá por el exterior. Baja el pie al suelo en cuanto el diábolo supere la horizontal y recupera la postura base amortiguando el peso con las dos manos."
+      ],
+      "bullets": [
+        "No inclines la espalda hacia adelante para llegar a la pierna: sube la rodilla todo lo que puedas hacia el abdomen.",
+        "Si llevas pantalones muy anchos, recógelos ligeramente las primeras veces para evitar enganches de la cuerda.",
+        "Practica primero pasar una baqueta por debajo del muslo durante una pausa simple antes de intentar el círculo completo."
+      ]
+    },
+    {
+      "id": "encadenar-soles-continuos-y-correccion-de-eje",
+      "heading": "Cómo encadenar soles continuos y corregir inclinaciones.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya domines el sol de brazo y el de pierna por separado, el siguiente paso natural es encadenarlos sin detener el diábolo entre medio: un sol frontal, un sol de brazo, paso directo a sol de pierna y salida con un látigo o lanzamiento alto. Para lograr esa fluidez sin que el diábolo cabecee, el punto crítico es la transición de salida.",
+        "Cada vez que el diábolo completa una vuelta y desciende hacia las seis en punto, la mano guía debe absorber suavemente la energía bajando dos o tres centímetros antes de volver a acelerar hacia el siguiente círculo. Si mantienes las manos rígidas, el diábolo rebotará sobre la cuerda en la parte baja, perderá tensión y terminará rozando la tela o enredándose en el eje."
+      ],
+      "bullets": [
+        "Si notas que la cuerda empieza a enroscarse alrededor del eje, detén el círculo y ejecuta un pequeño lanzamiento vertical para desenredar.",
+        "Entrena la salida en ambos sentidos para no depender de un único lado corporal.",
+        "Revisa el desgaste de la cuerda cada 10–15 horas de uso; una cuerda deshilachada frena el eje en los soles largos."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-aprender-soles",
+      "heading": "Errores habituales que frenan tu progreso en los soles.",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es intentar el truco con el diábolo girando demasiado lento. Un eje lento se inclina en cuanto la cuerda cambia de ángulo al rodear el brazo o la pierna. Dedica tres segundos extra a acelerar con látigos limpios antes de iniciar la órbita y notarás cómo el propio efecto giroscópico mantiene el diábolo estable.",
+        "El segundo fallo frecuente es acortar demasiado el radio del giro cerca del cuerpo por miedo a que salga volando. Paradójicamente, cuanto más grande y redondo es el círculo, más uniforme es la tensión de la cuerda y menor es el riesgo de golpearte los codos o las rodillas."
+      ],
+      "bullets": [
+        "Mantén las muñecas sueltas; la rigidez en los hombros aplasta el círculo y vuelve ovalada la órbita.",
+        "Usa baquetas de aluminio o fibra de vidrio con buen agarre para que no resbalen con el sudor.",
+        "Practica sobre césped o suelo liso sin obstáculos laterales en un radio de dos metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor aprender los soles con un diábolo de eje fijo o con rodamiento?",
+      "answer": "Puedes aprenderlos perfectamente con ambos. El eje fijo tradicional te obliga a acelerar más a menudo pero permite giros en ambos sentidos; el diábolo con rodamiento mantiene la velocidad mucho más tiempo, lo que facilita encadenar tres o cuatro soles seguidos desde el primer día."
+    },
+    {
+      "question": "¿Por qué se me cae el diábolo de la cuerda justo cuando pasa por arriba?",
+      "answer": "Ocurre porque frenas la velocidad circular de las manos en la parte superior de la órbita o separas demasiado las baquetas, haciendo que la cuerda pierda tensión. Mantén un movimiento redondo continuo y constante durante los 360 grados."
+    },
+    {
+      "question": "¿Qué longitud de cuerda es la ideal para hacer soles cómodamente?",
+      "answer": "La medida estándar recomendada es colocar el diábolo en el suelo pisando la cuerda y cortar o atar las baquetas aproximadamente a la altura de tu axila o hombro. Una cuerda más larga dificulta los giros bajo la pierna."
+    },
+    {
+      "question": "¿Qué tamaño de diábolo facilita más pasar por debajo de la pierna?",
+      "answer": "Los diábolos medianos a grandes de entre 105 y 125 mm de diámetro ofrecen el mejor equilibrio: tienen suficiente peso para tensar la cuerda en el aire sin resultar aparatosos al pasar cerca del muslo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 218,
+  "slug": "fundamentos-yoyo-circense-sleeper-walk-dog",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Fundamentos del Yo-Yo Clásico: Sleeper, Walk the Dog y Rock the Baby",
+  "metaDescription": "Cómo lanzar un Sleeper recto de larga duración, ajustar la tensión de la cuerda y encadenar los 4 trucos clásicos más reconocidos.",
+  "primaryKeyword": "trucos basicos yoyo sleeper",
+  "secondaryKeywords": [
+    "trucos basicos yoyo sleeper",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre trucos basicos yoyo sleeper.",
+  "amazonBrandsModels": [
+    "Henrys Lizard Yo-Yo"
+  ],
+  "propSpecBadge": {
+    "discipline": "Yo-Yo Clásico (Responsive)",
+    "weight": "55–65 g",
+    "dimensions": "56–60 mm · Eje con rodamiento",
+    "material": "Policarbonato / goma protectora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1577,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fundamento de todo truco clásico de yo-yo es el Sleeper recto: sujeta el yo-yo con la palma hacia arriba, lanza flexionando el antebrazo y extendiendo la muñeca con firmeza para que gire al final de la cuerda, y gira la palma hacia abajo justo al recoger con un tirón seco. Con un Sleeper estable ya puedes enlazar Walk the Dog, Forward Pass, Around the World y Rock the Baby.",
+  "comparisonTable": {
+    "caption": "Los 4 trucos básicos de yo-yo responsive y su requisito técnico.",
+    "headers": [
+      "Truco clásico",
+      "Tipo de lanzamiento",
+      "Duración Sleeper mínima",
+      "Clave de ejecución"
+    ],
+    "rows": [
+      [
+        "Sleeper (Dormilón)",
+        "Lanzamiento vertical palma arriba",
+        "10 – 25 segundos",
+        "Alineación recta de muñeca y giro final de palma"
+      ],
+      [
+        "Forward Pass (Pase frontal)",
+        "Péndulo hacia delante palma abajo",
+        "No requiere Sleeper largo",
+        "Parar el giro en el punto más alto con un tirón"
+      ],
+      [
+        "Walk the Dog (Pasear al perro)",
+        "Sleeper vertical suave",
+        "8 – 12 segundos",
+        "Posar suavemente sobre suelo liso sin frenar el eje"
+      ],
+      [
+        "Rock the Baby (Acunar al bebé)",
+        "Sleeper largo y estable",
+        "15 – 20 segundos",
+        "Formar el triángulo con cuerda centrada sin rozar bordes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Lizard Yo-Yo",
+      "badge": "Clásico de Referencia",
+      "bestFor": "Principiantes e intermedios que desean un yo-yo responsive duradero, equilibrado y con rodamiento intercambiable.",
+      "weightSpec": "58 g",
+      "sizeSpec": "60 mm diámetro · 34 mm ancho",
+      "materialSpec": "Policarbonato con aros de goma blanda",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Aros exteriores de elastómero blando que absorben golpes contra el suelo",
+        "Eje AXYS intercambiable con rodamiento de respuesta suave",
+        "Forma mariposa ligera ideal para figuras de cuerda",
+        "Cuerda de poliéster/algodón incluida lista para usar"
+      ],
+      "pros": [
+        "Los bordes de goma protegen el yo-yo y el suelo al practicar Walk the Dog o Forward Pass",
+        "Gira con mucha estabilidad y regresa a la mano de forma predecible",
+        "Permite cambiar el eje si más adelante quieres probar trucos sin respuesta"
+      ],
+      "cons": [
+        "Los aros de goma pueden frenar un poco si tocan los dedos en figuras cerradas de cuerda",
+        "Conviene tener cuerdas de repuesto tras las primeras 10–15 horas de uso"
+      ],
+      "analysis": "El Henrys Lizard es un clásico de las tiendas de malabares por una razón práctica: perdona los errores de principiante sin perder rendimiento. Su combinación de núcleo sólido y anillos perimetrales de goma blanda concentra el peso en el borde —aumentando el tiempo de Sleeper— y evita que el plástico se astille cuando el yo-yo golpea el suelo en tus primeros intentos de Walk the Dog o Breakaway.",
+      "queryES": "Henrys Lizard yoyo malabares",
+      "queryUS": "Henrys Lizard yoyo"
+    },
+    {
+      "name": "Duncan Butterfly XT",
+      "badge": "Económico de Iniciación",
+      "bestFor": "Quienes buscan un primer yo-yo responsive con rodamiento de bolas a bajo coste.",
+      "weightSpec": "53 g",
+      "sizeSpec": "56 mm diámetro · forma mariposa",
+      "materialSpec": "Policarbonato de alto impacto",
+      "levelSpec": "Principiante",
+      "priceRange": "10–15 € / USD",
+      "keySpecs": [
+        "Rodamiento de acero para Sleepers largos frente a ejes fijos",
+        "Perfil mariposa ancho para atrapar la cuerda fácilmente",
+        "Sistema de retorno Starburst moldeado",
+        "Peso ligero de 53 g"
+      ],
+      "pros": [
+        "Muy accesible para probar trucos clásicos y de cuerda básicos",
+        "Regreso fiable con un tirón suave"
+      ],
+      "cons": [
+        "Plástico rígido sin protección blanda en los bordes",
+        "El retorno Starburst desgasta la cuerda algo más rápido que las almohadillas de silicona"
+      ],
+      "analysis": "Para quien quiere aprender el Sleeper, Rock the Baby y el Trapecio básico sin gastar mucho, el Duncan Butterfly XT ofrece un rodamiento funcional en un cuerpo sencillo. Su perfil abierto facilita el montaje sobre la cuerda en comparación con los yo-yos imperiales estrechos de antaño.",
+      "queryES": "Duncan Butterfly XT yoyo",
+      "queryUS": "Duncan Butterfly XT yoyo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "longitud-y-tension-cuerda",
+      "heading": "Antes de lanzar: ajuste de longitud y tensión de la cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los problemas al aprender el Sleeper se deben a una cuerda mal ajustada. Con el yo-yo apoyado en el suelo, estira la cuerda hacia arriba: debe llegar exactamente a la altura de tu ombligo (o unos 5 cm por encima). Si la cuerda es demasiado larga, el yo-yo chocará contra el suelo en cada lanzamiento; si es muy corta, perderás recorrido para coger velocidad de giro.",
+        "Igual de importante es la tensión (torsión) de la cuerda. Si la cuerda se enrosca sobre sí misma formando bucles cuando la dejas colgar, el yo-yo volverá solo a destiempo o vibrará al girar. Para neutralizar la tensión, suelta el yo-yo sin lanzarlo para que gire libremente como una peonza hasta que la cuerda quede lisa, o quita el lazo del dedo y desliza los dedos a lo largo de toda la cuerda para desenredarla."
+      ],
+      "bullets": [
+        "Coloca el nudo corredizo en la segunda falange del dedo corazón (entre el primer y segundo nudillo), nunca en la base del dedo.",
+        "Para hacer el lazo correcto, pasa la cuerda doblada por el bucle fijo superior formando un nudo deslizante que se ajuste con el movimiento.",
+        "Cambia la cuerda cuando se deshilache o pierda elasticidad; una cuerda vieja reduce la respuesta."
+      ]
+    },
+    {
+      "id": "tecnica-sleeper-recto",
+      "heading": "Cómo lanzar un Sleeper recto y duradero paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El Sleeper (dormilón) consiste en hacer que el yo-yo gire en el extremo inferior de la cuerda mientras permanece suspendido. Coloca el yo-yo en la palma de la mano mirando hacia arriba, con el brazo flexionado formando un músculo delante del hombro. Al lanzar, extiende el brazo hacia delante y abajo en un movimiento fluido mientras abres la mano y das un golpe seco de muñeca al final.",
+        "El secreto de la duración no está en la fuerza bruta, sino en mantener el plano vertical completamente recto. Si inclinas la mano hacia un lado al soltar, el yo-yo girará torcido (precesión) y rozará sus paredes internas contra la cuerda, frenándose en tres segundos. Justo cuando quieras que regrese, gira la palma hacia abajo y da un tirón breve hacia arriba para que la cuerda muerda el sistema de respuesta."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Imagina que lanzas una piedra plana paralela al suelo o que sacudes un termómetro con la muñeca: ese chasquido final es el que imprime las revoluciones por minuto al eje."
+      }
+    },
+    {
+      "id": "walk-the-dog-y-forward-pass",
+      "heading": "Walk the Dog y Forward Pass: control de contacto y péndulo.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que tu Sleeper aguanta más de 10 segundos sin cabecear, el Walk the Dog (pasear al perro) es el truco más agradecido visualmente. Lanza un Sleeper limpio y, con el yo-yo girando a gran velocidad, flexiona ligeramente las rodillas para posarlo con suavidad sobre un suelo liso (parqué, linóleo o cerámica; nunca asfalto rugoso). El giro lo hará avanzar hacia delante mientras caminas un par de pasos detrás, antes de dar un tirón seco para recogerlo antes de que pierda inercia.",
+        "El Forward Pass (pase frontal) entrena el plano contrario. Con la palma mirando hacia atrás y el brazo colgando relajado junto al muslo, balancea el yo-yo hacia delante como un péndulo, soltándolo hacia el frente a la altura de la cintura. Al extenderse la cuerda al máximo en horizontal, da un ligero tirón hacia atrás y gira la palma hacia arriba para atraparlo con naturalidad."
+      ]
+    },
+    {
+      "id": "rock-the-baby-paso-a-paso",
+      "heading": "Rock the Baby: cómo construir la cuna sin frenar el eje.",
+      "level": 2,
+      "paragraphs": [
+        "Rock the Baby (acunar al bebé) es tu primera figura geométrica de cuerda y exige un Sleeper limpio de al menos 15 segundos. Tras lanzar un Sleeper estable, coloca la mano contraria abierta por debajo del punto medio de la cuerda y levanta esa parte formando un ángulo. Con la mano que sostiene el extremo de la cuerda, baja hacia el interior y sujeta un segmento paralelo para dibujar un triángulo invertido.",
+        "El yo-yo debe quedar suspendido justo en el centro del triángulo que has formado con la cuerda y tus dedos. Balancea el conjunto suavemente de izquierda a derecha dos o tres veces sin dejar que el cuerpo del yo-yo toque las paredes de la cuerda. Al terminar el balanceo, suelta la figura con la mano auxiliar, alinea el yo-yo en vertical y recógelo con un tirón limpio."
+      ],
+      "bullets": [
+        "Mantén las dos manos paralelas para que las paredes del triángulo queden abiertas y no rocen los bordes del yo-yo.",
+        "Si el yo-yo se frena dentro de la cuna, revisa que tu Sleeper inicial sea recto y no esté inclinado."
+      ]
+    },
+    {
+      "id": "encadenar-trucos-y-mantenimiento",
+      "heading": "Cómo encadenar los 4 trucos y cuidar el rodamiento.",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero salto de nivel llega cuando dejas de practicar cada truco aislado y los enlazas con ritmo. Una secuencia clásica de exhibición empieza con un Forward Pass limpio al frente, seguido sin pausa de un Sleeper firme, una transición directa a Rock the Baby con tres balanceos, apertura a Walk the Dog durante un metro y recogida final a la palma.",
+        "Para que tu yo-yo responda siempre igual, evita lubricar en exceso el rodamiento: una sola gota microscópica de aceite fino para rodamientos responsive basta cada varias semanas de uso intenso. Si pones aceite espeso o grasa, el yo-yo volverá solo en mitad del Sleeper y no te dejará completar las figuras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi yo-yo vuelve inmediatamente a la mano sin hacer Sleeper?",
+      "answer": "Suele ocurrir por tres motivos: la cuerda tiene demasiada torsión acumulada, has dado doble vuelta alrededor del eje (en lugar de una sola vuelta simple), o estás lanzando sin suficiente chasquido de muñeca para que el rodamiento gire libre al final."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un yo-yo responsive y uno unresponsive?",
+      "answer": "El yo-yo responsive regresa a la mano con un tirón seco hacia arriba, ideal para todos los trucos clásicos como Sleeper, Walk the Dog y Rock the Baby. El unresponsive tiene un rodamiento más ancho y no vuelve al tirar; requiere una maniobra llamada Bind para recogerlo y se usa en trucos avanzados de cuerda."
+    },
+    {
+      "question": "¿Se estropea el yo-yo al hacer Walk the Dog?",
+      "answer": "Sobre suelos lisos de interior (madera, tarima o baldosa pulida) el desgaste es mínimo, especialmente en modelos con aros de goma como el Henrys Lizard. Sobre cemento rugoso o asfalto sí se rayarán rápidamente los bordes."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la cuerda del yo-yo?",
+      "answer": "En uso frecuente, conviene cambiar la cuerda cada 10 a 15 horas de práctica o en cuanto notes que pierde grosor, se ensucia demasiado en el lazo del eje o empieza a deshilacharse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

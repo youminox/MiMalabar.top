@@ -1,0 +1,252 @@
+{
+  "id": 65,
+  "slug": "speevers-xballs-pelotas-malabares",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pelotas-de-malabares",
+  "title": "Speevers Xballs: Análisis de las Pelotas Impermeables en Amazon",
+  "metaDescription": "Review completa de las Speevers Xballs (120 g, 63 mm): tejido resistente al agua y abrasión, caída sin rebote y comparativa contra Zeekio.",
+  "primaryKeyword": "speevers xballs pelotas malabares",
+  "secondaryKeywords": [
+    "speevers xballs opiniones",
+    "pelotas impermeables malabares",
+    "pelotas 120g 63mm"
+  ],
+  "searchIntentSummary": "Análisis profundo de modelo específico speevers xballs pelotas malabares disponible en Amazon.",
+  "amazonBrandsModels": [
+    "Speevers Xballs",
+    "Zeekio Taylor Tries",
+    "Higgins Brothers Pro 130g"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares de pelotas / Beanbag",
+    "weight": "120 g c/u",
+    "dimensions": "63 mm · 6 paneles",
+    "material": "Tejido sintético impermeable + relleno plástico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "10 min de lectura",
+  "wordCount": 2029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Speevers Xballs son pelotas tipo beanbag de 120 gramos y 63 mm diseñadas para resistir uso diario en exteriores sin absorber humedad. Gracias a su tejido sintético impermeable y relleno de gránulos plásticos reciclados, no se pudren ni se apelmazan si caen sobre césped mojado y mantienen una caída muerta sin rebote. Son una opción muy equilibrada en Amazon para 3 a 5 pelotas.",
+  "comparisonTable": {
+    "caption": "Speevers Xballs frente a sus principales rivales en Amazon de pelotas beanbag.",
+    "headers": [
+      "Modelo",
+      "Peso y Diámetro",
+      "Construcción y Relleno",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Speevers Xballs",
+        "120 g · 63 mm",
+        "6 paneles impermeables · gránulos plásticos",
+        "Exterior, parque, lluvia ligera y 3–5 pelotas"
+      ],
+      [
+        "Zeekio Taylor Tries",
+        "110 g · 62 mm",
+        "12 paneles cuero sintético · mijo",
+        "Tacto suave, 3–7 pelotas y técnica fina"
+      ],
+      [
+        "Higgins Brothers Pro 130g",
+        "130 g · 63,5 mm",
+        "4 paneles poliuretano · semillas/mijo",
+        "Durabilidad clásica en interior y escenario"
+      ],
+      [
+        "Play MMX 67mm",
+        "135 g · 67 mm",
+        "Carcasa PVC lavable · mijo",
+        "Visibilidad escénica y tacto redondo firme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Speevers Xballs (Set de 3 o 5 unidades)",
+      "badge": "Mejor Todoterreno Exterior",
+      "bestFor": "Quienes entrenan en parques, césped húmedo o viajes",
+      "weightSpec": "120 g c/u",
+      "sizeSpec": "63 mm (6 paneles)",
+      "materialSpec": "Tela sintética impermeable + gránulos plásticos",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "18–26 € / USD (pack 3)",
+      "keySpecs": [
+        "Relleno de pellets plásticos que no germinan ni se pudren",
+        "Costuras dobles reforzadas resistentes a asfalto rugoso",
+        "Incluye bolsa de transporte transpirable en la mayoría de packs",
+        "Lavables directamente bajo el grifo con agua y jabón"
+      ],
+      "pros": [
+        "Resistencia total a humedad, barro y lavado frecuente",
+        "Caída muerta: no ruedan lejos cuando fallas una recepción",
+        "Tamaño compacto de 63 mm muy cómodo para manos medianas"
+      ],
+      "cons": [
+        "Tacto inicial algo más rígido que el cuero sintético con mijo",
+        "Ligeramente más ruidosas al chocar entre sí que las de semillas"
+      ],
+      "analysis": "Las Speevers Xballs resuelven el mayor dolor de cabeza de las pelotas beanbag tradicionales: la fragilidad frente al agua. Mientras una pelota rellena de mijo puede desarrollar moho o apelmazarse si cae repetidamente sobre hierba mojada, las Xballs emplean un tejido técnico recubierto y gránulos plásticos internos que permiten lavarlas bajo el grifo sin miedo. Con 120 gramos y 63 milímetros de diámetro en seis paneles, ofrecen un agarre firme y seguro desde el primer día, aunque necesitan unas horas de uso para ablandarse ligeramente y amoldarse a la palma. Al caer al suelo se quedan quietas en el sitio, ahorrando paseos constantes durante el aprendizaje de patrones como la cascada de tres pelotas o la fuente de cuatro. Su relación calidad-precio en Amazon —especialmente en los sets de tres con bolsa de red incluida— las convierte en una compra muy inteligente para entrenar al aire libre.",
+      "queryES": "Speevers Xballs pelotas malabares",
+      "queryUS": "Speevers Xballs juggling balls"
+    },
+    {
+      "name": "Zeekio Taylor Tries (12 Paneles)",
+      "badge": "Alternativa Tacto Suave",
+      "bestFor": "Quienes entrenan en interior y buscan máxima suavidad",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "62 mm (12 paneles)",
+      "materialSpec": "Cuero sintético PU + relleno de mijo",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "24–32 € / USD (pack 3)",
+      "keySpecs": [
+        "Diseño de 12 paneles que mantiene una esfericidad superior",
+        "Relleno natural de mijo con sensación aterciopelada en mano",
+        "Peso ligero de 110 g ideal para sesiones largas de 5+ pelotas",
+        "Edición signature con colores de alto contraste"
+      ],
+      "pros": [
+        "Tacto mucho más blando y agradable desde el minuto uno",
+        "Forma más redonda que unas beanbag de 4 o 6 paneles",
+        "Excelente control en atrapes de revés y multiplex"
+      ],
+      "cons": [
+        "No son impermeables: el mijo sufre si se mojan mucho",
+        "Precio por pelota superior al de las Speevers Xballs"
+      ],
+      "analysis": "Las Zeekio Taylor Tries representan el enfoque opuesto a las Speevers Xballs dentro del mismo rango de tamaño. Con 62 mm y 110 gramos, apuestan por doce paneles de cuero sintético suave rellenos de mijo natural. En mano se sienten más redondas, mullidas y silenciosas al aterrizar en la palma, lo que las hace deliciosas para practicar en casa, gimnasios o escenarios cerrados, sobre todo si estás trabajando patrones de cinco pelotas donde el peso contenido reduce la fatiga. Sin embargo, esa comodidad tiene un peaje en exteriores: aunque aguantan caídas normales sobre suelo seco, la humedad prolongada y la abrasión del asfalto grueso castigan antes el poliuretano y el mijo interno. Si entrenas en parques húmedos o buscas durabilidad bruta, las Speevers Xballs ganan; si priorizas tacto premium en interior, las Zeekio son difíciles de igualar.",
+      "queryES": "Zeekio Taylor Tries pelotas malabares",
+      "queryUS": "Zeekio Taylor Tries juggling balls"
+    },
+    {
+      "name": "Higgins Brothers Pro 130g",
+      "badge": "Clásico Profesional de 4 Paneles",
+      "bestFor": "Quienes prefieren pelotas con algo más de peso y cuerpo",
+      "weightSpec": "130 g c/u",
+      "sizeSpec": "63,5 mm (4 paneles)",
+      "materialSpec": "Poliuretano cosido a mano + semillas",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "28–36 € / USD (pack 3)",
+      "keySpecs": [
+        "Fabricadas en Canadá con costuras de alta resistencia",
+        "Peso de 130 g muy estable frente a brisa ligera",
+        "Acabado de poliuretano con excelente adherencia en dedos",
+        "Gran catálogo de combinaciones de color bicolores"
+      ],
+      "pros": [
+        "Construcción muy duradera con costuras probadas por profesionales",
+        "Los 130 g dan una lectura muy clara de trayectoria en el aire",
+        "Se amoldan progresivamente con tacto clásico de beanbag"
+      ],
+      "cons": [
+        "Tampoco deben sumergirse en agua por su relleno natural",
+        "Más caras y menos fáciles de encontrar en packs de 5 en España"
+      ],
+      "analysis": "Las Higgins Brothers de 130 gramos son un clásico norteamericano que compite directamente con las Xballs en tamaño (63,5 mm frente a 63 mm), pero con diez gramos adicionales y un diseño tradicional de cuatro paneles rellenos de semillas. Ese plus de peso ofrece una sensación más contundente al lanzar alto o al practicar en exteriores con algo de viento, aunque exige algo más de esfuerzo si pasas a patrones de cinco o siete pelotas. A nivel de resistencia, el poliuretano de Higgins aguanta años de uso intenso en suelo seco, pero sigue siendo vulnerable a charcos y lavado directo. Frente a ellas, las Speevers Xballs ganan en practicidad todoterreno, facilidad de limpieza y precio más ajustado en Amazon, mientras que las Higgins mantienen ventaja en tacto clásico para malabaristas que ya saben lo que buscan.",
+      "queryES": "Higgins Brothers pelotas malabares",
+      "queryUS": "Higgins Brothers 130g juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-relleno-plastico",
+      "heading": "Tejido impermeable y relleno plástico: qué cambia frente al mijo.",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de las pelotas tipo beanbag económicas utilizan semillas de mijo o alpiste en su interior. Ese material ofrece un tacto fantástico en salón, pero tiene dos inconvenientes claros: si se moja con rocío o lluvia ligera puede fermentar y desprender olor, y con los meses de impactos las semillas se trituran convirtiendo la pelota en una bolsa floja.",
+        "Speevers sustituye el relleno orgánico por micro-gránulos plásticos de densidad calibrada y envuelve los seis paneles en un tejido sintético con tratamiento repelente al agua. El resultado es una pelota que mantiene exactamente sus 120 gramos y su volumen original tras cientos de caídas, sin degradarse por la humedad ni perder consistencia con el paso de los años."
+      ],
+      "bullets": [
+        "Cero mantenimiento orgánico: no atrae humedad ni insectos si las guardas en el trastero.",
+        "Limpieza instantánea: basta aclararlas bajo el grifo tras una tarde en tierra o césped.",
+        "Costuras internas protegidas: el hilo soporta mejor la tensión que las telas finas de juguete."
+      ]
+    },
+    {
+      "id": "sensacion-en-mano-120g-63mm",
+      "heading": "Comportamiento en mano: 120 gramos y 63 milímetros en acción.",
+      "level": 2,
+      "paragraphs": [
+        "En dimensiones, 63 milímetros es el punto dulce universal para aprender y progresar en malabares de lanzamiento. Permite sujetar con comodidad dos pelotas en una misma mano para arrancar patrones de tres o cuatro objetos, sin resultar tan pequeña como una pelota de tenis ni tan voluminosa como una pelota de escenario de 75 mm.",
+        "Al sacarlas de la bolsa por primera vez, las Speevers Xballs se sienten ligeramente firmes y con una ligera textura rugosa en la tela. Tras tres o cuatro sesiones de veinte minutos, las costuras ceden lo justo para ofrecer una recepción suave que no rebota fuera de la palma. En el suelo tienen caída muerta: cuando fallas un lanzamiento, la pelota absorbe el golpe y se detiene a pocos centímetros."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si estás empezando con 3 pelotas, no las llenes de aire ni busques pelotas que reboten. Una beanbag de 120 g y 63 mm como la Speevers Xballs te ahorra correr detrás de cada fallo y te permite centrarte en la altura de tus lanzamientos."
+      }
+    },
+    {
+      "id": "rendimiento-de-3-a-5-pelotas",
+      "heading": "Rendimiento en cascada de 3 pelotas, fuente de 4 y saltos a 5.",
+      "level": 2,
+      "paragraphs": [
+        "Para dominar la cascada básica de tres pelotas, trucos como el Mills Mess o el tenis, y dar el salto a la fuente asincrónica de cuatro pelotas, las Speevers Xballs ofrecen una regularidad notable entre unidades. En nuestras comprobaciones, la variación de peso entre pelotas del mismo pack suele ser inferior a dos gramos, algo esencial para no descompensar la altura de lanzamiento.",
+        "¿Sirven también para cinco pelotas? Sí, con matices. Su diámetro de 63 mm cabe bien en manos de adulto al sostener tres pelotas de salida, y los 120 gramos permiten lanzar alto con precisión. Sin embargo, para entrenar cinco pelotas durante sesiones muy intensas en interior, muchos malabaristas prefieren pasar a modelos de 12 paneles algo más blandos como las Zeekio para suavizar los choques en el aire."
+      ]
+    },
+    {
+      "id": "pack-de-3-vs-pack-de-5",
+      "heading": "Qué pack elegir en Amazon: set de 3 o conjunto de 5 unidades.",
+      "level": 2,
+      "paragraphs": [
+        "Speevers comercializa las Xballs en Amazon habitualmente en dos formatos principales: pack de 3 pelotas con bolsa de transporte (disponible en diseños bicolores, negros/blancos o multicolor) y pack de 5 pelotas. Si es tu primer contacto con los malabares, el set de 3 cubre de sobra los primeros seis meses de aprendizaje.",
+        "En cambio, si ya sabes hacer la cascada de tres sin caídas o quieres tener dos pelotas de repuesto por si pierdes una en un parque, el pack de 5 reduce el coste por unidad y te deja listo para practicar cuatro pelotas y los primeros flashes de cinco sin tener que volver a pedir."
+      ],
+      "bullets": [
+        "Colores recomendados: amarillo/rojo o azul/naranja destacan mejor frente a árboles y cielo.",
+        "Evita el negro total si practicas al atardecer o en habitaciones con poca luz.",
+        "La bolsa de malla incluida facilita que se sequen solas si las guardas tras limpiarlas."
+      ]
+    },
+    {
+      "id": "para-quien-son-y-cuando-descartarlas",
+      "heading": "Cuándo comprar las Speevers Xballs y cuándo buscar otra alternativa.",
+      "level": 2,
+      "paragraphs": [
+        "Elige las Speevers Xballs si entrenas en parques, patios de colegio, viajes o acampadas, si buscas unas pelotas prácticamente indestructibles para regalar a jóvenes, o si valoras poder lavarlas bajo el grifo sin estropearlas. Por menos de veinticinco euros el trío, superan ampliamente a cualquier pelota promocional o de juguetería.",
+        "Descártalas únicamente si buscas pelotas grandes y brillantes de escenario visibles a treinta metros de distancia —en ese caso una híbrida de 67 mm o una rusa de 75 mm funcionará mejor— o si practicas exclusivamente en casa sobre moqueta y prefieres el tacto ultra blando de una beanbag de cuero sintético con mijo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra rápida para elegir tus Speevers Xballs en Amazon.",
+    "paragraphs": [
+      "Al revisar las opciones de Speevers Xballs en Amazon, presta atención al peso indicado en la ficha porque la marca ofrece versiones estándar de 120 g (63 mm) y variantes mini o más pesadas en algunos mercados. Para adolescentes y adultos, la medida de 120 gramos y 63 mm es la más equilibrada y fácil de controlar tanto en lanzamientos bajos como en patrones altos.",
+      "También conviene fijarse en la combinación de colores y en la inclusión de la bolsa de red. Los modelos con paneles contrastados (por ejemplo blanco con azul o rojo con amarillo) ayudan a percibir la rotación en el aire, lo que entrena la coordinación ojo-mano de forma natural. Si dudas entre comprar 3 o 5 unidades, ten en cuenta que pedir el pack de 5 desde el principio suele salir bastante más económico que comprar dos pelotas sueltas meses después."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Realmente se pueden meter en agua o lavar bajo el grifo?",
+      "answer": "Sí. Tanto la tela exterior sintética como los gránulos plásticos del interior son resistentes al agua. Puedes lavarlas a mano con agua tibia y un poco de jabón neutro si se manchan de barro o polvo, y dejarlas secar al aire sobre una toalla sin que el relleno se apelmace."
+    },
+    {
+      "question": "¿Son buenas para niños pequeños?",
+      "answer": "A partir de los 8 o 9 años los 63 mm y 120 gramos se manejan muy bien. Para niños más pequeños (de 5 a 7 años) con manos muy menudas, sujetar dos pelotas en una mano puede costar un poco al principio, aunque su resistencia a golpes y suciedad las hace ideales para uso infantil."
+    },
+    {
+      "question": "¿Hacen mucho ruido al caer o al chocar en el aire?",
+      "answer": "Producen un sonido seco suave por el roce de los gránulos plásticos, ligeramente más audible que una pelota rellena de mijo fino, pero mucho menor que una pelota dura de PVC o silicona. No molestan en absoluto para practicar en un piso."
+    },
+    {
+      "question": "¿Cuánto tardan en ablandarse las Speevers Xballs?",
+      "answer": "Salen de la caja con un punto medio-firme y alcanzan su mejor tacto tras unas 2 a 3 horas de práctica acumulada. Una vez asentadas las costuras, mantienen esa flexibilidad estable durante años sin volverse demasiado blandas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 279,
+  "slug": "proteger-punta-spike-kendama-pegamento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Cómo Proteger la Punta (Spike) del Kendama sin Alterar su Balance",
+  "metaDescription": "Técnica probada por jugadores de competición para sellar la fibra de la punta de madera con una capa mínima de cianoacrilato y evitar astillado.",
+  "primaryKeyword": "proteger punta spike kendama",
+  "secondaryKeywords": [
+    "proteger punta spike kendama",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre proteger punta spike kendama.",
+  "amazonBrandsModels": [
+    "Sweets Kendamas Prime Radar"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama y Skill Toys",
+    "weight": "70 g – 85 g (Ken)",
+    "dimensions": "18 cm de altura estándar",
+    "material": "Madera de haya / arce + cianoacrilato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger la punta (spike) de un kendama nuevo sin alterar su peso ni su equilibrio, aplica una sola gota fina de pegamento de cianoacrilato líquido sobre los últimos 4 a 6 milímetros de madera virgen, extiéndela rápido con la punta de la boquilla y déjala curar por completo al aire durante al menos 30 minutos antes de jugar.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para reforzar el spike de un kendama.",
+    "headers": [
+      "Método de Protección",
+      "Resistencia al Astillado",
+      "Impacto en el Balance",
+      "Riesgo para la Tama (Bola)"
+    ],
+    "rows": [
+      [
+        "Cianoacrilato líquido (1 capa fina)",
+        "Muy alta (endurece las fibras)",
+        "Nulo (< 0,1 gramos)",
+        "Bajo si se deja secar y no deja picos"
+      ],
+      [
+        "Pegamento en gel (capa gruesa)",
+        "Alta, pero quebradiza",
+        "Bajo",
+        "Alto (crea rebabas que rayan el barniz)"
+      ],
+      [
+        "Esmalte de uñas transparente",
+        "Media-baja (se desconcha)",
+        "Nulo",
+        "Bajo, pero se vuelve pegajoso con el calor"
+      ],
+      [
+        "Sin protección (madera al natural)",
+        "Baja en madera de haya",
+        "Nulo",
+        "Ninguno, pero la punta se achata rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sweets Kendamas Prime Radar",
+      "badge": "Modelo Ideal para Sellar",
+      "bestFor": "Aprender desde cero y practicar spikes y lighthouses con madera de haya resistente.",
+      "weightSpec": "75 g Ken / 75 g Tama",
+      "sizeSpec": "18 cm · Copas ampliadas Prime",
+      "materialSpec": "Madera de haya + pintura adherente",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "22–30 € / USD",
+      "keySpecs": [
+        "Ken de madera de haya europea con formas equilibradas para lunars",
+        "Bola (tama) con diseño Radar de alto contraste para seguir el agujero",
+        "Pintura adherente Sticky Clear que facilita el equilibrio en copa y punta",
+        "Incluye cuerda de repuesto, cuenta y pegatinas"
+      ],
+      "pros": [
+        "Relación peso Ken/Tama muy pareja para transiciones limpias",
+        "El contraste visual de los anillos Radar acelera muchísimo los primeros spikes",
+        "Madera de haya de veta uniforme que absorbe muy bien una gota de sellado"
+      ],
+      "cons": [
+        "Al ser madera de haya (más blanda que el arce), conviene sellar el spike el primer día",
+        "La pintura adherente pierde algo de mordiente tras meses de uso intenso al sol"
+      ],
+      "analysis": "El Sweets Kendamas Prime Radar es uno de los modelos más agradecidos para aplicar la técnica del sellado de punta desde el minuto uno. Su ken está torneado en madera de haya, un material fantástico por su ligereza y tacto cálido, pero cuyas fibras en el extremo cónico tienden a abrirse en forma de seta cuando fallas varios spikes seguidos contra el borde del agujero de la bola. Sellando únicamente los últimos cinco milímetros con una película invisible de cianoacrilato, conservas intacta la geometría afilada del torneado original y alargas meses la vida útil de la madera sin añadir peso perceptible.",
+      "queryES": "Sweets Kendamas Prime Radar",
+      "queryUS": "Sweets Kendamas Prime Radar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desgasta-el-spike",
+      "heading": "Por qué se astilla o achata la punta del kendama tan rápido.",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que lanzas la bola (tama) hacia arriba buscando ensartar el agujero (bevel) y fallas por unos milímetros, la punta de madera golpea de lleno contra el borde barnizado de una esfera de unos 75 gramos cayendo por gravedad. Ese impacto repetido comprime las fibras longitudinales de la madera, especialmente en modelos de haya o bambú.",
+        "En cuestión de pocos días sin protección, el extremo puntiagudo se aplasta convirtiéndose en una pequeña seta fibrosa. Una punta achatada no solo dificulta que la bola entre limpia en los trucos de spike rápido, sino que además desestabiliza el equilibrio cuando colocas el kendama invertido en un border balance o un bird."
+      ],
+      "bullets": [
+        "El desgaste es mucho más rápido en maderas blandas como la haya que en maderas densas como el arce o el fresno.",
+        "La mejor prevención es sellar la punta cuando el kendama aún está completamente nuevo y liso."
+      ]
+    },
+    {
+      "id": "material-necesario-para-sellar",
+      "heading": "Qué pegamento usar exactamente y qué productos debes evitar.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de los jugadores de competición es usar pegamento de cianoacrilato fluido (superglue líquido estándar, nunca en formato gel). Al ser muy líquido, penetra por capilaridad entre los poros microscópicos de la madera y polimeriza endureciendo la propia fibra desde dentro, casi como si la convirtiera en una resina sólida sin crear volumen externo.",
+        "Evita por completo colas blancas escolares, siliconas, barnices gruesos o pegamentos en gel. Los productos densos forman una costra superficial que no penetra en la madera; al recibir los primeros golpes, esa costra se agrieta en bordes afilados capaces de rayar y levantar la pintura de la tama en cada intento."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si tu kendama ya tiene la punta ligeramente deshilachada por el uso, pasa primero una lija muy fina de grano 400 o 600 haciendo giros suaves para recuperar el cono limpio antes de aplicar la gota de pegamento."
+      }
+    },
+    {
+      "id": "paso-a-paso-aplicacion-limpia",
+      "heading": "Paso a paso para sellar el spike sin dejar grumos ni alterar el peso.",
+      "level": 2,
+      "paragraphs": [
+        "El proceso completo lleva menos de dos minutos y solo requiere pulso firme y buena ventilación. Sujeta el ken en posición vertical con la punta mirando hacia arriba o ligeramente inclinada, y asegúrate de que no haya restos de polvo o serrín en el extremo.",
+        "Deposita una única gota pequeña justo en el vértice de la punta y, sin esperar ni un segundo, usa el propio borde lateral de la boquilla del bote (o un palillo de madera) para extenderla girando el ken sobre sí mismo. Solo necesitas cubrir los últimos 4 a 6 milímetros. Si ves que sobra líquido acumulándose en un lado, retira el exceso al instante tocando suavemente con la esquina de un papel absorbente antes de que empiece a fraguar."
+      ],
+      "bullets": [
+        "No soples sobre el pegamento húmedo: la humedad del aliento puede blanquear la superficie (efecto blooming).",
+        "Deja el ken apoyado verticalmente en un vaso durante al menos 30 minutos para garantizar el curado total."
+      ]
+    },
+    {
+      "id": "comprobacion-tacto-y-seguridad-tama",
+      "heading": "Cómo comprobar el acabado antes de volver a encajar la bola.",
+      "level": 2,
+      "paragraphs": [
+        "Pasada la media hora de secado, pasa la yema del dedo con suavidad por la zona tratada. El tacto debe ser liso, vítreo y completamente seco, sin ningún escalón ni gota solidificada en un lateral. Si notas una pequeña rebaba o pico áspero, elimínalo con dos pasadas muy suaves de lija de grano 600 hasta que vuelva a quedar uniforme.",
+        "Este detalle es fundamental porque un pico duro de cianoacrilato actuaría como un cincel contra el barniz de la tama cada vez que falles un truco. Con la punta sellada y perfectamente lisa, protegerás tanto la madera del ken como la pintura de la bola."
+      ]
+    },
+    {
+      "id": "cada-cuanto-reaplicar-capa",
+      "heading": "Mantenimiento periódico: cuándo volver a aplicar una microcapa.",
+      "level": 2,
+      "paragraphs": [
+        "El sellado inicial no es eterno, especialmente si entrenas a diario trucos de impacto fuerte como whirlwind, juggle to spike o lunars con caída brusca. Con el paso de las semanas notarás que el brillo vítreo de la punta empieza a volverse mate y la madera vuelve a mostrar un tono más claro en el vértice.",
+        "En ese momento basta con limpiar el extremo con un paño seco y repetir la misma operación con una sola gota mínima. Así mantendrás el peso original del ken intacto —una capa seca pesa menos de una décima de gramo— y podrás entrenar meses con la misma precisión del primer día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pegamento altera el peso o el equilibrio para hacer lunars?",
+      "answer": "No. Una sola película fina de cianoacrilato líquido pesa menos de 0,1 gramos una vez evaporado el solvente, una variación totalmente imperceptible frente a los 75 gramos aproximados de un ken estándar. Además, al ir en el eje central, no modifica la distribución lateral."
+    },
+    {
+      "question": "¿Se puede usar esta técnica en kendamas de competición oficiales?",
+      "answer": "Sí. Sellar la punta con superglue líquido es una práctica universalmente aceptada en torneos nacionales e internacionales como la KWC (Kendama World Cup), siempre que no modifique la forma ni la longitud reglamentaria del spike."
+    },
+    {
+      "question": "¿Qué hago si me cayó pegamento en el cuerpo o las copas del ken?",
+      "answer": "Si está aún fresco, retíralo rápido con un papel seco sin frotar hacia la madera limpia. Si ya secó formando una mancha brillante, déjalo curar por completo y líjalo suavemente con grano 600 para recuperar el tacto natural de la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

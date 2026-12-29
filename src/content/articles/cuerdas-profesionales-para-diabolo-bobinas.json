@@ -1,0 +1,275 @@
+{
+  "id": 177,
+  "slug": "cuerdas-profesionales-para-diabolo-bobinas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "diabolos",
+  "title": "Cuerdas para Diábolo: Mejores Bobinas de Alta Fricción en Amazon",
+  "metaDescription": "Guía para elegir cuerda de diábolo de 1,3 a 1,8 mm (Henrys Pro String, Juggle Dream y Sundia): agarre en aceleración, durabilidad y metros por bobina.",
+  "primaryKeyword": "cuerda para diabolo profesional",
+  "secondaryKeywords": [
+    "bobina hilo diabolo 25m 70m",
+    "cuerda henrys amarilla",
+    "hilo alta friccion diabolo"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: cuerda para diabolo profesional.",
+  "amazonBrandsModels": [
+    "Henrys Yellow Diabolo String",
+    "Juggle Dream Pro Diabolo String",
+    "Sundia Diabolo String"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "Bobinas 10 m – 100 m",
+    "dimensions": "Grosor 1,3 mm – 1,8 mm",
+    "material": "Poliéster trenzado / polipropileno de alta tenacidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "11 min de lectura",
+  "wordCount": 2159,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor cuerda profesional para diábolo en relación rendimiento-durabilidad es la Henrys Yellow Diabolo String de 1,5 mm por su trenzado de poliéster de alta visibilidad y agarre equilibrado tanto en ejes fijos como en rodamientos. Para trucos rápidos de cuerda y múltiples diábolos con mínima fricción lateral, destaca la Sundia Diabolo String de 1,35 mm, mientras que la Juggle Dream Pro ofrece la mejor economía por metro en bobinas largas.",
+  "comparisonTable": {
+    "caption": "Comparativa de bobinas de cuerda profesional para diábolo disponibles en Amazon.",
+    "headers": [
+      "Modelo / Bobina",
+      "Grosor nominal",
+      "Formatos habituales",
+      "Comportamiento clave"
+    ],
+    "rows": [
+      [
+        "Henrys Yellow Diabolo String",
+        "1,5 mm",
+        "10 m, 25 m, 70 m",
+        "Agarre firme y trenzado compacto sin deshilachado"
+      ],
+      [
+        "Juggle Dream Pro Diabolo String",
+        "1,55 mm",
+        "10 m, 25 m, 100 m",
+        "Alta fricción inicial y gran suavidad en látigos"
+      ],
+      [
+        "Sundia Diabolo String",
+        "1,35 mm",
+        "10 m, 50 m, 100 m",
+        "Ultrarrápida, ideal para 2–3 diábolos y rodamientos"
+      ],
+      [
+        "Play Diabolo String Pro",
+        "1,6 mm",
+        "10 m, 25 m",
+        "Tacto blando con colores flúor UV muy visibles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Yellow Diabolo String",
+      "badge": "Estándar Pro",
+      "bestFor": "Todo uso técnico: aceleración rápida, suicidios, látigos y ejes fijos o rodamientos",
+      "weightSpec": "1,5 mm de diámetro",
+      "sizeSpec": "Bobinas de 10 m, 25 m y 70 m",
+      "materialSpec": "Poliéster trenzado de alta tenacidad",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "12–28 € / USD según metraje",
+      "keySpecs": [
+        "Color amarillo neón de máximo contraste sobre cualquier fondo",
+        "Trenzado cerrado que mantiene sección circular bajo tensión",
+        "Excelente equilibrio entre mordida en el eje y deslizamiento en nudos",
+        "Compatible con palos de aluminio, carbono y fibra de vidrio"
+      ],
+      "pros": [
+        "No se deforma ni se aplana rápido tras aceleraciones fuertes",
+        "Fácil de deshacer nudos mágicos y enredos complejos sin quemar los dedos",
+        "La bobina de 25 m o 70 m reduce muchísimo el coste por cambio"
+      ],
+      "cons": [
+        "En ejes de aluminio muy pulidos pierde mordida antes que una cuerda nueva de 1,6 mm",
+        "El color amarillo se oscurece pronto si entrenas sobre tierra"
+      ],
+      "analysis": "La cuerda amarilla de Henrys lleva décadas siendo la referencia en escuelas de circo y competiciones europeas por una razón sencilla: nunca falla en el momento crítico. Con un diámetro real de 1,5 milímetros, su trenzado de poliéster ofrece la densidad justa para abrir lazos limpios en el aire durante un suicidio o un látigo, sin colapsar ni retorcerse sobre sí misma. Cuando necesitas imprimir velocidad con el método chino o con aceleración de látigo, muerde el eje de forma predecible sin bloquear el diábolo si trabajas con un eje fijo. Al mismo tiempo, su superficie es lo bastante lisa para que dos o tres vueltas de cuerda en trucos de nudos no frenen de golpe el giro de un diábolo con triple rodamiento. Comprar la bobina de 25 metros —o la de 70 metros si entrenas a diario— te asegura entre 15 y 45 cambios completos a un precio por sesión mínimo.",
+      "queryES": "Henrys cuerda diabolo amarilla",
+      "queryUS": "Henrys yellow diabolo string"
+    },
+    {
+      "name": "Juggle Dream Pro Diabolo String",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan máxima visibilidad en bobinas largas de 25 m o 100 m",
+      "weightSpec": "1,55 mm de diámetro",
+      "sizeSpec": "Bobinas de 10 m, 25 m y 100 m",
+      "materialSpec": "Polipropileno / poliéster suave",
+      "levelSpec": "Iniciación a Avanzado",
+      "priceRange": "9–24 € / USD según metraje",
+      "keySpecs": [
+        "Disponible en amarillo, naranja, blanco y rosa flúor",
+        "Tacto ligeramente más esponjoso que suaviza el roce en los dedos",
+        "Excelente agarre inicial desde el primer minuto sin periodo de rodaje",
+        "Precio muy competitivo en formato carrete de 100 metros"
+      ],
+      "pros": [
+        "Acelera diábolos de eje fijo con muy poco esfuerzo",
+        "Gran variedad de colores de alta visibilidad para escenario o calle",
+        "Muy económica en bobinas de 25 m y 100 m"
+      ],
+      "cons": [
+        "Se desgasta algo más rápido en la zona del nudo superior con palos de metal",
+        "Tiende a estirarse ligeramente tras las primeras sesiones intensas"
+      ],
+      "analysis": "La cuerda Juggle Dream Pro es la opción más inteligente si consumes bastante hilo al mes o gestionas un taller con varios diábolos. Su diámetro de 1,55 milímetros y un trenzado algo más blando que el de Henrys le otorgan una fricción inicial sobresaliente: apenas montas un tramo nuevo, el diábolo responde al instante en aceleraciones rápidas y trucos de soltar y recoger. Ese tacto suave también resulta muy agradecido para manos jóvenes o sesiones largas de látigos donde la cuerda roza constantemente la piel del índice. Su única concesión frente a la gama más alta es que cede unos milímetros en los primeros quince minutos de tensión y muestra pelusa antes si usas baquetas de aluminio con rebabas en el orificio. Aun así, en bobinas de 25 o 100 metros su relación coste-rendimiento es imbatible en Amazon.",
+      "queryES": "Juggle Dream cuerda diabolo bobina",
+      "queryUS": "Juggle Dream diabolo string"
+    },
+    {
+      "name": "Sundia Diabolo String",
+      "badge": "Velocidad y Multi-Diábolo",
+      "bestFor": "Diábolos con rodamientos, trucos de velocidad y secuencias de 2 o 3 diábolos",
+      "weightSpec": "1,35 mm de diámetro",
+      "sizeSpec": "Bobinas de 10 m, 50 m y 100 m",
+      "materialSpec": "Poliéster fino de alta resistencia",
+      "levelSpec": "Intermedio a Pro",
+      "priceRange": "14–32 € / USD según metraje",
+      "keySpecs": [
+        "Sección fina de 1,35 mm optimizada para ejes con rodamiento",
+        "Mínima fricción en cruces de cuerda y trucos tipo genoveses",
+        "Excelente memoria elástica para mantener la forma del bucle",
+        "Estándar oficial en gran parte del circuito asiático"
+      ],
+      "pros": [
+        "Reduce drásticamente la pérdida de giro cuando acumulas varias vueltas en el eje",
+        "Permite látigos ultrarrápidos y lanzamientos verticales altísimos (vertax)",
+        "Muy resistente a la rotura por tracción a pesar de su grosor fino"
+      ],
+      "cons": [
+        "En diábolos antiguos de eje fijo muy estrecho puede patinar al acelerar",
+        "Requiere nudos dobles bien apretados para no deslizarse en la puntera de la baqueta"
+      ],
+      "analysis": "Sundia fabrica sus cuerdas pensando en la geometría de los diábolos modernos con rodamiento simple o triple, donde la cuerda no necesita morder el eje con tanta agresividad como en un eje fijo tradicional. Al bajar el grosor a 1,35 milímetros, el hilo corta el aire con menor resistencia y permite ejecutar combinaciones de velocidad, genoveses y vertax (diábolo en plano vertical) sin que la cuerda se frene por exceso de grosor en la garganta del eje. Es especialmente recomendable si practicas con dos o tres diábolos a la vez: la menor fricción lateral entre hilos evita que los diábolos se enganchen durante los cruces bajos. No es la mejor opción para un principiante con un diábolo escolar de eje fijo, pero en manos intermedias o avanzadas sobre un Cyclone Quartz o un Sundia Shining marca una diferencia palpable en fluidez.",
+      "queryES": "Sundia cuerda diabolo profesional",
+      "queryUS": "Sundia diabolo string"
+    },
+    {
+      "name": "Play Diabolo String Pro",
+      "badge": "Alternativa Flúor UV",
+      "bestFor": "Espectáculos con luz negra (UV) y aprendizaje con máxima lectura visual",
+      "weightSpec": "1,6 mm de diámetro",
+      "sizeSpec": "Bobinas de 10 m y 25 m",
+      "materialSpec": "Poliéster trenzado reactivo UV",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "10–19 € / USD",
+      "keySpecs": [
+        "Pigmentación flúor de alta intensidad reactiva a luz ultravioleta",
+        "Grosor de 1,6 mm cómodo para agarrar con los dedos",
+        "Trenzado flexible resistente a la abrasión en interiores",
+        "Compatible con cualquier tipo de eje"
+      ],
+      "pros": [
+        "Visibilidad excelente tanto a plena luz del día como bajo focos escénicos",
+        "Su grosor de 1,6 mm facilita atrapar la cuerda en trucos a ciegas",
+        "Muy buen tacto para niños y principiantes"
+      ],
+      "cons": [
+        "Algo gruesa para acumular muchas vueltas en rodamientos estrechos",
+        "Menor disponibilidad en bobinas industriales de 100 m"
+      ],
+      "analysis": "La cuerda Pro de Play Juggling destaca por su grosor ligeramente superior (1,6 mm) y una gama de colores flúor que brillan bajo luz ultravioleta. Ese décimo de milímetro extra respecto a Henrys la convierte en una aliada muy cómoda para quienes entrenan suicidios, capturas con los dedos o trucos donde necesitas distinguir de un vistazo dónde está el bucle en el aire. En el eje ofrece una tracción noble y progresiva, sin tirones bruscos, y resiste bien el roce continuo sobre escenario o tarima.",
+      "queryES": "Play cuerda diabolo malabares",
+      "queryUS": "Play Juggling diabolo string"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-grosor-de-la-cuerda",
+      "heading": "Por qué el grosor (1,3 a 1,8 mm) cambia por completo tu diábolo.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes atribuyen la falta de giro a su técnica o a la calidad del diábolo, cuando el culpable real es una cuerda demasiado fina, gastada o de algodón barato. Un hilo de ferretería o un cordón de poliéster genérico se aplana bajo tensión, pierde textura tras diez minutos y patina dentro del eje impidiendo acelerar.",
+        "En el diábolo técnico, medio milímetro de diferencia cambia el comportamiento del equipo. Las cuerdas finas de 1,3 a 1,4 mm priorizan el deslizamiento y la velocidad en rodamientos y multi-diábolo; las intermedias de 1,5 mm equilibran agarre y fluidez; y las de 1,6 a 1,8 mm maximizan la fricción para ejes fijos y aceleraciones potentes."
+      ],
+      "bullets": [
+        "1,3–1,4 mm: ideal para ejes con rodamiento, vertax y 2–3 diábolos.",
+        "1,5 mm: el todoterreno universal para cualquier nivel y disciplina.",
+        "1,6–1,8 mm: máxima tracción en ejes fijos y mayor visibilidad en escena."
+      ]
+    },
+    {
+      "id": "poliéster-vs-algodon-y-nailon",
+      "heading": "Materiales: por qué el poliéster trenzado domina sobre algodón y nailon.",
+      "level": 2,
+      "paragraphs": [
+        "Las cuerdas profesionales están fabricadas en poliéster trenzado de alta tenacidad o mezclas técnicas con polipropileno. El algodón tradicional absorbe la humedad ambiental y el sudor de las manos, volviéndose pesado y quebradizo en pocos días; además, genera pelusa que ensucia los rodamientos sellados.",
+        "Por su parte, el nailon puro es demasiado resbaladizo y elástico: estira como una goma cuando lanzas un diábolo alto y quema la piel al deslizarse rápido. El poliéster trenzado mantiene una elasticidad mínima, conserva su sección redonda bajo carga y resiste cientos de ciclos de aceleración."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si entrenas con diábolo de rodamientos, revisa que no haya restos de hilo deshilachado enrollados junto a los cojinetes; un cambio de cuerda a tiempo evita bloqueos en el eje."
+      }
+    },
+    {
+      "id": "cuando-cambiar-la-cuerda-y-como-medirla",
+      "heading": "Cada cuánto cambiar la cuerda y qué longitud exacta cortar.",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil de una cuerda de diábolo oscila entre 6 y 15 horas de práctica real, dependiendo de si entrenas sobre césped o sobre asfalto y de si usas baquetas de aluminio o de fibra. Sabrás que toca cambiarla en cuanto la superficie pierda su color vivo, se vuelva brillante y resbaladiza en el centro o notes que el diábolo necesita el doble de latigazos para ganar velocidad.",
+        "Para cortar la medida exacta desde tu bobina, coloca las baquetas en vertical tocando el suelo con los pies juntos: el punto ideal de corte suele quedar entre la altura de tu esternón y tu hombro. Una cuerda más corta ofrece control rápido para dos diábolos y látigos cortos; una más larga da margen para nudos complejos y lanzamientos altos."
+      ]
+    },
+    {
+      "id": "ahorro-real-de-las-bobinas-de-25m-y-100m",
+      "heading": "Bobinas de 25, 70 o 100 metros frente a recambios sueltos.",
+      "level": 2,
+      "paragraphs": [
+        "Comprar juegos precortados de dos o tres cuerdas suele salir entre cuatro y seis veces más caro por metro que adquirir una bobina continua. Dado que cada cambio consume aproximadamente 1,5 metros (contando el margen para los nudos en las punteras), una bobina de 25 metros rinde para unas 16 sustituciones completas, suficiente para todo un año de práctica regular.",
+        "Si compartes material en un club, das clases o entrenas a diario con rodamientos de alta velocidad, saltar directamente al carrete de 70 o 100 metros reduce el coste por cambio a menos de medio euro y te permite experimentar con distintas longitudes sin miedo a desperdiciar hilo."
+      ]
+    },
+    {
+      "id": "nudos-y-cuidado-en-punteras-de-baquetas",
+      "heading": "Cómo anudar la bobina para evitar roturas prematuras en la baqueta.",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las roturas inesperadas no ocurren en el centro de la cuerda, sino justo en la salida del orificio superior de la baqueta. El borde metálico o plástico actúa como una cuchilla cada vez que tensas la cuerda en un lanzamiento vertical.",
+        "Para evitarlo, asegúrate de pasar la cuerda limpia, hacer un nudo simple de tope que quede oculto dentro de la cavidad de la puntera (en baquetas con tapón) o un nudo corredizo doble bien apretado en el extremo. Revisa con el dedo que el orificio de tus baquetas de aluminio no tenga rebabas afiladas antes de montar una cuerda nueva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu bobina de cuerda de diábolo.",
+    "paragraphs": [
+      "Empieza identificando qué tipo de eje monta tu diábolo. Si usas un modelo clásico de eje fijo o uno de iniciación, busca una cuerda de 1,5 a 1,6 mm como la Henrys Yellow o la Juggle Dream Pro: su trenzado algo más ancho te ayudará a acelerar sin que el eje patine. Si ya trabajas con diábolos de triple rodamiento como un Cyclone Quartz o un Sundia Shining y haces trucos de cuerda rápida, prueba una bobina de 1,35 mm de Sundia para notar al instante mayor fluidez en cruces y lazadas.",
+      "En cuanto al metraje, evita los sobres de 5 o 10 metros salvo que solo quieras probar una marca por primera vez. Una bobina de 25 metros cabe en cualquier mochila de entrenamiento, protege el hilo del polvo y te garantiza cuerda fresca durante meses. Elige siempre colores de alto contraste respecto al suelo habitual donde entrenas —amarillo neón o naranja para interior oscuro y asfalto; rosa o blanco para césped y parques."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos cambios salen de una bobina de 25 metros de cuerda para diábolo?",
+      "answer": "Calculando una longitud media de 1,4 a 1,6 metros por montaje según tu estatura y el margen de los nudos, una bobina de 25 metros da para entre 15 y 17 cuerdas completas."
+    },
+    {
+      "question": "¿Por qué se me rompe la cuerda siempre por la punta de la baqueta?",
+      "answer": "La fricción continua contra el borde del orificio superior de la baqueta va segando las fibras del poliéster. Revisa que la puntera no tenga rebabas metálicas y sustituye la cuerda en cuanto notes desgaste en esa zona."
+    },
+    {
+      "question": "¿Sirve la misma cuerda para eje fijo y para diábolo con rodamientos?",
+      "answer": "Sí, una cuerda de 1,5 mm como Henrys Yellow funciona bien en ambos sistemas. No obstante, en diábolos con rodamiento una cuerda más fina (1,35 mm) reduce el roce lateral, mientras que en eje fijo una de 1,55–1,6 mm acelera mejor."
+    },
+    {
+      "question": "¿Se puede lavar una cuerda de diábolo para reutilizarla?",
+      "answer": "Puedes lavarla con agua tibia si solo tiene polvo superficial, pero una vez que el trenzado se aplana y pierde su textura rugosa por el uso, lavar la cuerda no devuelve la fricción original y conviene cortar un tramo nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": 92,
+  "slug": "equilibrio-clava-barbilla-nariz-palma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Equilibrio de Clava en la Barbilla, Nariz y Palma: Técnica Base",
+  "metaDescription": "Dónde fijar la vista (siempre en el extremo superior de la maza), postura cervical y microajustes de piernas para mantener el equilibrio mientras malabareas.",
+  "primaryKeyword": "equilibrio de clava en barbilla",
+  "secondaryKeywords": [
+    "equilibrio de clava en barbilla",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre equilibrio de clava en barbilla.",
+  "amazonBrandsModels": [
+    "Play PX3 Sirius"
+  ],
+  "propSpecBadge": {
+    "discipline": "Clavas y Mazas / Equilibrio",
+    "weight": "210–225 g",
+    "dimensions": "52 cm de longitud",
+    "material": "Alma rígida PX3 + cuerpo rotomoldeado + tope de goma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para equilibrar una clava en la barbilla, la nariz o la palma, debes fijar la mirada exclusivamente en el extremo superior (la base ancha de la maza), nunca en el punto de contacto. El centro de gravedad elevado hace que la clava caiga más lento; desplaza la base por debajo de la punta mediante flexión de rodillas y pasos cortos, manteniendo la cabeza alineada sobre los hombros.",
+  "comparisonTable": {
+    "caption": "Comparativa de puntos de apoyo para el equilibrio de una clava estándar de 52 cm.",
+    "headers": [
+      "Punto de apoyo",
+      "Dificultad inicial",
+      "Distancia foco-punta",
+      "Uso combinado con malabares"
+    ],
+    "rows": [
+      [
+        "Palma de la mano / dedos",
+        "Baja",
+        "Media (brazo extendido)",
+        "Ideal para aprender la lectura de caída"
+      ],
+      [
+        "Barbilla (mentón)",
+        "Media",
+        "Corta (52 cm desde el rostro)",
+        "Estándar clásico para malabarear 3 pelotas o clavas"
+      ],
+      [
+        "Punta de la nariz",
+        "Media-alta",
+        "Muy corta (visión cruzada leve)",
+        "Requiere cuello relajado y menos desplazamiento"
+      ],
+      [
+        "Frente (entrecejo)",
+        "Alta",
+        "Mínima (ángulo de cuello forzado)",
+        "Muy vistoso en transiciones desde la barbilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Sirius",
+      "badge": "Mejor Estabilidad para Equilibrio",
+      "bestFor": "Malabaristas que combinan lanzamientos de clavas con equilibrios faciales y en palma",
+      "weightSpec": "215 g",
+      "sizeSpec": "52 cm largo · cuerpo corto",
+      "materialSpec": "Alma flexible PX3 + cuerpo de polietileno + pomos de EVA",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "28–34 € / USD (por unidad)",
+      "keySpecs": [
+        "Tope superior plano y amplio de goma EVA de alta fricción",
+        "Centro de gravedad desplazado hacia el cuerpo para caída lenta",
+        "Mango liso envuelto que no resbala en la palma",
+        "Construcción prácticamente indestructible frente a caídas"
+      ],
+      "pros": [
+        "El pomo de goma EVA ofrece una superficie plana cómoda para apoyar en barbilla o nariz",
+        "Peso de 215 g muy estable frente a ligeras corrientes de aire",
+        "El alma PX3 absorbe vibraciones al recoger la clava de un lanzamiento"
+      ],
+      "cons": [
+        "El pomo inferior es algo más pequeño que el superior (equilibra siempre con el pomo grueso arriba)",
+        "Se vende habitualmente por unidades o en sets de 3"
+      ],
+      "analysis": "La Play PX3 Sirius es una de las clavas más agradecidas para aprender equilibrios en barbilla y nariz. Su diseño concentra la masa en el cuerpo ancho superior cuando la colocas invertida (pomo pequeño abajo, base ancha arriba), lo que reduce la aceleración angular de caída y te regala décimas de segundo valiosas para corregir con las piernas. Además, la goma EVA de su pomo inferior resulta mucho menos agresiva contra la piel del mentón o el puente nasal que los topes de plástico duro.",
+      "queryES": "Play PX3 Sirius clava malabares",
+      "queryUS": "Play PX3 Sirius juggling club"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-pendulo-invertido",
+      "heading": "La regla de oro: mirar arriba y corregir con la base.",
+      "level": 2,
+      "paragraphs": [
+        "Equilibrar una clava funciona exactamente bajo el principio del péndulo invertido. Cuando un objeto largo tiene su centro de masa lejos del punto de apoyo, tarda más tiempo en volcarse. Por ese motivo, siempre es más sencillo equilibrar una clava de 52 centímetros que un lápiz corto, y siempre debes colocar el extremo más pesado (el cuerpo de la clava) arriba y el mango abajo.",
+        "El error instintivo de cualquier principiante es mirar el pomo apoyado en su barbilla o mano. Si miras abajo, solo detectas la inclinación cuando ya es irreversible. Fija la vista exclusivamente en el tope superior de la clava: en cuanto la punta se desplace dos centímetros hacia la derecha, mueve tu barbilla o tu mano esos mismos dos centímetros hacia la derecha para volver a situar la base debajo del centro de masa."
+      ]
+    },
+    {
+      "id": "progresion-en-palma-y-dedos",
+      "heading": "Paso 1: calibrar los microajustes en la palma de la mano.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de llevar la clava al rostro, entrena diez minutos el equilibrio en la palma abierta y en las yemas de los dedos. Coloca el pomo del mango en el centro de tu mano dominante con el brazo extendido hacia delante y ligeramente elevado, de modo que la parte superior de la clava quede a la altura de tus ojos.",
+        "Camina despacio por la habitación manteniendo la clava vertical mientras cambias de dirección. Este ejercicio enseña a tu sistema nervioso a anticipar la inercia del objeto cuando frenas o giras, una habilidad indispensable antes de pasar el peso a la barbilla."
+      ],
+      "bullets": [
+        "Alterna mano derecha e izquierda para evitar vicios posturales.",
+        "Practica pasar el equilibrio de la palma al dorso de la mano o a un solo dedo índice.",
+        "Aprende a recoger la clava con limpieza si empieza a caer hacia delante en lugar de dejarla golpear el suelo."
+      ]
+    },
+    {
+      "id": "tecnica-en-barbilla-y-nariz",
+      "heading": "Paso 2: colocación en la barbilla y en la punta de la nariz.",
+      "level": 2,
+      "paragraphs": [
+        "Para el equilibrio en la barbilla, inclina la cabeza ligeramente hacia atrás hasta que el mentón quede casi horizontal, formando una pequeña repisa natural. Apoya el pomo del mango en el punto central de la barbilla, suelta la mano poco a poco y mantén las rodillas semiflexionadas.",
+        "Evita corregir doblando el cuello de forma brusca; es mucho más preciso mover todo el torso desplazando el peso de un pie al otro o dando pasos cortos. Para pasar a la nariz, apoya el pomo justo encima de la punta nasal (donde el cartílago ofrece un pequeño escalón estable) y relaja los hombros para no tensar los músculos del cuello."
+      ],
+      "callout": {
+        "label": "Seguridad facial",
+        "text": "Practica siempre con clavas de goma blanda en el pomo y nunca con antorchas o cuchillos sin años de control. Si la clava cae hacia tus ojos, simplemente retrocede la cabeza medio paso."
+      }
+    },
+    {
+      "id": "combinar-equilibrio-con-malabares",
+      "heading": "Paso 3: malabarear 3 pelotas o 2 clavas durante el equilibrio.",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero objetivo circense del equilibrio en barbilla es liberar las manos para lanzar otros objetos. Empieza sosteniendo una clava en la barbilla y lanzando primero una sola pelota de mano a mano a la altura del pecho, manteniendo la mirada fija arriba en el tope de la clava.",
+        "El reto aparece al pasar a 3 pelotas en cascada: debes aprender a utilizar la visión periférica inferior para atrapar las pelotas sin bajar los ojos de la punta de la clava. Mantén los lanzamientos bajos y cerca del torso para que tu centro de gravedad no oscile con cada recepción."
+      ]
+    },
+    {
+      "id": "transiciones-limpias-desde-lanzamiento",
+      "heading": "Cómo entrar y salir del equilibrio con estilo.",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de colocar la clava con la mano como un principiante, puedes entrar al equilibrio mediante un lanzamiento corto (kick-up o medio giro desde la mano) amortiguando el pomo directamente en la barbilla mientras acompañas la caída con una flexión de rodillas.",
+        "Para salir sin que la clava se caiga, deja que incline suavemente hacia delante mientras extiendes la mano dominante a la altura del pecho para atrapar el cuerpo de la maza en un movimiento fluido que enlace directo con un patrón de tres clavas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me duele el cuello al practicar equilibrio en la barbilla?",
+      "answer": "Ocurre por mirar demasiado hacia arriba forzando las cervicales o por mantener los hombros encogidos. Baja ligeramente el ángulo de la clava inclinándola un par de grados hacia delante y camina despacio acompañándola con las piernas."
+    },
+    {
+      "question": "¿Es mejor equilibrar la clava con el mango abajo o el cuerpo abajo?",
+      "answer": "Siempre con el mango abajo y el cuerpo ancho arriba. Al elevar el centro de gravedad de la clava, el tiempo de caída aumenta y resulta mucho más fácil corregir el equilibrio antes de que vuelque."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar el equilibrio en barbilla?",
+      "answer": "Con 15 minutos diarios de práctica enfocada en mirar el extremo superior, la mayoría de personas logran mantener la clava estable durante más de 20 segundos en menos de una semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

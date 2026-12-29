@@ -1,0 +1,290 @@
+{
+  "id": 191,
+  "slug": "pelotas-de-rebote-bounce-juggling",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pelotas-de-malabares",
+  "title": "Pelotas de Rebote (Bounce Juggling): Silicona vs Caucho",
+  "metaDescription": "Guía de compra de pelotas de rebote de alto retorno (80–90%) en Amazon para malabares contra el suelo: silicona pura frente a goma económica.",
+  "primaryKeyword": "pelotas de rebote malabares",
+  "secondaryKeywords": [
+    "bounce juggling silicona",
+    "bolas rebote 90 por ciento",
+    "play g-force bounce"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: pelotas de rebote malabares.",
+  "amazonBrandsModels": [
+    "Play G-Force Bounce",
+    "Play Sil-X Bounce",
+    "Henrys HiX Bounce",
+    "Zeekio Bounce Balls"
+  ],
+  "propSpecBadge": {
+    "discipline": "Bounce Juggling (Rebote)",
+    "weight": "120–170 g",
+    "dimensions": "62–68 mm",
+    "material": "Silicona pura / Caucho / TPE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "12 min de lectura",
+  "wordCount": 2458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para practicar bounce juggling con fluidez necesitas pelotas con un índice de restitución superior al 80 %. La silicona pura (como Play G-Force o Zeekio) alcanza alrededor del 90 % de retorno, ofrece un bote silencioso, rectilíneo y casi sin desgaste térmico. El caucho o TPE económico ronda el 70-75 % de rebote, pesa menos y exige lanzar con más fuerza contra el suelo, siendo útil solo para iniciación ocasional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de pelotas de rebote disponibles en Amazon.",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Diámetro y peso",
+      "Índice de rebote"
+    ],
+    "rows": [
+      [
+        "Play G-Force Bounce",
+        "100 % Silicona pura",
+        "65 mm · 150 g",
+        "~90 % retorno"
+      ],
+      [
+        "Play Sil-X Bounce",
+        "PVC + silicona líquida",
+        "67 mm · 140 g",
+        "~78 % retorno"
+      ],
+      [
+        "Henrys HiX Bounce",
+        "Elastómero TPE",
+        "62 mm · 125 g",
+        "~80 % retorno"
+      ],
+      [
+        "Zeekio Bounce Balls",
+        "Silicona de alta densidad",
+        "65 mm · 155 g",
+        "~88–90 % retorno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play G-Force Bounce",
+      "badge": "Ganador Pro",
+      "bestFor": "Malabaristas que entrenan 4, 5 o más pelotas de rebote con máxima precisión",
+      "weightSpec": "150 g c/u",
+      "sizeSpec": "65 mm · maciza",
+      "materialSpec": "100 % silicona pura moldeada",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "55–68 € / USD (set de 3)",
+      "keySpecs": [
+        "Retorno aproximado del 90 % sobre baldosa, tarima u hormigón pulido",
+        "Acabado mate microtexturizado que evita resbalones con manos sudorosas",
+        "Resistencia térmica estable entre 5 °C y 35 °C sin perder elasticidad",
+        "Disponible en versiones UV reactivas a luz negra para escenario"
+      ],
+      "pros": [
+        "Trayectoria vertical extremadamente limpia sin desviaciones laterales",
+        "Permite cascadas bajas y rápidas con mínimo esfuerzo de muñeca",
+        "Prácticamente indestructible frente a impactos repetidos"
+      ],
+      "cons": [
+        "Precio elevado respecto a bolas de caucho convencionales",
+        "Atrae polvo fino del suelo si no se limpia con un paño húmedo"
+      ],
+      "analysis": "La Play G-Force Bounce es la referencia europea para quienes se toman en serio el malabarismo de rebote. Al estar inyectada en silicona maciza de alta densidad, sus 150 gramos transmiten una inercia noble en la mano y responden con un 90 % de altura respecto al punto de caída libre. Eso significa que en una cascada de cinco pelotas apenas tienes que empujar hacia abajo: basta con acompañar el ritmo. Su superficie ligeramente adherente facilita recogidas en garra (claw catches) y multiplex sobre el dorso o antebrazo. Frente a modelos híbridos más baratos, no sufre deformaciones tras meses de impactos contra terrazo o madera. Es la inversión lógica si buscas subir de tres a cinco o seis pelotas sin pelearte con botes erráticos.",
+      "queryES": "Play G-Force Bounce pelota rebote malabares",
+      "queryUS": "Play G-Force Bounce juggling ball"
+    },
+    {
+      "name": "Zeekio Bounce Balls",
+      "badge": "Mejor Calidad-Precio Silicona",
+      "bestFor": "Quienes buscan silicona maciza de alto retorno en pack de 3 o 5 unidades",
+      "weightSpec": "155 g c/u",
+      "sizeSpec": "65 mm · maciza",
+      "materialSpec": "Silicona sólida de alto rebote",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "42–55 € / USD (set de 3)",
+      "keySpecs": [
+        "Índice de restitución cercano al 88-90 % en superficies rígidas",
+        "Peso contundente de 155 g que estabiliza el patrón frente a corrientes de aire",
+        "Colores sólidos de alta visibilidad y opciones con estuche incluido",
+        "Bote amortiguado y poco ruidoso en interiores"
+      ],
+      "pros": [
+        "Sensación muy similar a las marcas italianas premium a menor coste",
+        "Fácil disponibilidad en Amazon USA y Europa en packs completos",
+        "Excelente agarre en frío sin endurecerse en exceso"
+      ],
+      "cons": [
+        "Los 155 g pueden fatigar los flexores del antebrazo en sesiones largas de principiantes",
+        "Ligera variabilidad de +/- 2 g entre lotes antiguos"
+      ],
+      "analysis": "Zeekio ha consolidado un estándar muy competitivo con sus Bounce Balls de silicona maciza. Con 65 mm de diámetro y 155 gramos, se sienten algo más pesadas que unas pelotas de mijo tradicionales, algo deseable en el rebote porque el peso extra ayuda a vencer la fricción del aire y a sentir exactamente cuándo la bola toca la palma. En pruebas sobre parqué y losa cerámica, la altura de retorno ronda el 88-90 %, permitiendo patrones de lift bounce y force bounce con gran regularidad. Además, suelen comercializarse en juegos de tres o cinco unidades con bolsa de transporte, lo que simplifica pasar a números sin mezclar diámetros distintos.",
+      "queryES": "Zeekio Bounce Balls silicona malabares",
+      "queryUS": "Zeekio silicone bounce juggling balls"
+    },
+    {
+      "name": "Henrys HiX Bounce",
+      "badge": "Mejor Iniciación Técnica",
+      "bestFor": "Principiantes y escuelas de circo que quieren buen rebote sin pagar silicona pura",
+      "weightSpec": "125 g c/u",
+      "sizeSpec": "62 mm · elástica",
+      "materialSpec": "Elastómero termoplástico (TPE) de alta resiliencia",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "28–36 € / USD (set de 3)",
+      "keySpecs": [
+        "Retorno aproximado del 80 % con tacto ligeramente más seco que la silicona",
+        "Peso contenido de 125 g ideal para manos medianas o sesiones largas",
+        "Fabricación alemana con tolerancias dimensionales muy ajustadas",
+        "Superficie fácil de lavar con agua y jabón neutro"
+      ],
+      "pros": [
+        "Peso ligero que reduce la fatiga al entrenar 3 y 4 pelotas",
+        "No acumula tanta pelusa como la silicona virgen",
+        "Precio intermedio muy equilibrado para empezar"
+      ],
+      "cons": [
+        "Pierde algo de respuesta en suelos muy fríos por debajo de 10 °C",
+        "El 80 % de retorno exige un golpe activo hacia abajo en patrones altos"
+      ],
+      "analysis": "La Henrys HiX ocupa un espacio inteligente entre las pelotas de goma escolares y la silicona pura de competición. Fabricada en elastómero TPE de 62 mm y 125 gramos, ofrece un agarre limpio y un bote predecible cercano al 80 %. No alcanza la viveza casi mágica de la Play G-Force, pero compensa con un peso más amable para quienes están automatizando el timing del force bounce o combinan lanzamientos aéreos con rebotes puntuales. Es una opción muy sensata para talleres circenses y aficionados que practican en casa sobre suelo laminado sin querer invertir desde el primer día en un set de silicona de sesenta euros.",
+      "queryES": "Henrys HiX Bounce pelota malabares",
+      "queryUS": "Henrys HiX bounce juggling ball"
+    },
+    {
+      "name": "Play Sil-X Bounce",
+      "badge": "Híbrida Polivalente",
+      "bestFor": "Malabaristas que alternan lanzamientos aéreos, stalls y rebote ocasional",
+      "weightSpec": "140 g c/u",
+      "sizeSpec": "67 mm · semirrígida",
+      "materialSpec": "Carcasa de PVC elástico rellena al tercio de silicona líquida",
+      "levelSpec": "Intermedio",
+      "priceRange": "32–42 € / USD (set de 3)",
+      "keySpecs": [
+        "Núcleo parcial de silicona líquida que baja el centro de gravedad en paradas",
+        "Diámetro generoso de 67 mm muy visible en escenario",
+        "Rebote cercano al 75-78 % pensado para híbridos aire-suelo",
+        "Válvula sellada sin tapones sobresalientes"
+      ],
+      "pros": [
+        "Permite hacer stalls en cuello, frente o pie gracias al relleno líquido",
+        "Tacto suave y menos duro al impactar que una bola maciza",
+        "Excelente visibilidad escénica en 67 mm"
+      ],
+      "cons": [
+        "No sirve para bounce juggling puro de 5 o más pelotas por su menor retorno",
+        "El fluido interno modifica levemente el ángulo si no golpea plano"
+      ],
+      "analysis": "La Play Sil-X Bounce no compite directamente con una bola maciza de 90 % de retorno, sino que resuelve una necesidad distinta: mezclar malabares clásicos en el aire con secuencias de rebote y equilibrios corporales. Su carcasa elástica aloja silicona líquida en su interior, lo que frena el giro al aterrizar sobre el brazo o el empeine y suaviza el impacto en la palma. Aunque su retorno ronda el 75-78 % y obliga a impulsar con más decisión contra el pavimento, resulta divertidísima para rutinas creativas de tres pelotas donde alternas cascadas aéreas, rebotes rítmicos y body rolls.",
+      "queryES": "Play Sil-X Bounce pelota malabares",
+      "queryUS": "Play Sil-X Bounce juggling ball"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-silicona-caucho-tpe",
+      "heading": "Diferencias reales entre silicona pura, caucho y elastómero TPE.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas pelotas de rebote para malabares, el dato decisivo no es el color ni el acabado exterior, sino el coeficiente de restitución del material. Una pelota de goma o caucho escolar suele devolver entre el 65 % y el 72 % de la energía del impacto. Puede parecer suficiente para hacer botar una bola suelta, pero en cuanto encadenas una cascada de tres o cuatro pelotas descubres que cada lanzamiento exige un golpe enérgico hacia abajo para que la bola vuelva a la altura de la cintura.",
+        "La silicona pura vulcanizada eleva ese retorno hasta el 88–90 %. En términos biomecánicos, significa que la deformación elástica al chocar contra el suelo apenas disipa energía en forma de calor o vibración. El resultado es un bote limpio, silencioso y casi vertical. El elastómero TPE, presente en modelos como la Henrys HiX, se sitúa en un punto intermedio muy honesto: ronda el 80 % de retorno, pesa menos que la silicona maciza y cuesta bastante menos, aunque es algo más sensible a los cambios bruscos de temperatura."
+      ],
+      "bullets": [
+        "Silicona pura (88–90 % retorno): máxima eficiencia para 4 a 7 pelotas, peso de 145 a 160 g y vida útil de años.",
+        "Elastómero TPE (78–82 % retorno): peso ligero de 120 a 130 g, ideal para iniciación y combos con lanzamientos aéreos.",
+        "Caucho o PVC económico (65–72 % retorno): mayor ruido al impactar, pérdida de redondez con el tiempo y fatiga rápida de muñeca."
+      ],
+      "callout": {
+        "label": "Prueba rápida de calidad",
+        "text": "Deja caer la pelota desde 100 cm de altura sin empujarla sobre un suelo rígido. Una pelota de silicona profesional debe volver hasta los 88–90 cm; por debajo de 75 cm te obligará a forzar el patrón."
+      }
+    },
+    {
+      "id": "diametro-peso-y-biomecanica",
+      "heading": "Cómo influyen el diámetro y el peso en tu patrón de rebote.",
+      "level": 2,
+      "paragraphs": [
+        "En el malabarismo aéreo solemos preferir pelotas de 110 a 130 gramos para proteger los hombros. En el bounce juggling ocurre lo contrario: el trabajo principal lo hace la gravedad y la extensión de codo hacia abajo, por lo que un peso entre 140 y 160 gramos juega a tu favor. Esa masa adicional estabiliza el vuelo descendente, reduce las desviaciones provocadas por pequeñas irregularidades del suelo y ofrece una lectura táctil inmediata al regresar a la palma.",
+        "Respecto al diámetro, el estándar moderno se mueve entre 62 mm y 68 mm. Las bolas de 62–63 mm resultan más cómodas para manos pequeñas o para sujetar tres pelotas en una sola mano al arrancar cinco. Por su parte, los diámetros de 65 a 68 mm llenan mejor el escenario, facilitan la lectura visual periférica en patrones rápidos y ofrecen una superficie de contacto más amplia para rebotes sobre rodillas, cabeza o antebrazos."
+      ],
+      "bullets": [
+        "Manos pequeñas o jóvenes: prioriza 62 mm y pesos entre 120 y 135 g.",
+        "Estándar polivalente (3 a 5 pelotas): 65 mm y 145–155 g en silicona maciza.",
+        "Escenario y visibilidad a distancia: 67–68 mm para destacar bajo focos."
+      ]
+    },
+    {
+      "id": "tipos-de-suelo-y-mantenimiento",
+      "heading": "Superficies recomendadas y cuidado de la silicona.",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pelota de rebote rinde igual sobre todas las superficies. El hormigón pulido, la baldosa cerámica sin juntas anchas, el mármol y la tarima maciza sobre solera rígida transmiten casi el 100 % de la energía elástica. En cambio, las moquetas, el césped, los suelos flotantes con cámara de aire hueca o la goma blanda de gimnasio absorben parte del impacto y arruinan el ritmo de la cascada.",
+        "Si entrenas habitualmente en exteriores sobre asfalto rugoso o cemento sin pulir, el grano abrasivo terminará rayando incluso la silicona más densa y ensuciando su superficie mate. Muchos malabaristas llevan una tabla cuadrada de madera contrachapada fenólica o una losa portátil de PVC rígido de 60 × 60 cm para garantizar un bote homogéneo en cualquier plaza o escenario. Después de cada sesión, basta un lavado rápido con agua tibia y unas gotas de jabón neutro para recuperar el agarre original sin dañar el polímero."
+      ],
+      "callout": {
+        "label": "Evita disolventes",
+        "text": "Nunca limpies pelotas de silicona o TPE con alcohol, acetona o toallitas multiusos agresivas: resecan la capa superficial y dejan un tacto pegajoso permanente."
+      }
+    },
+    {
+      "id": "force-bounce-vs-lift-bounce",
+      "heading": "Force bounce frente a lift bounce: qué técnica exige cada pelota.",
+      "level": 2,
+      "paragraphs": [
+        "En el bounce juggling existen dos familias técnicas principales. El force bounce consiste en lanzar activamente hacia el suelo con un golpe seco de antebrazo y muñeca, recogiendo la pelota cuando alcanza su punto más alto cerca del pecho. Permite patrones muy veloces, rítmicos y espectaculares con cinco, seis o siete pelotas, pero requiere bolas con alta restitución para no acabar con el codo sobrecargado.",
+        "El lift bounce, en cambio, se asemeja a un lanzamiento aéreo invertido: acompañas la caída desde la altura de los hombros casi dejándola caer y la recoges en descenso tras un bote alto. Funciona bien con pelotas de silicona pesadas porque su inercia mantiene la cadencia pausada y elegante, facilitando trucos cruzados, multiplex y cambios de plano sin necesidad de golpear fuerte contra el pavimento."
+      ],
+      "bullets": [
+        "Para force bounce rápido (4–6 pelotas): silicona pura de 65 mm y 150 g.",
+        "Para lift bounce fluido y combos mixtos: silicona o TPE entre 125 y 150 g.",
+        "Para transiciones suelo-aire con stalls: modelos híbridos rellenos como Sil-X Bounce."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar",
+      "heading": "Errores habituales al comprar pelotas de rebote en Amazon.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al iniciarse es comprar pelotas de lacrosse, pelotas saltarinas de juguetería o bolas de tenis pensando que sirven igual. Las de lacrosse pesan demasiado y su goma se vuelve impredecible en ángulos cerrados; las bolas de bazar suelen estar huecas o inyectadas en caucho barato que bota torcido en cuanto golpea una microjunta del suelo.",
+        "Otro error frecuente es comprar solo tres unidades cuando ya tienes claro que quieres intentar cuatro o cinco en unos meses. En las pelotas de silicona, pequeños cambios de lote entre años pueden variar ligeramente el tono de color o un par de gramos el peso. Si tu presupuesto lo permite, adquirir el juego completo de cinco pelotas desde el principio garantiza uniformidad absoluta en diámetro, dureza y respuesta elástica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar en tu compra de pelotas de rebote.",
+    "paragraphs": [
+      "Antes de añadir un set al carrito, define con honestidad tu frecuencia de práctica y el tipo de suelo disponible en casa. Si vas a entrenar tres o cuatro días por semana en salón de baldosa, tarima fija o estudio de danza, la silicona pura de 65 mm (como Play G-Force o Zeekio) amortiza su precio desde el primer mes: te cansarás menos, controlarás mejor la altura de cada bote y no tendrás que reemplazar el juego en años. Comprueba siempre que la ficha del vendedor especifique el peso exacto por unidad y si el precio corresponde a una pelota suelta o a un pack de tres.",
+      "Si estás dando tus primeros pasos, compartes material en un taller o buscas una sensación menos exigente para combinar lanzamientos aéreos con rebotes puntuales, un modelo de elastómero TPE como la Henrys HiX o una híbrida como la Play Sil-X Bounce te dará un margen de error muy cómodo sin disparar el presupuesto. Recuerda reservar una superficie lisa para entrenar y guardar tus bolas de silicona en una bolsa de tela limpia lejos de fuentes directas de calor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas pelotas de rebote conviene comprar para empezar?",
+      "answer": "Para aprender la base del force bounce y lift bounce necesitas un mínimo de tres pelotas idénticas. Si ya dominas la cascada aérea de cuatro o cinco pelotas y sabes que darás el salto pronto, comprar directamente un pack de cinco te asegura que todas pertenezcan al mismo lote de dureza, peso y color."
+    },
+    {
+      "question": "¿Las pelotas de rebote de silicona sirven también para malabares en el aire?",
+      "answer": "Sí, aunque resultan algo más pesadas (150 g) y firmes al impacto que una pelota de mijo de 115 g. Puedes hacer cascadas aéreas, columnas y multiplex sin problema, pero si tu prioridad es el malabarismo aéreo puro durante horas, acabarás prefiriendo bolas blandas para no fatigar las palmas."
+    },
+    {
+      "question": "¿Se puede entrenar bounce juggling sobre suelo de madera flotante o parqué?",
+      "answer": "En parqué macizo encolado a la solera el rebote es excelente y muy silencioso. En tarimas flotantes con cámara hueca debajo, el suelo absorbe parte de la energía y genera un sonido grave que puede molestar a los vecinos de abajo; en ese caso conviene colocar una lámina fina de PVC rígido o entrenar en planta baja."
+    },
+    {
+      "question": "¿Por qué mis pelotas de silicona se vuelven polvorientas y pierden agarre?",
+      "answer": "La silicona pura tiene una ligera carga electrostática superficial que atrae polvo fino del suelo tras varias sesiones. No es un defecto ni desgaste del material: lávalas bajo el grifo con agua templada y una gota de lavavajillas neutro, sécalas con una toalla que no suelte pelusa y recuperarán el tacto original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

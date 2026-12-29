@@ -1,0 +1,192 @@
+{
+  "id": 138,
+  "slug": "pasar-de-3-a-4-pelotas-fuente-asincrona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Cómo Hacer Malabares con 4 Pelotas: La Fuente Síncrona y Asíncrona",
+  "metaDescription": "Por qué 4 pelotas nunca se cruzan de mano: progresión exacta desde 2 bolas en cada mano hasta la Fuente estable sin colisiones en el centro.",
+  "primaryKeyword": "como hacer malabares con 4 pelotas",
+  "secondaryKeywords": [
+    "como hacer malabares con 4 pelotas",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como hacer malabares con 4 pelotas.",
+  "amazonBrandsModels": [
+    "Zeekio Taylor Tries"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares con Pelotas",
+    "weight": "110 g – 130 g por pelota",
+    "dimensions": "62 mm – 67 mm diámetro",
+    "material": "Cuero sintético + relleno de mijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1481,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hacer malabares con 4 pelotas consiste en ejecutar la Fuente (Siteswap 4): dos pelotas en la mano derecha y dos en la izquierda haciendo malabares de forma independiente, sin cruzar nunca el plano central del cuerpo. Puedes lanzarla de manera síncrona (ambas manos lanzan a la vez) o asíncrona (alternando derecha e izquierda con ritmo constante), siendo esta última la base visual de la cascada.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre los patrones fundamentales de 4 pelotas.",
+    "headers": [
+      "Patrón",
+      "Notación Siteswap",
+      "Ritmo de lanzamiento",
+      "Ventaja principal",
+      "Dificultad inicial"
+    ],
+    "rows": [
+      [
+        "Fuente Asíncrona",
+        "4",
+        "Alterno (1-2-3-4 constante)",
+        "Flujo continuo, fácil transición desde 3 pelotas",
+        "Media (requiere independencia rítmica)"
+      ],
+      [
+        "Fuente Síncrona",
+        "(4,4)",
+        "Simultáneo (ambas manos a la vez)",
+        "Menor carga mental de sincronización",
+        "Baja-Media (cuidado con choques en el centro)"
+      ],
+      [
+        "Wimpy (cruzado)",
+        "(4x,4x)",
+        "Simultáneo cruzando hacia afuera",
+        "Efecto visual amplio y dinámico",
+        "Alta (riesgo de colisión central)"
+      ],
+      [
+        "Columnas síncronas",
+        "(4,4) paralelo",
+        "Vertical recto sin arco hacia afuera",
+        "Prepara la precisión de altura para 5 pelotas",
+        "Media-Alta (exige control lateral exacto)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeekio Taylor Tries Juego de Pelotas",
+      "badge": "Recomendado para 4 y 5 Pelotas",
+      "bestFor": "Malabaristas que dan el salto a 4 pelotas y necesitan tamaño compacto y agarre limpio",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "62 mm · 12 paneles",
+      "materialSpec": "Cuero sintético texturizado con relleno de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "28–35 € / USD (set de 3 o 5)",
+      "keySpecs": [
+        "Diámetro compacto de 62 mm ideal para sostener 2 bolas por mano",
+        "Peso ligero de 110 g que reduce la fatiga de antebrazo",
+        "Relleno de mijo calibrado sin efecto rebote",
+        "Costuras reforzadas de 12 paneles"
+      ],
+      "pros": [
+        "Muy cómodas para arrancar con dos pelotas en una mano",
+        "Caen muertas al suelo sin rodar lejos durante los fallos",
+        "Tacto suave desde el primer día sin periodo de rodaje"
+      ],
+      "cons": [
+        "Al ser ligeramente más ligeras (110 g), sufren un poco con viento lateral",
+        "El set estándar suele venderse en packs de 3 o 5 unidades"
+      ],
+      "analysis": "Cuando pasas de tres a cuatro pelotas, el diámetro de la bola cobra un protagonismo inmediato porque ambas manos deben alojar dos pelotas simultáneamente en el arranque. El modelo Zeekio Taylor Tries, con sus 62 mm y 110 gramos, encaja con naturalidad incluso en manos medianas o pequeñas, evitando esa sensación de bloqueo en los dedos al soltar la primera pelota. Su relleno de mijo mantiene un equilibrio firme entre deformación controlada y forma esférica, de modo que al recibir una pelota rápida en la fuente asíncrona se amolda a la palma sin rebotar hacia afuera.",
+      "queryES": "Zeekio Taylor Tries pelotas malabares",
+      "queryUS": "Zeekio Taylor Tries juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-4-pelotas-no-se-cruzan",
+      "heading": "Por qué 4 pelotas nunca cruzan de mano en el patrón base.",
+      "level": 2,
+      "paragraphs": [
+        "Quien domina la cascada de 3 pelotas suele asumir por instinto que añadir una cuarta pelota consiste simplemente en lanzar más rápido manteniendo el cruce en equis. Esa intuición es falsa desde el punto de vista matemático. En notación Siteswap, los números impares (3, 5, 7) corresponden a lanzamientos cruzados de una mano a otra, mientras que los números pares (2, 4, 6) regresan siempre a la misma mano que los lanzó.",
+        "Por eso el patrón base de 4 pelotas se llama Fuente (Fountain): consiste en hacer malabares con dos pelotas en la mano derecha y otras dos en la mano izquierda de forma paralela. No existe ningún cruce en el centro. Cada mano describe un óvalo vertical propio, lanzando desde cerca del ombligo hacia el exterior del hombro y recogiendo por el lateral para volver hacia el centro."
+      ],
+      "bullets": [
+        "Lanzamiento interior-exterior: suelta cerca de la línea media del cuerpo y recibe en el borde externo.",
+        "Altura objetivo: entre 25 y 35 centímetros por encima de la cabeza para tener margen de reacción.",
+        "Separación lateral: mantén dos carriles paralelos separados por unos 40 centímetros entre sí."
+      ]
+    },
+    {
+      "id": "progresion-desde-dos-pelotas-en-una-mano",
+      "heading": "Progresión desde dos pelotas en una mano hasta la Fuente.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para construir una Fuente sólida de 4 pelotas no reside en practicar con cuatro desde el minuto uno, sino en perfeccionar el Siteswap 40: dos pelotas en una sola mano. Mucha gente cree que sabe hacer dos en una mano porque logra dar cinco o seis vueltas antes de que las bolas choquen o se vayan hacia adelante. Sin embargo, para sostener cuatro pelotas necesitas que tanto tu mano dominante como tu mano no dominante ejecuten veinte lanzamientos limpios sin mover los pies.",
+        "Dedica el 70 % de tu tiempo inicial a tu mano débil (habitualmente la izquierda). Coloca la mano dominante detrás de la espalda para no caer en la tentación de corregir alturas, y concéntrate en que ambas pelotas alcancen exactamente el mismo techo imaginario."
+      ],
+      "bullets": [
+        "Ejercicio 1 (2 en la mano derecha / 2 en la izquierda): 20 recepciones seguidas con cada mano en círculos hacia afuera.",
+        "Ejercicio 2 (Fuente inversa): prueba también círculos de afuera hacia adentro para ganar control espacial.",
+        "Ejercicio 3 (Flash de 4 pelotas): lanza las cuatro bolas en ritmo alterno (1-2-3-4) y atrápalo todo sin dar un quinto lanzamiento."
+      ]
+    },
+    {
+      "id": "fuente-sincrona-vs-fuente-asincrona",
+      "heading": "Fuente síncrona frente a fuente asíncrona: cuál aprender primero.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que tus dos manos dominan el giro individual de dos pelotas, te enfrentas a dos caminos de coordinación: la Fuente síncrona y la Fuente asíncrona. En la versión síncrona, ambas manos sueltan su pelota al mismo tiempo y las reciben a la vez, creando un efecto simétrico de espejo muy fácil de visualizar. El problema de esta variante es que si lanzas ligeramente hacia adentro, las pelotas superiores chocan justo delante de tu nariz.",
+        "La Fuente asíncrona alterna los lanzamientos con un ritmo idéntico al de la cascada de 3 pelotas: derecha, izquierda, derecha, izquierda. Aunque exige un poco más de independencia rítmica al principio, es mucho más limpia porque cuando una pareja de pelotas está en su punto más alto, la otra está descendiendo hacia las manos, reduciendo el riesgo de colisiones centrales y facilitando la transición hacia trucos avanzados como el 534 o la cascada de 5."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Cuenta en voz alta «uno, dos, tres, cuatro» con un metrónomo mental uniforme al arrancar la Fuente asíncrona. Si tu mano izquierda tiende a acelerar para alcanzar a la derecha, frena el primer lanzamiento de la izquierda un instante."
+      }
+    },
+    {
+      "id": "biomecanica-del-lanzamiento-y-errores-tipicos",
+      "heading": "Biomecánica del lanzamiento y corrección de colisiones.",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al pasar a cuatro pelotas es lanzar hacia adelante por falta de ángulo en la muñeca y el codo. Cuando sostienes dos pelotas en la palma, la primera pelota queda apoyada en las puntas de los dedos (índice, corazón y pulgar) mientras la segunda descansa en la base de la palma sujeta por el anular y el meñique. Si no flexionas ligeramente los codos hacia las costillas antes de soltar, la primera pelota saldrá proyectada hacia el frente y te obligará a caminar.",
+        "Otro fallo clásico ocurre cuando las dos manos no lanzan a la misma altura. La mano débil suele realizar lanzamientos más bajos y rápidos, lo que rompe la simetría rítmica de la Fuente asíncrona. Grábate de frente durante treinta segundos con el teléfono apoyado en una silla: verás al instante si un lado sube cinco centímetros menos que el otro o si tus muñecas están invadiendo el eje central del pecho."
+      ]
+    },
+    {
+      "id": "transiciones-y-variaciones-basicas",
+      "heading": "Primeras variaciones tras estabilizar 30 lanzamientos.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alcances entre treinta y cuarenta recepciones estables en Fuente asíncrona sin desplazarte del sitio, tu cerebro ya habrá automatizado la altura y la cadencia básica. Ese es el momento óptimo para introducir pequeñas variaciones que rompan la monotonía visual y preparen el terreno para cinco pelotas o para el passing.",
+        "Empieza alternando cuatro tiempos de Fuente asíncrona con cuatro tiempos de Columnas síncronas (subiendo y bajando en línea recta vertical). Después, atrévete con el cruce puntual (534): lanza una pelota más alta que cruce al otro lado como en 5 pelotas, seguida de una rápida y una normal para volver de inmediato a la Fuente paralela."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en aprender a hacer malabares con 4 pelotas?",
+      "answer": "Si ya dominas la cascada de 3 pelotas con soltura y practicas 15 minutos diarios, lo habitual es lograr tus primeras series de 15 a 20 lanzamientos estables entre dos y cuatro semanas. El factor limitante casi siempre es la falta de control en la mano no dominante con dos pelotas."
+    },
+    {
+      "question": "¿Qué peso y tamaño de pelota es mejor para 4 pelotas?",
+      "answer": "Lo ideal para manos adultas es un diámetro de entre 62 y 67 milímetros y un peso de 110 a 130 gramos. Las pelotas de 70 milímetros o más dificultan el agarre inicial de dos bolas por mano, mientras que las pelotas muy ligeras (menos de 90 gramos) pierden precisión en lanzamientos altos."
+    },
+    {
+      "question": "¿Por qué mis pelotas siempre chocan en el aire con la Fuente síncrona?",
+      "answer": "Chocan porque las estás lanzando hacia el centro del cuerpo en lugar de describir un óvalo hacia afuera. Asegúrate de soltar cada pelota desde la línea media hacia el hombro correspondiente y mantener los antebrazos ligeramente separados hacia los laterales."
+    },
+    {
+      "question": "¿Debo aprender antes la Fuente síncrona o la asíncrona?",
+      "answer": "Conviene probar ambas el mismo día para ver cuál te resulta más natural, pero a medio plazo prioriza la Fuente asíncrona. Su ritmo alterno es la base de casi todos los trucos intermedios con cuatro bolas y entrena la coordinación cruzada necesaria para pasar a cinco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

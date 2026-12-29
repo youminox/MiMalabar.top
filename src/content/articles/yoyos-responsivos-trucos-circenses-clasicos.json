@@ -1,0 +1,286 @@
+{
+  "id": 211,
+  "slug": "yoyos-responsivos-trucos-circenses-clasicos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Yo-Yos Responsivos para Principiantes y Trucos Clásicos",
+  "metaDescription": "Guía de compra de yo-yos responsivos en Amazon que regresan a la mano con un tirón: Henrys Lizard, Duncan Butterfly XT e Imperial.",
+  "primaryKeyword": "yoyo responsivo principiantes trucos",
+  "secondaryKeywords": [
+    "yoyo clasico vuelve solo",
+    "yoyo looping 2a",
+    "henrys lizard duncan imperial"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: yoyo responsivo principiantes trucos.",
+  "amazonBrandsModels": [
+    "Henrys Lizard Yo-Yo",
+    "Duncan Butterfly XT",
+    "Duncan Imperial"
+  ],
+  "propSpecBadge": {
+    "discipline": "Yo-Yo Responsivo / 1A y 2A",
+    "weight": "52 – 64 g",
+    "dimensions": "54 – 58 mm diámetro",
+    "material": "Policarbonato / ABS con eje plástico o rodamiento estrecho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "12 min de lectura",
+  "wordCount": 2335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un yo-yo responsivo es el indicado para empezar porque regresa a la mano con un simple tirón seco de muñeca, sin necesitar la técnica avanzada del bind. Para trucos clásicos de cuerda y aterrizajes sobre el hilo, el Duncan Butterfly XT y el Henrys Lizard destacan por su perfil acampanado y su eje suave; si buscas la sensación nostálgica del looping y el perrito tradicional, el Duncan Imperial es el icono clásico.",
+  "comparisonTable": {
+    "caption": "Comparativa de yo-yos responsivos para principiantes y trucos clásicos en Amazon.",
+    "headers": [
+      "Modelo",
+      "Forma / Perfil",
+      "Peso y diámetro",
+      "Sistema de eje",
+      "Estilo recomendado"
+    ],
+    "rows": [
+      [
+        "Henrys Lizard Yo-Yo",
+        "Mariposa / Acampanado",
+        "58 g · 58 mm",
+        "Eje AXYS intercambiable",
+        "Trucos de cuerda 1A iniciales"
+      ],
+      [
+        "Duncan Butterfly XT",
+        "Mariposa ancha",
+        "53 g · 56 mm",
+        "Rodamiento bolas estrecho",
+        "Dormilón largo y montaje en cuerda"
+      ],
+      [
+        "Duncan Imperial",
+        "Clásico estrecho (Imperial)",
+        "52 g · 55 mm",
+        "Eje fijo de acero",
+        "Looping 2A y trucos retro"
+      ],
+      [
+        "Yomega Brain (Auto-retorno)",
+        "Clásico / Semiancho",
+        "59 g · 58 mm",
+        "Embrague centrífugo",
+        "Niños pequeños (vuelve solo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Lizard Yo-Yo",
+      "badge": "Más Versátil",
+      "bestFor": "Malabaristas y principiantes que valoran durabilidad alemana y eje modular",
+      "weightSpec": "58 g",
+      "sizeSpec": "58 mm diámetro · 34 mm ancho",
+      "materialSpec": "Policarbonato flexible con bordes de goma TPE",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Sistema de eje AXYS con casquillo de deslizamiento suave o rodamiento",
+        "Anillos exteriores de goma blanda que absorben impactos contra el suelo",
+        "Perfil acampanado amplio para atrapar fácilmente la cuerda",
+        "Construcción desmontable para desenredar nudos en segundos"
+      ],
+      "pros": [
+        "Prácticamente indestructible gracias a los protectores de goma perimetrales",
+        "Su peso de 58 g aporta un dormilón firme sin golpear fuerte los nudillos",
+        "Permite actualizar el eje en el futuro si quieres menor fricción"
+      ],
+      "cons": [
+        "Algo más caro que los modelos básicos de Duncan",
+        "Los anillos de goma pueden frenar ligeramente si rozan el brazo en trucos de cuerda"
+      ],
+      "analysis": "El Henrys Lizard traslada la filosofía de durabilidad del circo alemán al mundo del yo-yo responsivo. Mientras muchos yo-yos económicos de plástico rígido se rajan tras dos golpes fuertes contra baldosas, el Lizard protege sus mitades con aros de goma blanda que absorben la caída y mantienen el equilibrio intacto. Su perfil en forma de mariposa abre un hueco generoso para que principiantes acierten trucos clásicos sobre la cuerda, como el Trapecio, la Torre Eiffel o el Columpio. Además, su sistema modular AXYS gira con mucha limpieza durante el dormilón (sleeper) y responde al instante con un tirón suave de muñeca. Es una pieza fantástica para quienes ya practican malabares y buscan un yo-yo resistente para llevar siempre en la mochila sin preocuparse por golpes.",
+      "queryES": "Henrys Lizard Yo-Yo",
+      "queryUS": "Henrys Lizard Yo-Yo"
+    },
+    {
+      "name": "Duncan Butterfly XT",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes quieren aprender trucos de cuerda modernos sin complicarse con el bind",
+      "weightSpec": "53 g",
+      "sizeSpec": "56 mm diámetro · 38 mm ancho",
+      "materialSpec": "Policarbonato resistente con sistema Starburst",
+      "levelSpec": "Principiante",
+      "priceRange": "10–15 € / USD",
+      "keySpecs": [
+        "Rodamiento de bolas de tamaño estrecho para dormilones mucho más largos",
+        "Forma mariposa ancha ideal para aterrizar el yo-yo sobre el hilo",
+        "Sistema de respuesta Starburst moldeado que no requiere recambios",
+        "Cuerpo desmontable para facilitar el mantenimiento de la cuerda"
+      ],
+      "pros": [
+        "Gira significativamente más tiempo que un yo-yo de eje fijo tradicional",
+        "Precio muy económico con rendimiento real de rodamiento de bolas",
+        "Vuelve con un tirón limpio sin necesidad de aprender el bind"
+      ],
+      "cons": [
+        "Sus 53 g se sienten algo ligeros si hay viento en exteriores",
+        "El plástico brillante puede rayarse con caídas en asfalto"
+      ],
+      "analysis": "El Duncan Butterfly XT es probablemente la puerta de entrada más inteligente en Amazon para quien quiere aprender trucos sobre la cuerda (estilo 1A) sin dar todavía el salto a un yo-yo no responsivo. A diferencia del Butterfly clásico de eje fijo, la versión XT incorpora un rodamiento de bolas real junto con estrías internas (starburst). Esa combinación ofrece lo mejor de dos mundos: por un lado, consigues un dormilón largo de 15 a 25 segundos que te da margen de sobra para montar un Trapecio, un Doble o Nada o el Cerebro; por otro, cuando tiras hacia arriba con la muñeca, el sistema starburst muerde la cuerda y el yo-yo regresa directo a tu palma. Es ligero, ágil y muy fácil de recomendar por su coste contenido.",
+      "queryES": "Duncan Butterfly XT yoyo",
+      "queryUS": "Duncan Butterfly XT yoyo"
+    },
+    {
+      "name": "Duncan Imperial",
+      "badge": "Icono Retro",
+      "bestFor": "Trucos clásicos de los años 80, looping básico y pasear el perrito",
+      "weightSpec": "52 g",
+      "sizeSpec": "55 mm diámetro · 28 mm ancho",
+      "materialSpec": "Plástico moldeado de alto impacto con eje fijo de acero",
+      "levelSpec": "Principiante / Retro",
+      "priceRange": "8–12 € / USD",
+      "keySpecs": [
+        "Perfil clásico estrecho (forma Imperial) diseñado desde 1954",
+        "Eje de acero fijo de respuesta inmediata y directa",
+        "Peso equilibrado de 52 g para lanzamientos verticales y hacia delante",
+        "Construcción sellada sencilla sin piezas pequeñas que ajustar"
+      ],
+      "pros": [
+        "Respuesta instantánea ideal para Around the World y Forward Pass",
+        "Muy fácil de guardar en el bolsillo por su perfil estrecho",
+        "Precio mínimo y estética atemporal reconocible al instante"
+      ],
+      "cons": [
+        "No sirve para trucos modernos de aterrizaje sobre la cuerda por su hueco estrecho",
+        "El dormilón dura poco (4–8 segundos) debido a la fricción del eje fijo"
+      ],
+      "analysis": "Si tu idea de jugar al yo-yo consiste en hacer pasear al perrito, lanzar el cohete, dar la vuelta al mundo o encadenar vueltas hacia delante (looping), el Duncan Imperial sigue siendo el molde original que definió esos movimientos. Su forma estrecha concentra la masa cerca del plano central, evitando que el yo-yo se incline al lanzarlo hacia el frente y facilitando un retorno seco y predecible. Sin embargo, conviene tener muy clara su limitación: al tener un eje de acero fijo y un hueco muy cerrado, la cuerda apenas tiene espacio para deslizarse dentro del canal, por lo que no es el modelo adecuado si sueñas con hacer trucos complejos de cuerda lateral. Como primer yo-yo nostálgico o para iniciarse en el estilo 2A básico, es un clásico incombustible.",
+      "queryES": "Duncan Imperial yoyo",
+      "queryUS": "Duncan Imperial yoyo"
+    },
+    {
+      "name": "Yomega Brain (Auto-Retorno)",
+      "badge": "Para Niños Pequeños",
+      "bestFor": "Niños de 5 a 8 años que aún no coordinan el tirón de retorno",
+      "weightSpec": "59 g",
+      "sizeSpec": "58 mm diámetro · 32 mm ancho",
+      "materialSpec": "Policarbonato con embrague centrífugo interno",
+      "levelSpec": "Iniciación infantil",
+      "priceRange": "15–20 € / USD",
+      "keySpecs": [
+        "Sistema de embrague centrífugo que recoge el yo-yo solo al perder velocidad",
+        "Ancho intermedio cómodo para manos infantiles",
+        "Peso de 59 g que mantiene una bajada recta y estable",
+        "Fácil de usar desde el primer lanzamiento"
+      ],
+      "pros": [
+        "Regresa automáticamente a la mano cuando termina el dormilón sin tirar",
+        "Reduce enormemente la frustración en niños pequeños",
+        "Muy resistente a golpes en interiores"
+      ],
+      "cons": [
+        "El embrague limita la duración del dormilón y hace imposible algunos trucos pausados",
+        "Suena un ligero clic mecánico interno al activarse el resorte"
+      ],
+      "analysis": "Para un niño de 6 años, coordinar el lanzamiento fuerte hacia abajo y el tirón justo cuando el yo-yo está dormido puede resultar frustrante los primeros días. El Yomega Brain resuelve esa barrera con un mecanismo de embrague centrífugo: mientras el yo-yo gira rápido abajo, unas pesas internas mantienen el eje libre; en cuanto la rotación baja de cierto umbral, el resorte cierra el embrague y el yo-yo sube solo hasta la mano. Aunque un jugador adulto notará rápidamente que ese sistema limita el tiempo disponible para hacer figuras sobre la cuerda, como primer escalón infantil funciona de maravilla para ganar confianza y puntería.",
+      "queryES": "Yomega Brain yoyo",
+      "queryUS": "Yomega Brain yoyo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-yoyo-responsivo-vs-no-responsivo",
+      "heading": "Qué significa que un yo-yo sea responsivo y por qué empezar por uno.",
+      "level": 2,
+      "paragraphs": [
+        "En la clasificación actual del yo-yo deportivo existen dos grandes familias: responsivos y no responsivos. Un yo-yo responsivo incorpora un eje estrecho (fijo o con rodamiento delgado) y un sistema de fricción que atrapa la cuerda en cuanto das un tirón seco hacia arriba. Esto permite que el yo-yo duerma abajo unos segundos y vuelva directo a tu mano de forma intuitiva.",
+        "Por el contrario, un yo-yo no responsivo utiliza un rodamiento ancho cóncavo que gira completamente libre; aunque tires de la cuerda con fuerza, nunca subirá solo y exige ejecutar una maniobra específica llamada bind para enrollar el hilo. Empezar con un modelo no responsivo suele provocar golpes innecesarios y enredos constantes, mientras que un buen yo-yo responsivo como el Butterfly XT o el Henrys Lizard enseña la técnica limpia del lanzamiento recto antes de pasar a trucos avanzados."
+      ],
+      "bullets": [
+        "Responsivo: vuelve con un tirón, ideal para aprender el lanzamiento recto, el dormilón y trucos clásicos.",
+        "No responsivo: exige técnica bind obligatoria, pensado para combos largos de estilo 1A avanzado.",
+        "Auto-retorno (embrague): sube solo al perder velocidad, recomendable solo para edades muy tempranas."
+      ],
+      "callout": {
+        "label": "Regla de la cuerda",
+        "text": "Antes de tu primer lanzamiento, ajusta la longitud de la cuerda: con el yo-yo apoyado en el suelo, el nudo del dedo debe quedar a la altura de tu ombligo. Una cuerda demasiado larga hará que el yo-yo rebote contra el suelo en cada tirada."
+      }
+    },
+    {
+      "id": "perfil-mariposa-vs-perfil-imperial-clasico",
+      "heading": "Perfil mariposa frente a perfil clásico: qué trucos permite cada forma.",
+      "level": 2,
+      "paragraphs": [
+        "La geometría lateral del yo-yo determina qué familia de trucos puedes realizar con comodidad. El perfil clásico (llamado Imperial) tiene paredes rectas o ligeramente redondeadas hacia dentro, dejando un hueco muy estrecho para la cuerda. Esta forma concentra el peso en el centro, por lo que resulta perfecta para lanzar hacia delante y hacer bucles continuos en el aire (looping o estilo 2A).",
+        "En cambio, el perfil mariposa (como el Duncan Butterfly XT o el Henrys Lizard) abre sus mitades hacia fuera en forma de V. Ese canal ancho actúa como un embudo que guía la cuerda hacia el eje cuando lanzas el yo-yo de lado para hacer un Trapecio, el Columpio o la Torre Eiffel. Si tu objetivo es aprender trucos visuales sobre la cuerda, elige siempre forma de mariposa."
+      ]
+    },
+    {
+      "id": "cinco-trucos-clasicos-para-dominar-en-tu-primera-semana",
+      "heading": "Cinco trucos clásicos para dominar con tu yo-yo responsivo.",
+      "level": 2,
+      "paragraphs": [
+        "Toda progresión sólida comienza con el Dormilón (Sleeper): lanza el yo-yo con la palma hacia arriba extendiendo el brazo en un movimiento fluido de muñeca para que gire libremente al final de la cuerda durante al menos 10 segundos antes de recogerlo. Un dormilón recto y sin vibraciones es la base de todo lo demás.",
+        "Con el lanzamiento controlado, encadena los cuatro pilares clásicos: Pasear al Perrito (rozar suavemente el borde sobre una alfombra sin perder el giro), el Columpio (formar un triángulo con la cuerda y balancear el yo-yo dentro), la Vuelta al Mundo (dibujar un círculo completo de 360 grados con el brazo estirado) y el Trapecio lateral, que ya te prepara para entrar en el mundo de los trucos de cuerda."
+      ],
+      "bullets": [
+        "1. Sleeper (Dormilón): busca que el yo-yo baje totalmente vertical sin inclinarse a los lados.",
+        "2. Walk the Dog (El Perrito): apoya suavemente el giro sobre moqueta o madera lisa para no rayar el plástico.",
+        "3. Rock the Baby (El Columpio): crea el triángulo con ambas manos y balancea tres veces antes de recoger.",
+        "4. Around the World: cuidado con las lámparas y muebles; mantén la tensión constante en el giro."
+      ]
+    },
+    {
+      "id": "cuidado-de-cuerdas-y-mantenimiento-del-eje",
+      "heading": "Cuándo cambiar la cuerda y cómo evitar que el yo-yo deje de volver.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes piensan que su yo-yo está estropeado cuando empieza a patinar y no sube al tirar, o cuando sube de golpe a mitad de bajada. En el 90 % de los casos el problema es simplemente una cuerda vieja o con exceso de torsión. Las cuerdas de poliéster o algodón pierden su textura tras unas 5 a 10 horas de juego intenso, acumulando suciedad y sudor de los dedos.",
+        "Revisa también la tensión del hilo: deja colgar el yo-yo a unos centímetros del suelo; si empieza a girar sobre sí mismo como un sacacorchos, quita el lazo del dedo y deja que se desenrosque por completo. Tener un paquete de 10 o 20 cuerdas de repuesto en tu pedido de Amazon cuesta apenas unos euros y garantiza que el yo-yo responda siempre igual de bien."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-comprar-primer-yoyo",
+      "heading": "Errores comunes al comprar un yo-yo en Amazon para empezar.",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es dejarse llevar por fotografías llamativas de yo-yos de aluminio CNC de competición con formas muy anchas creyendo que son mejores para aprender. Casi todos esos modelos son no responsivos de serie: en tu primer lanzamiento verás que el yo-yo se queda girando abajo y no vuelve por mucho que tires de la cuerda, lo que suele terminar en el fondo de un cajón.",
+        "El segundo error es comprar packs promocionales sin marca de plástico hueco demasiado ligero (por debajo de 40 gramos). Un yo-yo sin masa suficiente en los bordes no tiene inercia para mantener el plano vertical, cabecea al segundo de lanzarlo y vuelve enredado. Apostar por Duncan o Henrys te asegura tolerancias precisas y un equilibrio real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar en tu compra.",
+    "paragraphs": [
+      "Elige tu yo-yo responsivo en función del tipo de trucos que te ilusione aprender. Si quieres hacer figuras sobre la cuerda como el Trapecio, el Cerebro o la Torre Eiffel, compra un modelo con forma de mariposa y rodamiento estrecho o eje suave: el Duncan Butterfly XT es la opción más económica y capaz, mientras que el Henrys Lizard ofrece una resistencia superior frente a caídas en exteriores.",
+      "Si en cambio buscas el tacto tradicional de toda la vida para pasear al perrito o hacer looping hacia delante, el Duncan Imperial sigue siendo la referencia clásica. Para niños menores de 8 años que todavía están desarrollando la coordinación de muñeca, el Yomega Brain les evitará frustraciones en sus primeras tardes de práctica. Añade siempre un lote de cuerdas de poliéster de repuesto al carrito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Duncan Butterfly XT y el Duncan Imperial?",
+      "answer": "El Butterfly XT tiene forma ancha de mariposa y lleva un rodamiento de bolas estrecho, lo que le permite dormir mucho más tiempo y facilita aterrizar el yo-yo sobre la cuerda. El Imperial tiene cuerpo estrecho y eje fijo de acero, pensado para trucos clásicos directos y looping."
+    },
+    {
+      "question": "¿Por qué mi yo-yo responsivo vuelve demasiado rápido o se enreda solo?",
+      "answer": "Suele ocurrir por exceso de torsión acumulada en la cuerda o porque la cuerda ha dado dos vueltas alrededor del eje al cerrarse. Desenrosca el yo-yo (si es desmontable como el Lizard o el Butterfly XT), coloca bien el lazo limpio en el eje y deja colgar el yo-yo para liberar la torsión del hilo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la cuerda de un yo-yo?",
+      "answer": "Con uso diario, una cuerda de poliéster estándar suele durar entre una y dos semanas antes de deshilacharse o perder agarre. Si notas que la cuerda está rígida, sucia o muy peluda en la zona del eje, cámbiala de inmediato para evitar que se rompa en mitad de un lanzamiento."
+    },
+    {
+      "question": "¿Sirve un yo-yo responsivo para hacer trucos avanzados?",
+      "answer": "Sirve perfectamente para dominar toda la base de trucos clásicos e intermedios (Trapecio, Doble o Nada, Splits the Atom). Cuando tus combos requieran múltiples capas de cuerda sobre el eje sin que el yo-yo se recoja accidentalmente, será el momento de dar el salto a un modelo no responsivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

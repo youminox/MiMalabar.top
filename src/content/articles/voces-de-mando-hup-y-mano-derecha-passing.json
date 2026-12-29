@@ -1,0 +1,187 @@
+{
+  "id": 140,
+  "slug": "voces-de-mando-hup-y-mano-derecha-passing",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Voces de Mando (¡Hup!) y Códigos de Seguridad en Passing Grupal",
+  "metaDescription": "El lenguaje universal de los clubes de malabares para arrancar en sincronía, cambiar de ritmo al vuelo y avisar de pases en triángulos o feed.",
+  "primaryKeyword": "reglas passing malabares hup",
+  "secondaryKeywords": [
+    "reglas passing malabares hup",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre reglas passing malabares hup.",
+  "amazonBrandsModels": [
+    "Play PX3 Sirius"
+  ],
+  "propSpecBadge": {
+    "discipline": "Passing de Clavas y Mazas",
+    "weight": "215 g – 230 g por clava",
+    "dimensions": "52 cm longitud estándar",
+    "material": "Núcleo flexible PX3 / Cuerpo de polietileno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1518,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En passing de malabares, la voz de mando «¡Hup!» (o «¡Ya!» / «¡Go!») sirve como señal universal de arranque sincronizado con la mano derecha y para anunciar cambios de ritmo al vuelo (como pasar de 4 tiempos a 2 tiempos). A su vez, el código de seguridad básico obliga a lanzar siempre los pases con la mano derecha hacia la mano izquierda del compañero, manteniendo la vista en sus manos y avisando de cualquier caída.",
+  "comparisonTable": {
+    "caption": "Diccionario operativo de voces de mando y protocolos en passing de clavas.",
+    "headers": [
+      "Voz o señal",
+      "Momento de uso",
+      "Acción del lanzador",
+      "Objetivo de seguridad"
+    ],
+    "rows": [
+      [
+        "«¡Listos... Hup!»",
+        "Antes de empezar el patrón",
+        "Ambos lanzan su primer pase o self con mano derecha a la vez",
+        "Evitar desfases desde el segundo cero"
+      ],
+      [
+        "«¡Uno, dos, cambio!» / «¡Hup!»",
+        "Durante un patrón estable",
+        "Transición al siguiente ritmo acordado en el próximo pase",
+        "Impedir que un malabarista siga en 4 tiempos y otro en 2"
+      ],
+      [
+        "«¡Cuidado!» / «¡Heads!»",
+        "Cuando una clava sale desviada",
+        "Se detiene el juego de inmediato y nadie intenta salvar la clava a ciegas",
+        "Prevenir golpes en la cara o colisiones entre compañeros"
+      ],
+      [
+        "«¡Último!» / «¡Collect!»",
+        "Para cerrar la ronda con elegancia",
+        "Último pase limpio y recogida de las 3 clavas en las manos",
+        "Evitar tirar las mazas al suelo al terminar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Sirius Clavas de Malabares",
+      "badge": "Estándar de Club para Passing",
+      "bestFor": "Malabaristas que entrenan passing grupal y buscan un cuerpo irrompible y mango cómodo",
+      "weightSpec": "225 g c/u",
+      "sizeSpec": "52 cm · 1 giro estándar",
+      "materialSpec": "Núcleo flexible PX3 + cuerpo rotomoldeado + mango envuelto",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "75–95 € / USD (set de 3)",
+      "keySpecs": [
+        "Eje interno PX3 flexible que absorbe impactos sin partirse",
+        "Giro constante y predecible en pases simples y dobles",
+        "Mango envuelto suave que protege los nudillos al atrapar pases rápidos",
+        "Regatón y contera de goma amortiguadora"
+      ],
+      "pros": [
+        "Prácticamente indestructibles ante choques aéreos en passing",
+        "Tacto blando en la recepción cuando un compañero pasa con fuerza",
+        "Equilibrio idéntico entre unidades para intercambiar mazas en grupo"
+      ],
+      "cons": [
+        "El mango envuelto ofrece menos rigidez que una clava de madera tradicional",
+        "Precio superior al de los sets básicos de una pieza"
+      ],
+      "analysis": "En el passing grupal las clavas chocan en el aire, caen sobre cemento y reciben impactos constantes de compañeros con distintos niveles de fuerza. La Play PX3 Sirius destaca precisamente en ese entorno por su núcleo interno de plástico técnico flexible: a diferencia de las espigas de madera, no se astilla ni se dobla tras un choque frontal en un pase de dos tiempos. Su mango envuelto amortigua muy bien la llegada de pases tensos sin lastimar los dedos, y sus 225 gramos mantienen una velocidad de rotación dócil que facilita la lectura del giro a dos o tres metros de distancia.",
+      "queryES": "Play PX3 Sirius clavas malabares",
+      "queryUS": "Play PX3 Sirius juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-regla-de-oro-mano-derecha-a-izquierda",
+      "heading": "La regla de oro: siempre desde tu mano derecha a su mano izquierda.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dos malabaristas se colocan frente a frente para hacer passing con seis clavas, existe una convención internacional que permite jugar con cualquier desconocido en una convención de circo sin haber cruzado una palabra previa: los pases estándar salen siempre de la mano derecha y viajan en línea recta hacia la mano izquierda del compañero.",
+        "¿Por qué esa dirección fija? Porque si ambos jugadores hacen malabares en cascada normal (cruzando dentro de su propio cuerpo), un pase recto desde tu derecha hacia su izquierda se integra de forma natural en el carril izquierdo de tu compañero sin obligarle a cruzar los brazos. Además, los pases en línea recta ofrecen un perfil limpio de vuelo que facilita calcular el giro simple (1 vuelta) desde el instante en que la clava abandona tu mano."
+      ],
+      "bullets": [
+        "Sostén 2 clavas en la mano derecha y 1 en la izquierda al empezar.",
+        "Mira a los ojos o al plano superior de tu compañero, nunca te quedes mirando tus propias manos.",
+        "Lanza el pase recto, no en diagonal: tu derecha apunta directamente a su izquierda."
+      ]
+    },
+    {
+      "id": "como-usar-la-voz-de-mando-hup",
+      "heading": "Cómo usar la voz de mando «¡Hup!» para arrancar y cambiar de ritmo.",
+      "level": 2,
+      "paragraphs": [
+        "Arrancar un patrón de passing sin señal previa es la receta segura para que una pareja empiece medio tiempo desfasada. Para evitarlo, uno de los dos asume el rol de capitán vocal y marca el inicio con una cadencia clara: «¿Listos? Uno, dos... ¡Hup!». El lanzamiento no se produce después del grito, sino exactamente sobre la sílaba del «¡Hup!».",
+        "La misma palabra funciona como interruptor durante el juego. Si estáis pasando en ritmo de 4 tiempos (un pase cada cuatro lanzamientos: derecha-izquierda-derecha-izquierda) y queréis acelerar a 2 tiempos (every-others), el capitán grita «¡Hup!» justo en el lanzamiento previo al pase. Al escuchar la señal, ambos completan ese pase y aplican el nuevo ritmo en el ciclo siguiente."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si quieres evitar confusiones al principio, usa «¡Hup!» únicamente para arrancar y di el número del ritmo en voz alta («¡A dos!», «¡A uno!») justo en el tiempo muerto entre pases."
+      }
+    },
+    {
+      "id": "codigos-en-triangulos-y-feed",
+      "heading": "Códigos de comunicación en triángulos, líneas y feed.",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto añades a una tercera persona, la comunicación deja de ser binaria y exige saber quién recibe el siguiente pase. En el formato «Feed» (un alimentador frente a dos receptores en línea), el alimentador alterna sus pases entre el compañero de la izquierda y el de la derecha, pero si uno de los receptores falla o se queda atrás, debe avisar de inmediato o el alimentador debe sostener el patrón haciendo selfs (autopases) hasta que el grupo recupere la sincronía.",
+        "En un triángulo de tres personas o en una estrella de cuatro, se suele establecer de antemano el sentido de rotación de los pases («izquierda, derecha, self» o «todos a la derecha»). Cuando se ejecutan robos (steals) o interceptaciones en el centro, la persona que va a entrar anuncia su entrada visualmente y entra siempre sustituyendo la mano que acaba de soltar el pase para no cortar el flujo."
+      ],
+      "bullets": [
+        "En Feed: el alimentador marca el «¡Hup!» inicial y dicta los cambios de ritmo.",
+        "En Triángulo: si pierdes una clava, grita «¡Fallo!» para que los otros dos pasen a modo 2-person passing sin detenerse.",
+        "En Interceptaciones: nunca entres por la espalda de un malabarista sin haberlo acordado antes."
+      ]
+    },
+    {
+      "id": "seguridad-en-grupo-y-gestion-de-caidas",
+      "heading": "Protocolo de seguridad: distancia, visibilidad y qué hacer si cae una clava.",
+      "level": 2,
+      "paragraphs": [
+        "Las clavas de malabares pesan alrededor de 220 gramos y giran a gran velocidad; un impacto en el puente de la nariz o en un ojo por un pase mal calculado puede estropear una sesión entera. La distancia mínima segura entre dos malabaristas de nivel medio se sitúa entre 2,5 y 3,5 metros. Si os acercáis demasiado, el tiempo de reacción cae por debajo de medio segundo y los pases se vuelven tensos y peligrosos.",
+        "Si ves que un pase tuyo sale demasiado alto, demasiado corto o apuntando directamente a la cara de tu compañero, tu obligación es gritar «¡Cuidado!» o «¡Cara!» de inmediato. El receptor nunca debe intentar atrapar un pase peligroso a la desesperada: es infinitamente más seguro apartar la cabeza, protegerse con el antebrazo y dejar que la clava caiga al suelo."
+      ]
+    },
+    {
+      "id": "como-corregir-un-pase-desviado-sin-romper-el-ritmo",
+      "heading": "Cómo absorber un pase desviado sin romper el ritmo del grupo.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los mejores dúos de passing lanzan algún pase corto o demasiado girado cada pocos minutos. La clave para salvar la ronda sin gritar ni detenerse consiste en no mover los pies antes de tiempo y adaptar el lanzamiento anterior. Si ves que el pase de tu compañero viene muy alto, realiza un self ligeramente más alto con tu mano izquierda para ganar medio segundo de margen y esperar la clava en tu carril.",
+        "Si el pase llega pasado de giro (dos vueltas en lugar de una), no intentes atraparlo por el cuerpo de la clava si aún puedes dar un paso atrás de treinta centímetros para dejar que complete el medio giro restante hacia el mango. Y recuerda: cuando una clava cae, el jugador más cercano la recoge rápido, vuelve a su marca y pide un nuevo «¡Hup!» para reiniciar en menos de cinco segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se dice «¡Hup!» en lugar de «¡Ya!» en malabares?",
+      "answer": "«¡Hup!» es una interjección breve, seca y explosiva que suena igual en español, inglés, francés o alemán. Al empezar con una aspiración corta y terminar en una consonante oclusiva, permite a todo el grupo identificar el instante milimétrico del lanzamiento sin ambigüedades en convenciones internacionales."
+    },
+    {
+      "question": "¿Qué significa pasar en «4 tiempos» o «every other»?",
+      "answer": "Pasar en 4 tiempos significa que de cada cuatro lanzamientos que haces, solo uno es un pase hacia tu compañero y los otros tres son lanzamientos normales dentro de tu propia cascada. «Every other» (a 2 tiempos) significa que lanzas un pase, un lanzamiento propio, otro pase y otro lanzamiento propio."
+    },
+    {
+      "question": "¿Qué hago si mi compañero lanza siempre los pases con demasiado giro?",
+      "answer": "Pídele que sujete la clava un poco más abajo hacia el extremo del mango (el regatón) y que suavice el golpe de muñeca al soltar. A mayor distancia entre compañeros, suele ser necesario reducir el giro inicial o dar un paso atrás para que la clava llegue con el mango hacia la mano."
+    },
+    {
+      "question": "¿Se puede hacer passing con la mano izquierda como mano pasadora?",
+      "answer": "Sí, se llama passing zurdo o «left-handed passing», y es un ejercicio excelente para equilibrar la coordinación. Sin embargo, siempre debes avisar a tu compañero antes de empezar para que no espere el primer pase en su lado izquierdo por pura costumbre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

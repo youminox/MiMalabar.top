@@ -1,0 +1,280 @@
+{
+  "id": 233,
+  "slug": "marcas-sweets-kendamas-vs-krom-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Sweets Kendamas y Krom: Guía de las Dos Grandes Marcas",
+  "metaDescription": "Recorremos las colecciones oficiales de Sweets Kendamas (Starter, Prime Radar) y Krom (Pop, Strogo) en Amazon para elegir según tu estilo.",
+  "primaryKeyword": "sweets kendamas y krom catalogo",
+  "secondaryKeywords": [
+    "mejores marcas kendama",
+    "sweets radar boost krom pop",
+    "comprar kendama oficial"
+  ],
+  "searchIntentSummary": "Análisis comercial de marca y gamas reales en Amazon: sweets kendamas y krom catalogo.",
+  "amazonBrandsModels": [
+    "Sweets Kendamas Prime Radar",
+    "Krom Kendama Pop",
+    "Kendama USA Kaizen"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama moderno de competición y freestyle",
+    "weight": "140 g – 165 g (ken + tama)",
+    "dimensions": "18 cm altura estándar · Tama 61–62 mm",
+    "material": "Madera de haya grado A, arce y pinturas Sticky/LOL Clear"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "11 min de lectura",
+  "wordCount": 2174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sweets Kendamas (EE. UU.) y Krom Kendama (Dinamarca) lideran el kendama moderno en Amazon. Sweets destaca por sus copas amplias Boost/Amped y la pintura pegajosa Sticky Clear en modelos como Prime Radar y Starter, ideales para equilibrar lunares desde el primer día. Krom brilla con su diseño escandinavo, formas BL/CK equilibradas y la pintura LOL Clear en modelos icónicos como el Krom Pop.",
+  "comparisonTable": {
+    "caption": "Comparativa de modelos clave de Sweets, Krom y alternativa directa en Amazon.",
+    "headers": [
+      "Modelo",
+      "Marca / Origen",
+      "Molde (Shape)",
+      "Acabado de Tama",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Sweets Prime Radar",
+        "Sweets (EE. UU.)",
+        "Prime / Boost",
+        "Sticky Clear",
+        "Tracking visual y copas muy generosas"
+      ],
+      [
+        "Krom Pop",
+        "Krom (Dinamarca)",
+        "BL Shape",
+        "LOL Clear (goma)",
+        "Equilibrio puro y precio imbatible"
+      ],
+      [
+        "Sweets Starter / Boost",
+        "Sweets (EE. UU.)",
+        "Boost / Amped",
+        "Sticky Clear",
+        "Facilidad extrema en lunares y lighthouses"
+      ],
+      [
+        "Kendama USA Kaizen",
+        "Kendama USA",
+        "Shift / Jet",
+        "Silk o Super Stick",
+        "Construcción tradicional robusta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sweets Kendamas Prime Radar",
+      "badge": "Favorito para Progresión Rápida",
+      "bestFor": "Jugadores que buscan máximo agarre en la bola y lectura visual del agujero",
+      "weightSpec": "155 g aprox. (ken + tama)",
+      "sizeSpec": "18 cm · Tama 61 mm",
+      "materialSpec": "Madera de haya (Beech) + laca Sticky Clear",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "24–30 € / USD",
+      "keySpecs": [
+        "Diseño bicolor de alto contraste en el bisel (tracking)",
+        "Pintura Sticky Clear de alto coeficiente de fricción",
+        "Copas amplias para facilitar Big Cup, Small Cup y Base Cup",
+        "Incluye cuerda extra, cuenta y pegatinas oficiales"
+      ],
+      "pros": [
+        "El contraste de la franja inferior ayuda a seguir el bevel en el aire",
+        "Agarre inmediato en trucos de equilibrio como Lighthouse y Lunar",
+        "Madera de haya bien balanceada entre sarado y espada"
+      ],
+      "cons": [
+        "La pintura Sticky Clear tiende a desgastarse tras meses de golpes fuertes en spike",
+        "El cordel de serie puede enredarse si no se instala el rodamiento (included en gamas altas)"
+      ],
+      "analysis": "El Sweets Kendamas Prime Radar es uno de los culpables de que miles de personas pasen de jugar de forma casual a engancharse al kendama moderno. Su secreto está en la combinación de una pintura Sticky Clear muy adherente con un gráfico de diana alrededor del agujero (bevel) que permite a tu ojo localizar exactamente hacia dónde apunta la abertura mientras la bola gira. En mano, el ken de haya tiene un peso consistente y unas copas ligeramente sobredimensionadas respecto a los kendamas japoneses antiguos, lo que perdona errores milimétricos en las recepciones. Para quienes empiezan a practicar bird, lighthouse o juggles básicos, la diferencia de adherencia frente a una bola barnizada brillante es abismal.",
+      "queryES": "Sweets Kendamas Prime Radar",
+      "queryUS": "Sweets Kendamas Prime Radar"
+    },
+    {
+      "name": "Krom Kendama Pop",
+      "badge": "Mejor Calidad-Precio Global",
+      "bestFor": "Todo tipo de jugadores que buscan un kendama minimalista, sólido y económico",
+      "weightSpec": "150 g aprox.",
+      "sizeSpec": "18 cm · Tama 61 mm",
+      "materialSpec": "Madera de haya europea + pintura LOL Clear",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "20–26 € / USD",
+      "keySpecs": [
+        "Molde BL Shape con copas optimizadas y borde fino para stall",
+        "Acabado mate gomoso LOL Clear en colores sólidos",
+        "Agujero de tama ligeramente ensanchado para facilitar el spike",
+        "Caja ecológica con guía de trucos y cuerda de repuesto"
+      ],
+      "pros": [
+        "Relación calidad-precio prácticamente insuperable en Amazon",
+        "El tacto gomoso mate envejece de forma muy uniforme sin descascarillarse rápido",
+        "Excelente equilibrio para trucos de cuerda y kenflips"
+      ],
+      "cons": [
+        "Al ser de color liso, cuesta un poco más leer la posición del agujero que en un diseño split",
+        "Cuerda estándar sin rodamiento giratorio en la versión base"
+      ],
+      "analysis": "Diseñado en Copenhague por campeones mundiales de la disciplina, el Krom Pop es el estándar europeo de iniciación seria y entrenamiento diario. A diferencia de los modelos de Sweets con acabados brillantes pegajosos, Krom apuesta por su célebre LOL Clear, una capa mate suave al tacto que ofrece una fricción progresiva y predecible sin sentirse excesivamente pegajosa al manipular la bola. El molde del ken (BL Shape) presenta un agarre cómodo en el sarado y bordes bien definidos en las copas para clavar birds y handlestalls con limpieza. Aunque su estética monocromática parece sencilla, la línea blanca sutil o el propio contraste de la madera natural en el bisel basta para entrenar la precisión visual.",
+      "queryES": "Krom Kendama Pop",
+      "queryUS": "Krom Kendama Pop"
+    },
+    {
+      "name": "Sweets Kendamas Starter / Boost",
+      "badge": "Mejor Molde para Trucos de Equilibrio",
+      "bestFor": "Principiantes absolutos y especialistas en Lunar / Slingshot",
+      "weightSpec": "158 g aprox.",
+      "sizeSpec": "18,5 cm · Tama 62 mm",
+      "materialSpec": "Madera de haya + laca Sticky Clear",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "25–32 € / USD",
+      "keySpecs": [
+        "Geometría Boost/Amped con copas XL",
+        "Orificio en la base del ken (Base Cup Hole) para distribuir peso",
+        "Diseño de bola dividido en franjas de alto contraste",
+        "Cuerda extralarga de 6 dedos para combos fluidos"
+      ],
+      "pros": [
+        "El hueco en la copa base aligera el mango y facilita el Lunar de forma notable",
+        "Cuerda más larga que permite hacer juggles y trucos de flujo sin tirones",
+        "Tamaño de copa muy permisivo para principiantes"
+      ],
+      "cons": [
+        "Quienes se acostumbren a copas XL pueden notar pequeños los modelos clásicos",
+        "Ligera variación de peso entre unidades por ser madera natural"
+      ],
+      "analysis": "La evolución del catálogo de Sweets llevó de la línea Prime a los moldes Boost y Amped, presentes hoy en sus gamas Starter oficiales en Amazon. El detalle técnico más importante de este ken es el vaciado en la base cup: al retirar unos gramos de madera de la parte inferior del mango, el centro de gravedad sube hacia el sarado, haciendo que la pieza se mantenga estable en horizontal cuando ejecutas un Lunar sobre la copa grande. Sumado a una cuerda más larga que la tradicional de cuatro dedos y a una tama de 62 mm con pintura Sticky Clear, este modelo reduce la frustración inicial y acelera la transición hacia combos encadenados de nivel intermedio.",
+      "queryES": "Sweets Kendamas Boost Starter",
+      "queryUS": "Sweets Kendamas Starter Boost"
+    },
+    {
+      "name": "Kendama USA Kaizen",
+      "badge": "Alternativa Clásica Robusta",
+      "bestFor": "Jugadores que prefieren tacto sedoso (Silk) y estética sobria",
+      "weightSpec": "152 g aprox.",
+      "sizeSpec": "18 cm · Tama 61 mm",
+      "materialSpec": "Madera de haya o arce + acabado Silk o Super Stick",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "23–30 € / USD",
+      "keySpecs": [
+        "Construcción de tres piezas tradicional de alta precisión",
+        "Acabado Silk suave que permite deslizar ajustes finos",
+        "Cuerda de nylon resistente al desgaste por fricción",
+        "Disponible en múltiples maderas y combinaciones bicolores"
+      ],
+      "pros": [
+        "Madera muy densa que resiste bien los golpes en punta y bordes de copa",
+        "El acabado Silk permite micro-ajustes en equilibrios sin quedar bloqueado",
+        "Buen tacto clásico en el mango"
+      ],
+      "cons": [
+        "Menor agarre inicial que la pintura Sticky Clear de Sweets",
+        "Copas ligeramente menos anchas que los últimos moldes de competición"
+      ],
+      "analysis": "Como tercera vía frente al duopolio Sweets-Krom, el Kendama USA Kaizen mantiene un respeto enorme dentro de la comunidad. Su filosofía busca un punto intermedio entre la herencia japonesa y la ergonomía occidental. En su versión con pintura Silk, la tama ofrece un tacto aterciopelado que frena los deslizamientos en lighthouse sin pegarse de forma artificial, obligando a desarrollar mejor control de rodillas y absorción de impacto. Si buscas un kendama duradero, de madera bien seleccionada y con una estética menos estridente, el Kaizen es un competidor muy fiable en el mismo rango de precios.",
+      "queryES": "Kendama USA Kaizen",
+      "queryUS": "Kendama USA Kaizen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sweets-vs-krom-dos-filosofias",
+      "heading": "Sweets Kendamas frente a Krom: dos escuelas de diseño.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos fabricantes dominan las estanterías de Amazon y las finales de la Copa del Mundo en Japón, sus filosofías de producto parten de enfoques distintos. Sweets Kendamas, nacida en Minnesota en 2010, impulsó la revolución de las pinturas de alto agarre y las copas sobredimensionadas para democratizar trucos que antes parecían reservados a profesionales tras años de práctica.",
+        "Krom Kendama, fundada en Dinamarca por los hermanos Bonnichsen y el campeón Thorkild May, priorizó la estética escandinava limpia, el equilibrio milimétrico de la madera y la transición hacia acabados mate tipo goma (LOL Clear). Mientras Sweets busca que el jugador sienta confianza inmediata gracias a su geometría generosa y gráficos de tracking, Krom apuesta por sensaciones táctiles refinadas y una ergonomía que brilla en trucos técnicos de kenflip y juggle."
+      ],
+      "bullets": [
+        "Sweets destaca en tracción inicial (Sticky Clear) y diseños llamativos de alto contraste.",
+        "Krom lidera en acabados mate duraderos (LOL Clear) y formas estilizadas como BL, CK o 2GOOD.",
+        "Ambas marcas utilizan madera de haya grado A en sus gamas de entrada y arce o fresno en sus ediciones pro."
+      ]
+    },
+    {
+      "id": "pinturas-sticky-clear-vs-lol-clear",
+      "heading": "Sticky Clear frente a LOL Clear: la batalla del agarre.",
+      "level": 2,
+      "paragraphs": [
+        "En un kendama moderno, la laca de la bola (tama) determina el comportamiento de la mitad de tus trucos. La pintura Sticky Clear de Sweets tiene un acabado brillante con un tacto ligeramente adherente, parecido al de una funda de silicona firme. Cuando apoyas la copa sobre la bola en un lighthouse, la fricción evita que resbale incluso si tus rodillas no amortiguan perfecto.",
+        "La pintura LOL Clear de Krom ofrece un acabado mate sedoso que no resulta pegajoso al tacto de los dedos, pero genera una fricción seca muy estable al entrar en contacto con la madera del ken. Su ventaja aparece con el paso de las semanas: mientras una laca muy brillante puede volverse resbaladiza si acumula grasa de las manos o polvo, el acabado mate de Krom mantiene una respuesta más constante tras meses de uso."
+      ],
+      "callout": {
+        "label": "Dato técnico de mantenimiento",
+        "text": "Nunca limpies la tama con alcohol o disolventes: dañarías la laca Sticky o LOL Clear. Usa únicamente un paño de microfibra ligeramente humedecido en agua y seca al aire."
+      }
+    },
+    {
+      "id": "geometria-del-ken-y-tamanio-de-copas",
+      "heading": "Geometría del ken, base cup hole y longitud de cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la pintura, el diseño del mango (ken) ha evolucionado drásticamente. Los kendamas de competición actuales aumentan el diámetro de la Big Cup y la Small Cup entre 2 y 4 milímetros respecto a los modelos tradicionales, facilitando no solo las recepciones básicas, sino también los apoyos en el borde (stalls) como el Bird o el Nightingale.",
+        "Otro avance clave que comparten los modelos recientes de Sweets (Boost/Amped) y Krom (2GOOD) es el orificio fresado en la base cup y el alargamiento del cordel hasta los seis o siete dedos de longitud. El vaciado inferior equilibra la masa para trucos de Lunar, mientras que la cuerda larga permite lanzar kenflips dobles y juggles sin que el tirón frene la rotación en el aire."
+      ]
+    },
+    {
+      "id": "maderas-haya-arce-y-fresno",
+      "heading": "Madera de haya, arce o fresno: qué cambia en el juego.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Sweets Prime Radar como el Krom Pop utilizan madera de haya europea (Beech) porque ofrece una densidad homogénea, un sonido cálido al clavar el spike y un precio contenido. Además, la haya tiene una textura de fibra media que se adapta bien al desgaste progresivo de los bordes de las copas, volviéndose más receptiva en los stalls tras unas semanas de rodaje.",
+        "Cuando subes a gamas superiores de ambas marcas (como Sweets Amped Pro o Krom Strogo / Pro Models), aparece el arce (Maple) o el fresno (Ash). El arce es notablemente más duro y pesado, soporta impactos fuertes contra el bisel sin astillarse y produce un chasquido más agudo y nítido al encajar cada truco."
+      ]
+    },
+    {
+      "id": "como-elegir-entre-sweets-y-krom",
+      "heading": "Cuándo elegir Sweets Kendamas y cuándo elegir Krom.",
+      "level": 2,
+      "paragraphs": [
+        "Si es tu primer kendama o vienes de un modelo genérico barato con bola barnizada que resbala sin parar, el Sweets Prime Radar o el Starter Boost te darán la mayor satisfacción inmediata gracias a su pintura pegajosa y su franja visual de seguimiento. Notarás que trucos considerados difíciles salen mucho antes.",
+        "Si ya tienes nociones básicas, prefieres un diseño minimalista sin tantos gráficos o buscas la mejor relación calidad-precio por debajo de los 25 euros, el Krom Pop es difícil de superar. Su equilibrio general, la durabilidad del acabado LOL Clear y la limpieza de sus líneas lo convierten en un todoterreno infalible para entrenar a diario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra para elegir tu kendama oficial en Amazon.",
+    "paragraphs": [
+      "Al comprar un kendama en Amazon conviene evitar los packs sin marca que imitan la forma clásica con madera blanda y barniz brillante de juguete: la bola resbala de las copas y la cuerda suele ser demasiado corta y rígida. Apostar por una caja oficial de Sweets Kendamas o Krom garantiza proporciones de competición, maderas equilibradas en peso entre ken y tama, y cuerdas de repuesto.",
+      "Fíjate siempre en tres detalles de la ficha del producto: que indique el tipo de pintura (Sticky Clear o LOL Clear), que la tama tenga al menos una línea o punto de seguimiento (tracking) en el polo superior o alrededor del bisel si estás empezando, y que incluya rodamiento (spinner bead) o cuentas de recambio para evitar nudos en la cuerda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor el Sweets Prime Radar o el Krom Pop para empezar?",
+      "answer": "Ambos son excelentes para empezar, pero tienen matices distintos. El Sweets Prime Radar facilita más los primeros trucos de equilibrio y puntería gracias a su pintura pegajosa Sticky Clear y la franja bicolor que marca el agujero. El Krom Pop cuesta ligeramente menos, tiene un tacto mate muy agradable y resulta igual de válido para construir una técnica limpia desde cero."
+    },
+    {
+      "question": "¿Qué tamaño de kendama es el estándar oficial de competición?",
+      "answer": "El tamaño estándar utilizado en torneos internacionales y en los modelos Sweets Starter, Prime Radar y Krom Pop ronda los 18 a 18,5 centímetros de altura total con una bola (tama) de 61 a 62 milímetros de diámetro. Existen versiones Jumbo de 24 cm para demostraciones y Mini para bolsillo, pero siempre conviene aprender en medida estándar."
+    },
+    {
+      "question": "¿Por qué se desgasta la punta del kendama y cómo se cuida?",
+      "answer": "La punta (spike) recibe cientos de impactos contra el borde del agujero de la bola y se achata de forma natural con el uso. Para prolongar su vida útil, muchos jugadores aplican una gota muy fina de pegamento instantáneo en el milímetro superior de la madera antes de estrenarlo, dejándolo secar por completo para endurecer las fibras."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la cuerda de un kendama?",
+      "answer": "Una cuerda de nylon o poliéster estándar suele durar entre uno y tres meses de práctica diaria antes de deshilacharse en la zona de salida del ken o del agujero de la tama. Tanto Sweets como Krom incluyen al menos una cuerda extra dentro de la caja para que puedas sustituirla en menos de cinco minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

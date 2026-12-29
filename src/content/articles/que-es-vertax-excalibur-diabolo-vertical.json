@@ -1,0 +1,184 @@
+{
+  "id": 108,
+  "slug": "que-es-vertax-excalibur-diabolo-vertical",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Qué es el Vertax (Excalibur) y Cómo Girar el Diábolo en Vertical",
+  "metaDescription": "Cómo levantar el plano del diábolo 90 grados para jugar en eje vertical sin golpear las copas, aceleración lateral y primeros lanzamientos Vertax.",
+  "primaryKeyword": "diabolo vertical vertax excalibur",
+  "secondaryKeywords": [
+    "diabolo vertical vertax excalibur",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre diabolo vertical vertax excalibur.",
+  "amazonBrandsModels": [
+    "Sundia Magforce"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo vertical (Vertax / Excalibur)",
+    "weight": "240–275 g recomendados",
+    "dimensions": "Diámetro 125–130 mm · Eje con rodamiento",
+    "material": "Copas TPU flexibles + eje ancho de aluminio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1292,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El Vertax (también llamado Excalibur) es una modalidad avanzada de diábolo en la que se gira el eje 90 grados para que las copas roten en plano horizontal, paralelas al suelo. Para lograrlo, necesitas acelerar rápido en eje tradicional, realizar un tirón ascendente con inclinación de baquetas para levantar la copa frontal, acelerar lateralmente manteniendo la cuerda tensa en ángulo y controlar recepciones limpias sin golpear el plástico.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre el juego horizontal clásico y el modo Vertax.",
+    "headers": [
+      "Parámetro",
+      "Diábolo horizontal clásico",
+      "Modo Vertax (Excalibur)",
+      "Requisito técnico clave"
+    ],
+    "rows": [
+      [
+        "Orientación del eje",
+        "Paralelo al suelo",
+        "Perpendicular al suelo (90°)",
+        "Precesión giroscópica controlada"
+      ],
+      [
+        "Tipo de eje ideal",
+        "Fijo o con rodamiento",
+        "Triple rodamiento (one-way bearing)",
+        "Mantiene la velocidad sin frenar la cuerda"
+      ],
+      [
+        "Posición de baquetas",
+        "Frente al torso en paralelo",
+        "Escalonadas arriba-abajo en diagonal",
+        "Evita el roce de la cuerda con las copas"
+      ],
+      [
+        "Peso óptimo del diábolo",
+        "220–280 g",
+        "245–270 g estables",
+        "Inercia suficiente sin cansar la muñeca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sundia Magforce (Triple Rodamiento)",
+      "badge": "Modelo Óptimo para Vertax",
+      "bestFor": "Diabolistas intermedios y avanzados que entrenan Excalibur y 2–3 diábolos",
+      "weightSpec": "252 g",
+      "sizeSpec": "126 mm diámetro · 142 mm ancho",
+      "materialSpec": "Copas TPU híbridas + eje triple rodamiento",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "48–62 € / USD",
+      "keySpecs": [
+        "Eje de triple rodamiento unidireccional muy silencioso",
+        "Bordes redondeados que minimizan la fricción de la cuerda",
+        "Distribución de peso perimetral para giros largos",
+        "Compatible con kits LED y arandelas de ajuste"
+      ],
+      "pros": [
+        "Mantiene la inercia en eje vertical durante más tiempo sin perder estabilidad",
+        "Soporta aceleraciones laterales bruscas sin vibrar",
+        "Tacto suave en recepciones tipo Whip y Genocides en Vertax"
+      ],
+      "cons": [
+        "Precio superior al de los diábolos de iniciación con eje fijo",
+        "Requiere cambiar la cuerda con frecuencia para evitar deslizamientos en el rodamiento"
+      ],
+      "analysis": "El Sundia Magforce es uno de los diábolos más utilizados en competiciones de Vertax porque combina un peso muy contenido (252 g) con una inercia perimetral sobresaliente. En eje vertical, cualquier vibración del eje hace que el diábolo cabecee y golpee la baqueta; el mecanizado preciso del Magforce y su triple rodamiento permiten mantener la cuerda tensa en ángulo sin que la fricción frene el giro. Es una herramienta diseñada específicamente para aguantar el castigo de los trucos Excalibur.",
+      "queryES": "Sundia Magforce diabolo",
+      "queryUS": "Sundia Magforce diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-el-vertax-o-excalibur",
+      "heading": "Qué es el Vertax (Excalibur) y por qué cambia toda la física del diábolo.",
+      "level": 2,
+      "paragraphs": [
+        "En el diábolo tradicional, el eje apunta hacia tu pecho y las copas giran en vertical como ruedas de bicicleta. En el Vertax —conocido originalmente como Excalibur por el gesto de alzar una espada— rotas el sistema 90 grados: el eje queda apuntando hacia el cielo y las dos copas giran en plano horizontal, una encima de otra, como un platillo volante.",
+        "Este cambio de plano transforma por completo la física de la cuerda. En posición horizontal, la gravedad apoya el eje directamente en el fondo de la 'V' de la cuerda; en Vertax, en cambio, la gravedad tiende a hacer que el diábolo resbale hacia abajo a lo largo de la cuerda si no mantienes la tensión adecuada y la inclinación correcta entre ambas manos."
+      ],
+      "bullets": [
+        "Vertax es el nombre estándar actual en competiciones internacionales.",
+        "Excalibur hace referencia al truco clásico de transición desde el eje horizontal.",
+        "Exige un diábolo con buena velocidad de rotación previa antes de levantar el plano."
+      ]
+    },
+    {
+      "id": "equipamiento-recomendado-rodamiento-y-cuerda",
+      "heading": "Por qué necesitas un diábolo con rodamiento y qué cuerda usar.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque es físicamente posible levantar un diábolo de eje fijo en Vertax durante un par de segundos, la fricción constante de la cuerda contra el eje fijo frena el giro de golpe y vuelve frustrante el aprendizaje. Un diábolo con rodamiento unidireccional (one-way bearing) es prácticamente obligatorio porque permite que el eje siga girando libremente mientras deslizas la cuerda arriba y abajo.",
+        "Respecto a las baquetas y la cuerda, funcionan mejor baquetas ligeras de carbono o fibra de vidrio con una longitud de cuerda algo más corta de lo habitual (desde la punta del pie hasta el esternón o axila). Una cuerda demasiado larga te obliga a abrir mucho los brazos para tensar en vertical y resta precisión en las capturas."
+      ],
+      "callout": {
+        "label": "Consejo de ajuste",
+        "text": "Revisa que el nudo en la punta de la baqueta esté limpio y sin flecos. En Vertax, cualquier roce de la cuerda contra el borde de la copa superior desestabiliza el eje en medio segundo."
+      }
+    },
+    {
+      "id": "como-levantar-el-plano-90-grados",
+      "heading": "Paso a paso para levantar el diábolo a eje vertical sin golpear las copas.",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es darle mucha velocidad al diábolo en posición normal y corregir cualquier inclinación previa. A continuación (suponiendo que eres diestro), realiza un pequeño lanzamiento de unos 20–30 cm o aprovecha la inercia en la cuerda para empujar la baqueta derecha hacia abajo y hacia atrás mientras subes ligeramente la izquierda hacia adelante. Esa asimetría genera un par de fuerzas (precesión giroscópica) que levanta el eje 90 grados en un movimiento fluido.",
+        "El error más común en este paso es intentar 'voltear' el diábolo moviendo las muñecas bruscamente hacia un lado: eso solo consigue que la baqueta golpee la copa inferior y mate la rotación. El giro del plano nace del desplazamiento vertical opuesto de las dos manos y de mantener la cuerda tensa en todo momento."
+      ],
+      "bullets": [
+        "Paso 1: Acelera al 80 % de tu velocidad máxima en plano clásico.",
+        "Paso 2: Aplica una lazada simple o mantén cuerda abierta según el estilo de aceleración.",
+        "Paso 3: Sube mano izquierda y baja mano derecha suavemente hasta ver la copa superior plana.",
+        "Paso 4: Alinea ambas baquetas en diagonal para sostener el eje sin rozar las copas."
+      ]
+    },
+    {
+      "id": "aceleracion-lateral-en-vertax",
+      "heading": "Cómo acelerar en vertical (Whip lateral) para no perder velocidad.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez arriba, el diábolo empezará a perder revoluciones y a inclinarse si no lo aceleras en su nuevo plano. La aceleración en Vertax se realiza con un movimiento lateral de vaivén en horizontal: con una lazada sencilla alrededor del eje (o en cuerda abierta en modelos de rodamiento), tiras de la mano dominante hacia fuera y hacia ti en paralelo al suelo, acompañando el regreso con la mano contraria.",
+        "La clave está en mantener un ángulo limpio donde la cuerda entre al eje por el centro sin tocar los bordes internos de las copas. Al principio basta con dar tres o cuatro tirones laterales suaves para recuperar la estabilidad antes de volver a bajar el diábolo al plano horizontal."
+      ]
+    },
+    {
+      "id": "primeros-lanzamientos-y-trucos-vertax",
+      "heading": "Primeros lanzamientos Vertax y errores habituales que debes evitar.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando consigas sostener el giro vertical durante diez segundos seguidos, el siguiente objetivo es el lanzamiento Vertax básico. Baja ambas manos unos centímetros para flexionar la cuerda y lanza hacia arriba con un tirón seco y simétrico; el diábolo subirá girando como un helicóptero. Para atraparlo, sitúa la cuerda inclinada a unos 45 grados y amortigua la caída acompañando el eje hacia abajo.",
+        "Los dos fallos más frecuentes al empezar son tensar demasiado la cuerda en el momento del impacto (lo que hace rebotar el diábolo fuera) y dejar que las manos queden a la misma altura horizontal, provocando que el eje se tumbe otra vez. Practica lanzamientos cortos de apenas medio metro hasta que la recepción sea silenciosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer Vertax con un diábolo de eje fijo sin rodamiento?",
+      "answer": "Se puede levantar el plano brevemente como demostración de fuerza giroscópica, pero resulta muy difícil acelerar lateralmente y encadenar trucos porque la fricción de la cuerda frena el eje en segundos. Para entrenar Vertax de verdad es muy recomendable usar un diábolo con rodamiento."
+    },
+    {
+      "question": "¿Por qué el diábolo golpea mis baquetas cuando intento levantarlo?",
+      "answer": "Suele ocurrir por falta de velocidad previa o porque giras las muñecas de forma brusca en lugar de subir una mano y bajar la otra progresivamente. Acelera más antes de intentar el cambio de plano y mantén la cuerda siempre tensa."
+    },
+    {
+      "question": "¿Qué longitud de cuerda conviene para practicar Excalibur?",
+      "answer": "Una cuerda algo más corta que en juego clásico: medida desde el suelo hasta tu pecho o axila es ideal. Te dará mayor control de ángulo y evitará que tengas que separar demasiado los brazos al acelerar en horizontal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

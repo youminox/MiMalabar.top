@@ -1,0 +1,187 @@
+{
+  "id": 206,
+  "slug": "iniciacion-contact-juggling-mariposa-cuna",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Iniciación al Contact Juggling: Mariposa, Cuna y Rodamiento",
+  "metaDescription": "Primeros ejercicios de malabarismo de contacto con esfera acrílica de 76 a 100 mm: equilibrio en dorso de la mano, efecto flotación y palma-mariposa.",
+  "primaryKeyword": "como empezar contact juggling",
+  "secondaryKeywords": [
+    "como empezar contact juggling",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como empezar contact juggling.",
+  "amazonBrandsModels": [
+    "Juggle Dream Contact Acrylic"
+  ],
+  "propSpecBadge": {
+    "discipline": "Contact Juggling (1 esfera)",
+    "weight": "260–620 g según diámetro",
+    "dimensions": "76 mm a 100 mm",
+    "material": "Acrílico óptico o PVC/silicona de práctica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1272,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para empezar en contact juggling con una sola esfera, lo primero es elegir un diámetro de entre 76 mm y 100 mm (90 mm es el punto medio ideal para manos adultas) y dominar la cuna en el dorso de la mano. A partir de esa base estable, la progresión natural encadena el rodamiento por los dedos, el giro palma-mariposa (butterfly) y los primeros aislamientos de flotación fija en el espacio.",
+  "comparisonTable": {
+    "caption": "Guía rápida de tamaños de esfera acrílica para iniciarse en contacto.",
+    "headers": [
+      "Diámetro",
+      "Peso aproximado",
+      "Sensación de control",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "76 mm (3\")",
+        "260–280 g",
+        "Ágil, menor visibilidad escénica",
+        "Manos pequeñas, jóvenes y multibola futura"
+      ],
+      [
+        "90 mm (3.5\")",
+        "440–460 g",
+        "Equilibrio óptimo peso-superficie",
+        "Principiantes adultos (medida más versátil)"
+      ],
+      [
+        "100 mm (4\")",
+        "600–640 g",
+        "Efecto visual potente, exige muñeca",
+        "Aislamientos lentos y escenario"
+      ],
+      [
+        "Stage 90–100 mm (PVC)",
+        "180–250 g",
+        "No se raya ni daña suelos al caer",
+        "Práctica inicial en casa sobre suelo duro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Contact Acrylic (90 mm / 100 mm)",
+      "badge": "Referencia para Aprender",
+      "bestFor": "Iniciar aislamientos, cuna y mariposa con transparencia óptica real",
+      "weightSpec": "450 g (90 mm) / 620 g (100 mm)",
+      "sizeSpec": "90 mm o 100 mm · acrílico macizo pulido",
+      "materialSpec": "Polimetilmetacrilato (acrílico transparente)",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "22–34 € / USD",
+      "keySpecs": [
+        "Superficie lisa sin costuras para rodamientos limpios",
+        "Transparencia cristalina que potencia la ilusión de flotación",
+        "Disponible en 76 mm, 90 mm y 100 mm según tamaño de mano",
+        "Incluye bolsa protectora de tela en la mayoría de kits"
+      ],
+      "pros": [
+        "Peso constante que ayuda a sentir el punto exacto de equilibrio",
+        "Deslizamiento suave sobre piel seca y mangas de algodón",
+        "Duradera si se entrena sobre césped o alfombra"
+      ],
+      "cons": [
+        "Se raya o astilla si cae repetidamente sobre asfalto o baldosa",
+        "El acrílico transparente puede concentrar luz solar si se deja al sol"
+      ],
+      "analysis": "La esfera acrílica de Juggle Dream en 90 milímetros es una de las opciones más recomendadas para dar los primeros pasos en malabarismo de contacto con una bola. A diferencia de las pelotas de escenario huecas, el acrílico macizo aporta la inercia necesaria para que la esfera no tiemble al apoyarla en el dorso de la mano y para que el efecto de aislamiento parezca suspendido en el aire. Su superficie pulida desliza sin tirones entre los nudillos durante la mariposa, aunque exige entrenar sobre una cama, alfombra o césped durante las primeras semanas para evitar microarañazos.",
+      "queryES": "Juggle Dream esfera contact juggling acrilica",
+      "queryUS": "Juggle Dream acrylic contact juggling ball"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-esfera-acrilica-o-practica",
+      "heading": "Qué esfera necesitas para empezar sin frustración ni roturas.",
+      "level": 2,
+      "paragraphs": [
+        "El malabarismo de contacto no consiste en lanzar objetos al aire, sino en mantener la esfera pegada al cuerpo mediante equilibrio, rodamientos y engaños ópticos. Aunque las bolas acrílicas transparentes son las más vistosas por su efecto cristal, entrenar los primeros días sobre suelo de baldosa con una esfera de medio kilo garantiza arañazos inmediatos.",
+        "La solución práctica es entrenar sobre una alfombra gruesa, colchón o césped, o bien empezar las dos primeras semanas con una pelota de escenario de PVC de 90–100 mm (más ligera y resistente a golpes) antes de pasar al acrílico macizo."
+      ],
+      "bullets": [
+        "Mide el ancho de tu palma: si es estándar, 90 mm ofrece la mejor relación entre control y efecto visual.",
+        "Evita empezar con bolas de 70 mm si solo vas a usar una esfera: cuesta más sentir su centro de gravedad."
+      ]
+    },
+    {
+      "id": "la-cuna-en-el-dorso-de-la-mano",
+      "heading": "Paso 1: la cuna en el dorso de la mano (back-of-hand cradle).",
+      "level": 2,
+      "paragraphs": [
+        "Todo el contact juggling de una bola nace de saber estacionarla en calma sobre el dorso de la mano. Extiende los dedos sin rigidez y junta ligeramente el dedo corazón y el anular formando una pequeña depresión natural justo detrás de los nudillos.",
+        "Coloca la esfera ahí y mantén la muñeca relajada. En lugar de perseguir la bola moviendo solo los dedos, desplaza todo el antebrazo en microcorrecciones suaves hacia donde tienda a rodar, igual que equilibrarías una bandeja. Practica mantenerla inmóvil durante 30 segundos seguidos con ambas manos antes de añadir desplazamiento."
+      ],
+      "callout": {
+        "label": "Postura de dedos",
+        "text": "Si estiras los dedos hacia arriba con demasiada tensión, el dorso se vuelve convexo y la bola resbala; relaja ligeramente las falanges para crear un nido cóncavo."
+      }
+    },
+    {
+      "id": "transicion-palma-mariposa",
+      "heading": "Paso 2: la mariposa (butterfly) entre palma y dorso.",
+      "level": 2,
+      "paragraphs": [
+        "La mariposa es la primera transición continua que encadena la palma con el dorso sin que la bola pierda contacto. Parte con la esfera apoyada en la cuna dorsal; gira la muñeca suavemente hacia dentro mientras abres un hueco entre los dedos corazón y anular (o entre índice y corazón) para dejar que la bola se deslice por el lateral de los dedos hacia la palma.",
+        "Una vez en la palma abierta, acompaña el impulso rotando la muñeca en sentido contrario para que la esfera vuelva a subir por la yema de los dedos hasta asentarse de nuevo en el dorso. Al principio hazlo despacio mirando las manos para memorizar el ángulo exacto en que la gravedad hace todo el trabajo."
+      ]
+    },
+    {
+      "id": "rodamiento-brazos-y-cuerpo",
+      "heading": "Paso 3: rodamiento por el antebrazo hasta el pecho (arm roll).",
+      "level": 2,
+      "paragraphs": [
+        "Para sacar el movimiento de las manos y hacerlo fluir por el torso, enlaza la cuna con el rodamiento de brazo. Desde el dorso de la mano derecha, inclina el brazo unos 15 grados hacia el hombro y mantén los dedos juntos para que la bola ruede por la parte externa del antebrazo.",
+        "El secreto para que no se caiga por los lados es formar un canal estable: alinea la muñeca con el codo sin girar el antebrazo de golpe. Cuando la esfera llegue cerca del hombro, inclina suavemente el torso hacia atrás para que cruce por la clavícula hacia el brazo contrario y descienda hasta la mano izquierda."
+      ],
+      "bullets": [
+        "Usa una camiseta de manga larga de algodón al principio para reducir la velocidad de rodamiento.",
+        "Mantén la mirada en el horizonte una vez interiorizado el tacto para mejorar la limpieza escénica."
+      ]
+    },
+    {
+      "id": "primeros-aislamientos-efecto-flotacion",
+      "heading": "Paso 4: el primer aislamiento fijo en el espacio.",
+      "level": 2,
+      "paragraphs": [
+        "El aislamiento consiste en hacer creer al espectador que la bola flota inmóvil en un punto del aire mientras tu mano gira a su alrededor. Coloca la esfera entre las yemas de los dedos y la palma frente a un espejo; fija un punto imaginario justo en el centro de la bola.",
+        "Mueve la mano describiendo un círculo alrededor de la esfera sin que ese centro se desplace ni un centímetro respecto al espejo. La clave no está en apretar la bola, sino en mantener la piel en contacto ligero deslizando los dedos por su superficie mientras el codo compensa el giro de la muñeca."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejo rápido antes de comprar tu primera bola de contacto.",
+    "paragraphs": [
+      "Si vas a comprar en Amazon, verifica en la ficha que el diámetro sea de 90 mm o 100 mm si buscas aprender movimientos de una sola bola con buena presencia visual. Evita las esferas acrílicas por debajo de 70 mm salvo que tu objetivo sea aprender contact multibola de 3 o 4 esferas en una mano, ya que resultan demasiado pequeñas para los rodamientos lentos de iniciación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar la cuna y la mariposa?",
+      "answer": "Con sesiones cortas de 15 minutos diarios, la mayoría de principiantes logra mantener la cuna estable en 3 o 5 días y encadenar varias mariposas fluidas en dos o tres semanas. La clave es practicar despacio y con ambas manos desde el primer día."
+    },
+    {
+      "question": "¿Es mejor empezar con bola acrílica transparente o con bola de colores/silicona?",
+      "answer": "La acrílica transparente crea mejor ilusión óptica de flotación y desliza con mayor suavidad sobre la piel. Sin embargo, una bola de silicona o PVC blando de 90 mm no se raya ni rompe baldosas si se te cae en casa durante la primera semana."
+    },
+    {
+      "question": "¿Por qué no hay que dejar una bola acrílica transparente al sol?",
+      "answer": "Una esfera acrílica maciza transparente actúa exactamente como una lupa esférica. Si la dejas junto a una ventana o sobre madera o tela a pleno sol, puede concentrar los rayos en un punto y provocar quemaduras o un incendio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

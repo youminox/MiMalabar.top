@@ -1,0 +1,221 @@
+{
+  "id": 216,
+  "slug": "entrenar-4-clavas-fuente-asincrona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Cómo Entrenar 4 Clavas en Fuente Asíncrona con Dobles Giros",
+  "metaDescription": "Progresión desde 2 clavas en una mano con dobles giros limpios hasta tus primeros Flashes y Qualifies estables con 4 mazas.",
+  "primaryKeyword": "como hacer malabares con 4 clavas",
+  "secondaryKeywords": [
+    "como hacer malabares con 4 clavas",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como hacer malabares con 4 clavas.",
+  "amazonBrandsModels": [
+    "Play PX3 Quantum"
+  ],
+  "propSpecBadge": {
+    "discipline": "Clavas y Mazas (4 Clavas)",
+    "weight": "210–235 g por clava",
+    "dimensions": "50–52 cm · Doble giro (4 en fuente)",
+    "material": "Alma rígida o PX3 + cuerpo rotomoldeado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1577,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entrenar 4 clavas en fuente asíncrona debes dominar primero 2 clavas en cada mano con dobles giros limpios y sin colisiones. Mantén las mazas en planos paralelos ligeramente hacia fuera, lanza los dobles a la misma altura por encima de la cabeza y trabaja la cadencia derecha-izquierda con ejercicios de 3 clavas en siteswap 552 y 5551 antes de lanzar el Flash y el Qualify con 4.",
+  "comparisonTable": {
+    "caption": "Progresión estructurada para pasar de 3 a 4 clavas en fuente asíncrona.",
+    "headers": [
+      "Fase / Ejercicio",
+      "N.º de clavas",
+      "Giro recomendado",
+      "Objetivo de control"
+    ],
+    "rows": [
+      [
+        "Dobles altos con 1 mano",
+        "1 clava",
+        "Doble giro (2 vueltas)",
+        "50 lanzamientos seguidos sin mover los pies"
+      ],
+      [
+        "2 en 1 mano (mano dominante y débil)",
+        "2 clavas",
+        "Doble giro constante",
+        "20 lanzamientos seguidos con cada mano"
+      ],
+      [
+        "Siteswap 552 y 5551",
+        "3 clavas",
+        "Dobles en los 5, simple en 1",
+        "Ritmo asíncrono y altura de fuente estable"
+      ],
+      [
+        "Flash de 4 clavas (4 lanzamientos)",
+        "4 clavas",
+        "Doble giro en las 4",
+        "4 lanzamientos limpios + 4 recepciones"
+      ],
+      [
+        "Qualify de 4 clavas (8+ lanzamientos)",
+        "4 clavas",
+        "Doble giro asíncrono",
+        "Ciclo completo estable sin cruzar planos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Quantum",
+      "badge": "Muy Equilibrada para 4",
+      "bestFor": "Malabaristas que dan el salto de 3 a 4 o 5 clavas y buscan giro rápido con recepción suave.",
+      "weightSpec": "225 g por clava",
+      "sizeSpec": "52 cm de longitud · cuerpo estrecho",
+      "materialSpec": "Alma interna PX3 flexible y cuerpo en PVC",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "30–36 € / USD por unidad",
+      "keySpecs": [
+        "Alma PX3 prácticamente irrompible frente a caídas de doble altura",
+        "Cuerpo estrecho estilo Quantum para minimizar choques en 4 y 5 clavas",
+        "Mango envuelto liso con buen retorno táctil",
+        "Peso homogéneo de 225 g (±2 g)"
+      ],
+      "pros": [
+        "Su perfil delgado reduce los choques en el aire cuando la fuente se cierra",
+        "Absorbe impactos fuertes desde 3–4 metros de altura sin partir el eje",
+        "Inercia muy cómoda para encadenar dobles giros sin forzar la muñeca"
+      ],
+      "cons": [
+        "El cuerpo estrecho tiene menor presencia visual en escenario abierto que una Sirius o Pirouette",
+        "El mango liso puede resultar algo resbaladizo si sudan mucho las manos"
+      ],
+      "analysis": "Al pasar de 3 a 4 clavas, la altura de los lanzamientos sube casi al doble y las caídas contra el suelo se multiplican. La Play PX3 Quantum combina un núcleo plástico de altísima resistencia con un cuerpo más fino que el de las mazas clásicas de tres clavas. Esa reducción de diámetro deja más espacio libre entre el plano izquierdo y el derecho, disminuyendo los choques cruzados en tus primeros intentos de fuente asíncrona.",
+      "queryES": "Play PX3 Quantum clavas malabares",
+      "queryUS": "Play PX3 Quantum juggling clubs"
+    },
+    {
+      "name": "Henrys Pirouette",
+      "badge": "Estándar de Precisión",
+      "bestFor": "Malabaristas que prefieren mango tradicional de madera de fresno con giro muy definido.",
+      "weightSpec": "218 g por clava",
+      "sizeSpec": "52 cm de longitud",
+      "materialSpec": "Alma de madera de fresno y cuerpo de polietileno",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "32–38 € / USD por unidad",
+      "keySpecs": [
+        "Alma de madera natural con respuesta rígida y directa",
+        "Mango envuelto en cinta de alta durabilidad",
+        "Pomo y contera de goma EVA resistente",
+        "Centro de gravedad clásico muy predecible en dobles"
+      ],
+      "pros": [
+        "Sensación nítida en la mano para medir exactamente las dos rotaciones",
+        "Peso ligero de 218 g que cansa menos en series largas de 2 en 1 mano",
+        "Excelente acabado y repuestos fáciles de conseguir"
+      ],
+      "cons": [
+        "El alma de madera es más vulnerable que una PX3 si cae de punta repetidamente sobre hormigón",
+        "Precio ligeramente superior por unidad"
+      ],
+      "analysis": "La Henrys Pirouette sigue siendo una de las mazas favoritas para entrenar 4 clavas por la limpieza con la que transmite el momento de rotación. Al no flexar su eje de madera, cada doble giro sale con el mismo ángulo y velocidad, ayudando a que la mano no dominante encuentre el ritmo con mayor rapidez.",
+      "queryES": "Henrys Pirouette clavas malabares",
+      "queryUS": "Henrys Pirouette juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-doble-giro-en-4-clavas",
+      "heading": "Por qué la fuente de 4 clavas se entrena con dobles giros.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque teóricamente es posible hacer 4 clavas con giros simples a gran velocidad, la enorme mayoría de malabaristas entrena la fuente asíncrona con dobles giros (dos vueltas completas en el aire antes de caer en la misma mano). El motivo es puramente temporal: un lanzamiento en doble giro permanece en el aire el tiempo suficiente para que tu mano atrape la segunda clava, la reacomode y vuelva a lanzar con calma.",
+        "Además, el doble giro permite mantener una frecuencia de brazos más relajada y una altura clara por encima de la cabeza. Intentar 4 clavas en giro simple obliga a acelerar los antebrazos de forma brusca, provocando lanzamientos adelantados y choques constantes entre los mangos."
+      ],
+      "bullets": [
+        "Altura orientativa: entre 50 y 80 cm por encima de tu cabeza, según tu ritmo natural.",
+        "En una fuente correcta, las clavas nunca cruzan de mano; la mano derecha trabaja siempre en el lado derecho y la izquierda en el izquierdo.",
+        "El agarre de salida con dos clavas en una mano (primer lanzamiento) debe hacerse sujetando la primera por el mango y la segunda apoyada en el cuerpo o en paralelo."
+      ]
+    },
+    {
+      "id": "dominar-2-clavas-en-una-mano",
+      "heading": "El requisito indispensable: 2 clavas en una mano con ambas manos.",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al empezar con 4 clavas es lanzar las cuatro mazas antes de que la mano no dominante sepa sostener una fuente limpia de 2 clavas. Dedica al menos dos semanas a entrenar 2 en 1 mano por separado, empezando siempre con tu mano débil para que marque el volumen de trabajo.",
+        "Trabaja primero en columnas paralelas (lanzando hacia arriba en un plano vertical recto) y después en fuente exterior (lanzando desde el centro hacia fuera para atrapar por el lateral). Este movimiento circular de dentro hacia fuera evita que la clava que sube golpee a la que baja, y es exactamente la mecánica que usarás cuando las cuatro mazas estén en el aire."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si tus clavas giran en un plano torcido hacia los lados (estilo helicóptero), revisa la posición del pulgar al soltar: el pulgar debe apuntar arriba en línea con el mango, sin girar la muñeca hacia dentro."
+      }
+    },
+    {
+      "id": "ejercicios-puente-con-3-clavas",
+      "heading": "Ejercicios puente con 3 clavas: Siteswap 552 y 5551.",
+      "level": 2,
+      "paragraphs": [
+        "Pasar directamente de 2 en 1 mano a 4 clavas suele generar descoordinación entre ambos brazos porque el cerebro intenta lanzar las dos manos a la vez (fuente síncrona) en lugar de alternarlas. Para construir el ritmo asíncrono correcto sin la presión de cuatro objetos, los ejercicios de transición con 3 clavas son insustituibles.",
+        "El primer patrón es el 552: lanzas dos dobles altos alternos (derecha, izquierda) mientras haces una pausa activa con la tercera clava en la mano, y repites cambiando el lado de inicio. Cuando el 552 salga fluido, pasa al 5551: tres lanzamientos altos en doble giro seguidos de un pase rápido horizontal de mano a mano (el 1). Este patrón reproduce casi al 100 % el tempo y la altura reales de la fuente de 4 clavas."
+      ],
+      "bullets": [
+        "Entrena 552 empezando tanto con la derecha como con la izquierda.",
+        "En el 5551, asegúrate de que los tres lanzamientos de altura 5 tengan exactamente la misma altura y doble rotación.",
+        "Practica también 3 clavas en fuente de 4 (siteswap 4440) dejando un hueco vacío para sentir la cadencia."
+      ]
+    },
+    {
+      "id": "evitar-choques-y-deriva-frontal",
+      "heading": "Cómo evitar los choques en el aire y no caminar hacia delante.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lances tus primeros Flashes de 4 clavas (cuatro lanzamientos y cuatro recepciones), notarás dos fallos típicos: o las clavas chocan en la parte alta del centro, o acabas dando pasos hacia delante para alcanzarlas. El choque central se corrige inclinando ligeramente los planos de lanzamiento unos 5 grados hacia el exterior, formando una V muy abierta desde tus codos.",
+        "La deriva hacia delante aparece cuando sueltas el mango demasiado tarde o cuando doblas la espalda al mirar hacia arriba. Para corregirlo, entrena de cara a una pared situada a un metro de distancia (con espacio suficiente para no golpearla con los codos) o coloca una línea de cinta en el suelo delante de tus punteras. Mantén los codos pegados cerca de las costillas y lanza verticalmente hacia el techo."
+      ]
+    },
+    {
+      "id": "del-flash-al-qualify-rutina-semanal",
+      "heading": "Del Flash al Qualify: cómo estructurar tus sesiones de 4 clavas.",
+      "level": 2,
+      "paragraphs": [
+        "No intentes aguantar 4 clavas indefinidamente desde el primer día; acabarás recogiendo clavas del suelo cada tres segundos y fatigando los antebrazos. Divide tu entrenamiento en bloques cortos: 5 minutos de calentamiento con 3 clavas, 10 minutos de 2 en 1 mano con dobles, y 10 minutos de intentos medidos de 4 clavas.",
+        "Empieza buscando 10 Flashes limpios (4 lanzamientos, 4 paradas) sin recoger caídas por impulso. Cuando completes 8 de cada 10 Flashes con las manos quietas, pasa a 6 lanzamientos con parada, y finalmente al Qualify (8 lanzamientos, el doble de objetos). A partir de 8 recepciones limpias, el patrón entra en bucle continuo y solo requiere resistencia y consistencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor empezar 4 clavas en fuente síncrona o asíncrona?",
+      "answer": "La fuente asíncrona (derecha-izquierda alterno) resulta más fácil de mantener estable a medio plazo porque las dos manos no compiten por la atención en el mismo instante y es la base para pasar a 5 clavas en cascada. Conviene aprender asíncrona primero y dejar la síncrona para después."
+    },
+    {
+      "question": "¿Qué hago si mis dos manos lanzan a alturas distintas?",
+      "answer": "Es completamente normal al inicio: la mano débil suele lanzar más bajo y con más giro. Corrige este desequilibrio haciendo series de 2 en 1 mano solo con la mano débil mirando un punto fijo en la pared o el techo para igualar la altura exacta de tu mano dominante."
+    },
+    {
+      "question": "¿Cuántas horas se tarda en sacar un Qualify de 4 clavas?",
+      "answer": "Si ya dominas bien la cascada de 3 clavas, trucos básicos como los dobles y 2 clavas en cada mano, un Qualify de 8 lanzamientos suele llegar tras unas 15 a 30 horas de práctica repartidas en sesiones cortas de 20–30 minutos."
+    },
+    {
+      "question": "¿Sirven clavas de una sola pieza para aprender 4 clavas?",
+      "answer": "Sí, las clavas de una sola pieza son muy resistentes a los golpes frecuentes de la fase de aprendizaje, aunque resultan algo más duras para las manos al atrapar dobles altos que una clava multipieza con alma flexible como la PX3."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

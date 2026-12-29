@@ -1,0 +1,192 @@
+{
+  "id": 78,
+  "slug": "truco-la-caja-box-4-2x-malabares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Cómo Hacer The Box (La Caja 4,2x) con 3 Pelotas Paso a Paso",
+  "metaDescription": "Desglose completo de The Box: sincronía de un lanzamiento vertical (4) con un pase horizontal veloz (2x) y ejercicios para ambos lados.",
+  "primaryKeyword": "truco box la caja malabares",
+  "secondaryKeywords": [
+    "truco box la caja malabares",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre truco box la caja malabares.",
+  "amazonBrandsModels": [
+    "Play Sil-X 75mm"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares 3 pelotas · Siteswap (4,2x)*",
+    "weight": "125–150 g estables",
+    "dimensions": "65–75 mm de diámetro",
+    "material": "PVC con silicona líquida o beanbag"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "The Box (La Caja) es un patrón síncrono de tres pelotas con Siteswap (4,2x)* que dibuja un rectángulo en el aire combinando un lanzamiento vertical recto (4) con un pase horizontal rápido de mano a mano (2x). Al alternar el sentido del pase horizontal en cada tiempo, exige una disociación precisa entre velocidad lateral y control vertical.",
+  "comparisonTable": {
+    "caption": "Desglose técnico de The Box y sus variantes más cercanas.",
+    "headers": [
+      "Patrón",
+      "Siteswap",
+      "Tipo de pase horizontal",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "See-Saw (Balancín / Half-Box)",
+        "(4,2x)(2x,4)",
+        "Solo en una dirección con pausa",
+        "Media"
+      ],
+      [
+        "The Box (La Caja completa)",
+        "(4,2x)*",
+        "Alterno izquierda-derecha continuo",
+        "Intermedia-Alta"
+      ],
+      [
+        "Krub (Caja invertida / Luke's Shuffle)",
+        "(4,2x) con cruce superior",
+        "Pase por encima de la vertical",
+        "Avanzada"
+      ],
+      [
+        "N-Box (Caja en N)",
+        "(4,2x)(4,2)*",
+        "Diagonal ascendente alterna",
+        "Avanzada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Sil-X 75mm",
+      "badge": "Precisión en pases horizontales",
+      "bestFor": "Malabaristas que entrenan The Box, Mills Mess y trucos geométricos",
+      "weightSpec": "150 g c/u",
+      "sizeSpec": "75 mm · Carcasa rígida blanda",
+      "materialSpec": "PVC flexible + silicona líquida",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "32–39 € / USD (set 3)",
+      "keySpecs": [
+        "150 g con centro de gravedad bajo",
+        "75 mm de diámetro visible",
+        "Relleno parcial de silicona líquida",
+        "Superficie lisa de agarre rápido"
+      ],
+      "pros": [
+        "La inercia de 150 g mantiene el pase horizontal 2x recto sin caer antes de tiempo",
+        "No rueda por el suelo tras las caídas gracias a la silicona interna",
+        "Forma esférica perfecta que facilita atrapar pases rápidos de lado"
+      ],
+      "cons": [
+        "Más pesadas y grandes que un beanbag estándar para sesiones muy largas",
+        "Precio superior al de las pelotas textiles de iniciación"
+      ],
+      "analysis": "En The Box, el pase horizontal 2x suele fallar cuando la pelota pierde trayectoria recta o rebota en la palma al llegar rápido. Las Play Sil-X de 75 mm y 150 g solucionan ambos puntos: su peso algo mayor estabiliza el disparo lateral entre muñecas, mientras que la silicona líquida en el interior absorbe el golpe seco de la atrapada para devolver la pelota inmediatamente hacia arriba en un 4 vertical limpio.",
+      "queryES": "Play Sil-X 75mm pelotas malabares",
+      "queryUS": "Play Sil-X 75mm juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-siteswap-de-the-box",
+      "heading": "Geometría y lectura del Siteswap (4,2x)* en La Caja.",
+      "level": 2,
+      "paragraphs": [
+        "The Box recibe su nombre porque, visto desde frente, el recorrido conjunto de las tres pelotas traza los lados de un cuadrado o rectángulo perfecto. En cada latido del patrón ocurren dos acciones estrictamente simultáneas: mientras una mano lanza una pelota hacia arriba en línea recta —un 4 en notación Siteswap síncrona—, la otra dispara su pelota en horizontal hacia la mano opuesta mediante un pase rápido llamado 2x.",
+        "El asterisco al final de (4,2x)* indica que el patrón es simétrico y alterna de lado en cada pulso. En el primer tiempo, la derecha lanza vertical (4) y la izquierda pasa horizontal (2x) hacia la derecha. En el segundo tiempo, la izquierda —que acaba de recibir o tiene la otra bola— lanza vertical (4) y la derecha devuelve el pase horizontal (2x) hacia la izquierda. Esa alternancia continua entre velocidad horizontal y altura vertical convierte a La Caja en uno de los ejercicios de coordinación más completos de tres pelotas."
+      ],
+      "bullets": [
+        "Lanzamiento 4: totalmente vertical, paralelo al hombro, nunca cruzado.",
+        "Pase 2x: rápido, raso y a la altura del ombligo o la cintura.",
+        "Simultaneidad: ambas manos sueltan sus pelotas en el mismo instante exacto."
+      ]
+    },
+    {
+      "id": "preparacion-con-dos-pelotas-el-patron-en-ele",
+      "heading": "Preparación con dos pelotas: dominar el intercambio en L.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir la tercera pelota, necesitas automatizar el gesto básico con dos pelotas. Sostén una en cada mano con los codos pegados al cuerpo. Lanza la pelota de la mano derecha hacia arriba en línea recta (4) y, exactamente al mismo tiempo, pasa la pelota de la mano izquierda en horizontal hacia la derecha (2x). Tu mano derecha atrapa el pase horizontal mientras la otra bola sigue en el aire, y tu mano izquierda se queda vacía lista para recibir... aunque en este ejercicio de dos bolas simplemente atraparás la pelota vertical con la misma mano derecha que la lanzó.",
+        "Parece sencillo, pero aquí aparece el primer obstáculo neurológico: tu mano izquierda intentará lanzar hacia arriba imitando a la derecha, o la derecha lanzará en diagonal siguiendo el movimiento lateral de la izquierda. Repite diez veces seguidas el intercambio con derecha arriba / izquierda horizontal, y luego otras diez veces invirtiendo los papeles (izquierda arriba / derecha horizontal). No pases a tres pelotas hasta que ambos lados salgan secos, sin choques ni arcos en el pase 2x."
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Fija la mirada en la zona superior entre tus dos hombros. Nunca sigas con los ojos el pase horizontal 2x; deja que tu visión periférica y el ritmo de la muñeca guíen la atrapada baja."
+      }
+    },
+    {
+      "id": "de-una-sola-caja-a-la-caja-continua",
+      "heading": "Paso a tres pelotas: del See-Saw a La Caja continua.",
+      "level": 2,
+      "paragraphs": [
+        "Con tres pelotas, empieza sosteniendo dos en la mano derecha y una en la izquierda. Lanza primero una pelota vertical (4) desde la derecha para iniciar el ritmo; justo cuando esa bola alcance su altura máxima, ejecuta tu primer bloque (4,2x): la mano derecha lanza su segunda pelota hacia arriba en el carril derecho mientras la izquierda dispara su pelota en horizontal hacia la derecha. Inmediatamente, la mano derecha atrapa el pase horizontal y la mano izquierda recoge la primera pelota... aunque en el arranque clásico con dos bolas en derecha, el primer ciclo se construye más fácil desde el See-Saw.",
+        "El See-Saw (o medio ciclo de Caja) consiste en hacer un único intercambio (4,2x) seguido de un retorno (2x,4) manteniendo siempre la misma dirección o pausando medio segundo entre ciclos. Cuando logres encadenar tres repeticiones limpias de ida y vuelta sin que la pelota vertical se desplace hacia el centro, elimina la pausa y enlaza el ritmo continuo: derecha arriba + izquierda pasa; izquierda arriba + derecha pasa. Al principio bastará con lograr cuatro o seis pases seguidos antes de que el patrón se desarme."
+      ],
+      "bullets": [
+        "Fase 1: Ejecuta un solo ciclo (4,2x) desde dos pelotas en mano derecha y atrapa todo.",
+        "Fase 2: Encadena dos ciclos alternos (derecha arriba, luego izquierda arriba) y frena.",
+        "Fase 3: Mantén el metrónomo mental ('pim-pam, pim-pam') para sostener 10 o más ciclos."
+      ]
+    },
+    {
+      "id": "errores-tipicos-en-el-pase-2x-y-soluciones",
+      "heading": "Errores típicos en el pase 2x y cómo estabilizar las esquinas.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno en The Box es hacer un pase 2x demasiado blando o arqueado. Si el pase horizontal describe una pequeña curva hacia arriba, chocará con las pelotas que bajan o llegará tarde a la mano receptora, obligándote a lanzar el siguiente 4 de forma apresurada. El pase 2x debe ser un disparo recto, paralelo al suelo, impulsado por un giro seco de antebrazo y muñeca hacia dentro.",
+        "El segundo error clásico ocurre cuando la mano que lanza el 4 vertical se deja contagiar por el movimiento horizontal y acaba lanzando la pelota hacia el centro en diagonal. Para corregirlo, practica frente a una referencia vertical —como el marco de una puerta— asegurando que la pelota que sube permanezca siempre alineada con tu hombro. Si las esquinas inferiores del rectángulo se sienten apretadas, abre ligeramente los codos hacia fuera para dar más recorrido al pase plano."
+      ],
+      "bullets": [
+        "Si el pase 2x llega tarde: acelera la extensión de muñeca, no la altura del 4.",
+        "Si el 4 se va hacia dentro: bloquea el codo cerca de la costilla al soltar hacia arriba.",
+        "Si las pelotas chocan en el aire: sube 10 cm más los lanzamientos verticales."
+      ]
+    },
+    {
+      "id": "variaciones-avanzadas-desde-the-box",
+      "heading": "Variaciones creativas que nacen directamente de The Box.",
+      "level": 2,
+      "paragraphs": [
+        "Dominar La Caja abre la puerta a una familia entera de trucos geométricos muy apreciados en malabares modernos. La primera evolución natural es la N-Box, donde el pase horizontal se transforma en un lanzamiento diagonal ascendente que dibuja la letra N. Otra variante espectacular es el Luke's Shuffle (o Krub), en el que el pase 2x viaja por encima de la trayectoria de la pelota vertical en lugar de pasar por debajo.",
+        "También puedes combinar The Box con Columnas alternando cuatro tiempos de Caja y cuatro tiempos de Columnas síncronas, o introducir un cruce de brazos bajo la pelota vertical (Box cruzada). Cada una de estas variantes se apoya exactamente en la misma memoria muscular de disociación (4,2x) que acabas de construir."
+      ],
+      "callout": {
+        "label": "Progresión recomendada",
+        "text": "Antes de probar variantes cruzadas, asegúrate de poder entrar a The Box directamente desde una Cascada normal de 3 pelotas y volver a la Cascada sin detener el ritmo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal del lanzamiento 4 en The Box?",
+      "answer": "Suele situarse justo por encima de la altura de tu cabeza o un palmo más arriba de tu Cascada habitual. No conviene lanzarlo demasiado alto al principio porque perderás la tensión rítmica del pase horizontal; basta con darte el tiempo justo para completar el 2x con calma."
+    },
+    {
+      "question": "¿El pase horizontal 2x va por delante o por detrás?",
+      "answer": "El pase 2x viaja en línea recta a la altura del abdomen, pasando por debajo de las pelotas que están en el aire. No pasa por detrás de la espalda ni por encima; su trayectoria forma la base horizontal inferior del rectángulo."
+    },
+    {
+      "question": "¿Por qué me cuesta tanto el lado izquierdo en La Caja?",
+      "answer": "Es completamente normal porque el cerebro suele tener más precisión en el disparo horizontal rápido con la mano dominante. Dedica tres minutos al inicio de cada sesión a practicar el ejercicio de dos pelotas en L lanzando el 4 con la izquierda y el 2x con la derecha hasta igualar sensaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

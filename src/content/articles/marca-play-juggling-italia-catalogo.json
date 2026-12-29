@@ -1,0 +1,322 @@
+{
+  "id": 231,
+  "slug": "marca-play-juggling-italia-catalogo",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "clavas-y-mazas",
+  "title": "Play Juggling: Guía de Marca (PX3, PX4, MMX, Sil-X y Prima)",
+  "metaDescription": "Explicamos el ecosistema modular italiano de Play Juggling: pelotas MMX y Sil-X de silicona líquida, clavas PX3/PX4 Sirius y Quantum, aros y platos.",
+  "primaryKeyword": "play juggling marca modelos",
+  "secondaryKeywords": [
+    "play px3 px4 mmx sil-x",
+    "malabares italianos profesionales",
+    "play juggling amazon"
+  ],
+  "searchIntentSummary": "Análisis comercial de marca y gamas reales en Amazon: play juggling marca modelos.",
+  "amazonBrandsModels": [
+    "Play PX3 Sirius",
+    "Play PX3 Quantum",
+    "Play MMX 67mm",
+    "Play Sil-X 75mm",
+    "Play Prima One-Piece"
+  ],
+  "propSpecBadge": {
+    "discipline": "Clavas, pelotas híbridas, aros y platos chinos",
+    "weight": "110 g – 235 g según línea",
+    "dimensions": "62–78 mm (pelotas) / 52 cm (clavas)",
+    "material": "PVC rotomoldeado, alma PX3/PX4 y silicona líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "12 min de lectura",
+  "wordCount": 2485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Play Juggling fabrica en Italia el ecosistema más modular y personalizable del malabarismo contemporáneo. Su reputación se apoya en tres pilares técnicos: las clavas desmontables con alma de PVC flexible PX3 y fibra de carbono PX4, las pelotas híbridas MMX con relleno de mijo, y las Sil-X rellenas de silicona líquida que bajan el centro de gravedad para lograr capturas estables y rebotes controlados.",
+  "comparisonTable": {
+    "caption": "Comparativa de las gamas principales de Play Juggling disponibles en Amazon.",
+    "headers": [
+      "Modelo",
+      "Categoría",
+      "Peso y Medida",
+      "Material / Núcleo",
+      "Perfil de uso"
+    ],
+    "rows": [
+      [
+        "Play PX3 Sirius",
+        "Clava multipieza",
+        "225 g · 52 cm",
+        "Alma PVC flexible + cuerpo corto",
+        "Giros rápidos y passing técnico"
+      ],
+      [
+        "Play PX3 Quantum",
+        "Clava multipieza",
+        "225 g · 52 cm",
+        "Alma PVC flexible + cuerpo largo",
+        "Lanzamientos altos y escenario"
+      ],
+      [
+        "Play MMX 67mm",
+        "Pelota híbrida",
+        "130 g · 67 mm",
+        "Carcasa PVC blando + mijo",
+        "5 a 7 pelotas sin rebote"
+      ],
+      [
+        "Play Sil-X 75mm",
+        "Pelota silicona líquida",
+        "150 g · 75 mm",
+        "PVC blando + 1/3 silicona líquida",
+        "Escenario, contact ligero y rebotes"
+      ],
+      [
+        "Play Prima One-Piece",
+        "Clava una pieza",
+        "205 g · 50 cm",
+        "Polietileno rotomoldeado hueco",
+        "Escuelas, talleres e iniciación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Sirius",
+      "badge": "Estándar Pro de Giro Rápido",
+      "bestFor": "Malabaristas intermedios y avanzados que buscan rotaciones rápidas y agarre mullido",
+      "weightSpec": "225 g c/u",
+      "sizeSpec": "52 cm · Cuerpo corto / mango largo",
+      "materialSpec": "Alma flexible PX3 de PVC + cuerpo polietileno + mango envuelto",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "32–38 € / USD (unidad)",
+      "keySpecs": [
+        "Cuerpo compacto de 80 mm de diámetro máximo",
+        "Mango largo con cinta envuelta amortiguada",
+        "Alma irrompible de PVC de alta densidad",
+        "Piezas 100% intercambiables con llaves Torx/Allen"
+      ],
+      "pros": [
+        "Rotación muy ágil para triples, cuádruples y backcrosses",
+        "No se parte el alma al chocar en passing intenso o sobre asfalto",
+        "Mango suave que evita ampollas en sesiones largas"
+      ],
+      "cons": [
+        "El alma PX3 tiene una ligera flexión que no gusta a puristas de la madera",
+        "Se venden habitualmente por unidad y hay que revisar el color del tapón"
+      ],
+      "analysis": "La Play PX3 Sirius es la clava más popular del catálogo italiano para malabarismo técnico de tres a cinco clavas y rutinas de passing. Su geometría combina un mango largo envuelto en cinta blanda con un cuerpo relativamente corto, lo que concentra la masa cerca del centro y acelera la velocidad angular con poco esfuerzo de muñeca. A diferencia de las clavas con alma de madera de haya o fresno, el tubo interno PX3 de PVC absorbe la energía de los impactos contra el suelo sin astillarse ni doblarse de forma permanente. Al atrapar un lanzamiento alto en cinco clavas, esa microelasticidad reduce el golpe seco en los dedos. Es un modelo completamente modular: si desgastas los topes de goma EVA tras meses en cemento, puedes reemplazarlos en dos minutos sin desechar la clava.",
+      "queryES": "Play PX3 Sirius clava malabares",
+      "queryUS": "Play PX3 Sirius juggling club"
+    },
+    {
+      "name": "Play PX3 Quantum",
+      "badge": "Mejor para Escenario y Altura",
+      "bestFor": "Lanzadores de números (5 a 7 clavas) y espectáculos al aire libre",
+      "weightSpec": "225 g c/u",
+      "sizeSpec": "52 cm · Cuerpo ancho y estilizado",
+      "materialSpec": "Alma flexible PX3 + cuerpo largo polietileno + mango liso o envuelto",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "33–39 € / USD (unidad)",
+      "keySpecs": [
+        "Cuerpo de perfil alargado con mayor presencia visual",
+        "Giro ligeramente más lento y predecible que la Sirius",
+        "Compatible con versión de alma de fibra PX4",
+        "Topes y pomos de goma de alta resistencia"
+      ],
+      "pros": [
+        "Excelente visibilidad bajo focos o luz natural",
+        "Giro cadencioso que facilita medir giros simples y dobles altos",
+        "Repuestos universales dentro de toda la familia Play"
+      ],
+      "cons": [
+        "Menos reactiva en trucos rápidos de muñeca pegados al cuerpo",
+        "Algo más voluminosa para transportar en mochilas pequeñas"
+      ],
+      "analysis": "Mientras la Sirius prioriza la velocidad de giro, la Play PX3 Quantum alarga la campana del cuerpo para desplazar la inercia hacia el extremo superior. En la práctica, esto genera una rotación más pausada y majestuosa, muy agradecida cuando trabajas con lanzamientos elevados o patrones de cuatro y cinco clavas donde necesitas leer el giro en el aire con claridad. La versión estándar monta el mismo alma PX3 de PVC, aunque Play ofrece la variante PX4 con tubo interno de fibra de carbono y vidrio para quienes exigen rigidez absoluta y cero vibración tras la captura. En escenario, el mayor volumen del cuerpo refleja mejor la luz y da una presencia visual superior sin añadir gramos extra a la muñeca.",
+      "queryES": "Play PX3 Quantum clava malabares",
+      "queryUS": "Play PX3 Quantum juggling club"
+    },
+    {
+      "name": "Play MMX 67mm",
+      "badge": "Referencia en Pelotas Híbridas",
+      "bestFor": "Práctica diaria de 3 a 7 pelotas sin desgaste de costuras",
+      "weightSpec": "130 g c/u",
+      "sizeSpec": "67 mm · Esfera sin costuras",
+      "materialSpec": "Carcasa de PVC blando rotomoldeado + relleno de mijo",
+      "levelSpec": "Todos los niveles",
+      "priceRange": "24–32 € / USD (pack de 3)",
+      "keySpecs": [
+        "Tacto y peso de pelota de semillas con carcasa lavable",
+        "Cero costuras que puedan abrirse o ceder",
+        "No rueda lejos cuando cae al suelo",
+        "Colores flúor muy visibles en interiores y exteriores"
+      ],
+      "pros": [
+        "Durabilidad muy superior a cualquier beanbag de polipiel",
+        "Se limpian bajo el grifo en segundos tras entrenar en césped o tierra",
+        "Mantienen el diámetro exacto de 67 mm sin deformarse"
+      ],
+      "cons": [
+        "El tapón sellado puede notarse ligeramente si aprietas justo encima",
+        "Con frío extremo el PVC se vuelve algo más firme durante los primeros minutos"
+      ],
+      "analysis": "La Play MMX nació para resolver el mayor problema de las pelotas de semillas tradicionales: las costuras se rompen y la tela absorbe humedad y suciedad. Al combinar una carcasa esférica de PVC blando con un relleno parcial de mijo natural, la MMX de 67 mm ofrece el comportamiento muerto de una beanbag clásica al chocar entre sí o caer al suelo, pero con una vida útil que supera fácilmente varios años de uso intensivo. En mano transmite una sensación ligeramente acolchada que permite amortiguar capturas rápidas en cascadas de cinco pelotas o multiplex sin que la bola rebote fuera de la palma. Para manos medianas y grandes, los 67 mm y 130 gramos representan el punto de equilibrio más cómodo del mercado.",
+      "queryES": "Play MMX 67mm pelotas malabares",
+      "queryUS": "Play MMX 67mm juggling balls"
+    },
+    {
+      "name": "Play Sil-X 75mm",
+      "badge": "Innovación en Silicona Líquida",
+      "bestFor": "Escenario, equilibrios en cabeza/cuerpo y lanzamientos suaves",
+      "weightSpec": "150 g c/u",
+      "sizeSpec": "75 mm · Relleno líquido parcial",
+      "materialSpec": "PVC flexible rotomoldeado + 1/3 de silicona líquida",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "30–38 € / USD (pack de 3)",
+      "keySpecs": [
+        "La silicona líquida desciende al instante en cada captura",
+        "Mantiene forma esférica perfecta en todo momento",
+        "Efecto amortiguador natural en head stalls y body rolls",
+        "Disponible en acabados sólidos y traslúcidos UV"
+      ],
+      "pros": [
+        "Se clava literalmente en la frente, el cuello o el dorso de la mano",
+        "Gira de forma hipnótica sin vibrar en el aire",
+        "Excelente relación tamaño-peso para que el público vea bien cada patrón"
+      ],
+      "cons": [
+        "El tamaño de 75 mm exige manos medianas o grandes para sostener dos en una mano",
+        "Si se perfora accidentalmente con un objeto punzante no tiene reparación sencilla"
+      ],
+      "analysis": "La Play Sil-X es una de las patentes más ingeniosas del equipamiento circense moderno. En lugar de rellenarse con granulado sólido o mijo, la esfera aloja aproximadamente un tercio de su volumen en silicona líquida densa de grado alimentario. Cuando la pelota vuela, el líquido acompaña el movimiento; en el instante en que toca tu palma o tu frente, la silicona se asienta en la base, bajando el centro de gravedad y anulando el rebote. Esta física convierte a la Sil-X de 75 mm en una herramienta formidable para mezclar malabares técnicos con manipulaciones de contact, equilibrios en el pie o rodamientos por los brazos. Su tamaño generoso aporta una presencia escénica impecable.",
+      "queryES": "Play Sil-X 75mm pelotas malabares",
+      "queryUS": "Play Sil-X 75mm juggling balls"
+    },
+    {
+      "name": "Play Prima One-Piece",
+      "badge": "Mejor Opción para Escuelas",
+      "bestFor": "Talleres escolares, niños y primeros pasos con clavas",
+      "weightSpec": "205 g c/u",
+      "sizeSpec": "50 cm · Cuerpo único sin tornillos",
+      "materialSpec": "Polietileno rotomoldeado de una sola pieza",
+      "levelSpec": "Principiante y Educativo",
+      "priceRange": "42–52 € / USD (set de 3)",
+      "keySpecs": [
+        "Construcción monolítica sin partes desmontables ni bordes afilados",
+        "Peso contenido de 205 g para evitar fatiga en antebrazos",
+        "Longitud ligeramente reducida de 50 cm",
+        "Resistencia extrema a pisotones y golpes contra paredes"
+      ],
+      "pros": [
+        "Precio mucho más accesible que una clava multipieza",
+        "Indestructible en entornos escolares o parques infantiles",
+        "Ideal para aprender la cascada básica de 3 clavas"
+      ],
+      "cons": [
+        "Mango rígido sin acolchado que puede cansar en sesiones de más de una hora",
+        "Menor precisión de equilibrado que una PX3"
+      ],
+      "analysis": "La Play Prima demuestra que no hace falta gastar cien euros para empezar con clavas fiables. Fabricada en Italia mediante rotomoldeo en una sola pieza de polietileno de alta tenacidad, elimina tornillos, tapones y juntas que puedan aflojarse tras cientos de caídas en manos novatas. Con 205 gramos y 50 centímetros de longitud total, resulta menos intimidante que una clava profesional estándar de 52 cm, facilitando que adolescentes y adultos principiantes controlen el primer giro simple sin golpearse los nudillos. No ofrece la amortiguación de mango de la línea PX3, pero para aprender la mecánica del lanzamiento vertical y los primeros passing básicos cumple con solvencia total.",
+      "queryES": "Play Prima clavas malabares",
+      "queryUS": "Play Prima one piece juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-modular-play-juggling",
+      "heading": "La filosofía modular italiana de Play Juggling.",
+      "level": 2,
+      "paragraphs": [
+        "Fundada en Italia a principios de la década de 2000, Play Juggling transformó la fabricación de material circense al sustituir los procesos artesanales con madera torneada por ingeniería de polímeros rotomoldeados y componentes estandarizados. Su laboratorio de diseño en Europa trabaja codo con codo con malabaristas de escena y récords mundiales para calibrar espesores de pared, durezas Shore y tolerancias de peso al gramo.",
+        "La gran ventaja de entrar en su catálogo es la compatibilidad cruzada. Una clava Sirius, Quantum o Lotus comparte la misma arquitectura interna de tornillería métrica, arandelas, topes de goma y pomos intercambiables. Si después de dos temporadas prefieres cambiar la sensación del mango liso por uno envuelto, o pasar de colores neón a blanco escenario, solo necesitas adquirir los repuestos sueltos en lugar de renovar el juego completo."
+      ],
+      "bullets": [
+        "Fabricación 100% italiana con control de densidad en cada lote de PVC y polietileno.",
+        "Repuestos individuales disponibles para pomos, protectores superiores, cuerpos y almas.",
+        "Colores reactivos a luz ultravioleta (UV) pensados para espectáculos en sala oscura."
+      ]
+    },
+    {
+      "id": "diferencias-px3-y-px4-sirius-quantum",
+      "heading": "Clavas PX3 vs PX4 y la elección entre Sirius y Quantum.",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la gama profesional de Play existen dos decisiones independientes: el material del tubo central (PX3 o PX4) y la silueta exterior del cuerpo (Sirius, Quantum o Albatros). El alma PX3 utiliza un cilindro de PVC técnico desarrollado específicamente para flexionarse milímetros ante impactos fuertes y recuperar su rectitud al instante. Esto protege tanto el propio malabar como las manos en recepciones bruscas de cinco o siete clavas.",
+        "Por su parte, el alma PX4 incorpora un compuesto de fibra de carbono y vidrio que replica la rigidez seca y la respuesta inmediata de la madera tradicional, pero sin riesgo de rotura ni absorción de humedad. Si combinas cualquiera de estas almas con el cuerpo Sirius, obtendrás un centro de gravedad retrasado y giro veloz; si eliges Quantum, tendrás un perfil más largo con rotación pausada y mayor superficie visual."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si vienes de pelotas y estás dando el salto a tres y cuatro clavas, la combinación PX3 Sirius con mango envuelto ofrece la curva de aprendizaje más amable para tus manos y muñecas."
+      }
+    },
+    {
+      "id": "pelotas-mmx-vs-sil-x",
+      "heading": "Pelotas MMX frente a Sil-X: mijo o silicona líquida.",
+      "level": 2,
+      "paragraphs": [
+        "En pelotas de malabares, Play Juggling evitó competir en el saturado mercado de las beanbags cosidas a mano y apostó por el rotomoldeo híbrido. La serie MMX (disponible en 62 mm, 67 mm y 70 mm) introduce mijo seleccionado dentro de una esfera blanda que nunca pierde su forma redondeada. El resultado es un tacto híbrido que se adapta a la palma al apretar, pero mantiene la limpieza aerodinámica de una pelota de escenario.",
+        "La línea Sil-X (75 mm y 78 mm, además de la Sil-X Implosion traslúcida) da un paso más allá al sustituir el grano sólido por silicona líquida de alta viscosidad. Al no haber fricción entre semillas internas, la pelota rota con suavidad absoluta y se estabiliza en cualquier superficie corporal al instante. Incluso permite rebotes ligeros y controlados sobre suelos lisos si se lanza con ángulo suave, algo imposible con el mijo."
+      ],
+      "bullets": [
+        "MMX 62 mm (110 g): recomendada para manos pequeñas o intentos de 6 y 7 pelotas.",
+        "MMX 67 mm (130 g): medida universal para entrenamiento diario y trucos técnicos.",
+        "Sil-X 75 mm (150 g): idónea para escenario, head bounces y estilos fluidos."
+      ]
+    },
+    {
+      "id": "aros-platos-chinos-y-accesorios-play",
+      "heading": "Aros, platos chinos y otros accesorios del catálogo.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las clavas y pelotas acaparan la fama de la marca, Play también produce aros de polipropileno con bordes redondeados (Ghibli y estándar de 32 cm y 40 cm) que evitan cortes en los dedos durante las capturas rápidas de cinco o seis aros. Su perfil ligeramente más grueso en el borde exterior aporta estabilidad frente a rachas de viento en calle.",
+        "En platos chinos, la marca italiana fabrica modelos en polímero translúcido flexible con base cónica profunda y varillas de madera o fibra desmontables. Son prácticamente inmunes a las grietas cuando caen desde tres metros de altura en parques, convirtiéndose en material habitual de compañías de circo social y escuelas juveniles."
+      ]
+    },
+    {
+      "id": "como-verificar-autenticidad-y-elegir-en-amazon",
+      "heading": "Cómo acertar al comprar Play Juggling en Amazon.",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar productos de Play Juggling en Amazon España o Amazon USA, presta atención al formato de venta. Las pelotas MMX y Sil-X suelen comercializarse en packs de tres unidades con bolsa de malla o caja de cartón, mientras que las clavas PX3 y PX4 se venden con frecuencia por unidad para que el malabarista pueda combinar colores en su set.",
+        "Verifica siempre en la ficha técnica el diámetro exacto de las pelotas (62, 67 o 75 mm) y el tipo de mango de las clavas (smooth liso o wrapped envuelto). Un set equilibrado empieza por definir si priorizas la portabilidad y velocidad de entrenamiento (MMX + Sirius) o el impacto visual en actuaciones (Sil-X + Quantum)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu equipo Play Juggling.",
+    "paragraphs": [
+      "Antes de añadir al carrito, define tu disciplina principal y el entorno donde entrenas con mayor frecuencia. Si practicas en exteriores sobre asfalto o patios escolares, huye de las pelotas de tela y apuesta sin dudar por las Play MMX de 67 mm o las clavas Prima y PX3 Sirius: resistirán la abrasión, la humedad del césped y los impactos repetidos sin deformarse ni abrirse por las costuras.",
+      "Para malabaristas que ya dominan patrones de cuatro o cinco objetos y preparan rutinas frente a público, la combinación de Play Sil-X 75 mm en colores flúor o blancos junto a clavas PX3 Quantum maximiza la visibilidad a distancia. Recuerda comprobar si el anuncio incluye una unidad o un juego de tres clavas para ajustar correctamente tu presupuesto final."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre las clavas Play PX3 y PX4?",
+      "answer": "La diferencia reside exclusivamente en el tubo interno o alma de la clava. La PX3 monta un alma de PVC flexible que absorbe los impactos y resulta virtualmente irrompible, con un tacto ligeramente amortiguado al capturar. La PX4 utiliza un alma de fibra de carbono y vidrio que elimina esa flexión, ofreciendo la respuesta rígida y seca de la madera pero con mayor resistencia y ligereza."
+    },
+    {
+      "question": "¿Las pelotas Play Sil-X sirven para malabares de rebote?",
+      "answer": "No son pelotas de rebote puro como las de caucho macizo o silicona sólida, aunque su carcasa blanda permite ejecutar rebotes bajos y controlados sobre suelo muy liso. Su fuerte es el malabarismo aéreo clásico combinado con manipulaciones de contact y equilibrios, donde la silicona líquida interna baja el centro de gravedad al instante."
+    },
+    {
+      "question": "¿Qué tamaño de Play MMX es mejor para empezar: 62 mm o 67 mm?",
+      "answer": "Para adolescentes y adultos con mano de tamaño estándar, la Play MMX de 67 mm y 130 gramos es la medida más recomendable, ya que llena bien la palma y resulta cómoda de atrapar desde el primer día. La versión de 62 mm y 110 gramos es ideal para niños pequeños o para malabaristas avanzados que entrenan patrones de seis y siete pelotas."
+    },
+    {
+      "question": "¿Son intercambiables los repuestos entre PX3 Sirius y Quantum?",
+      "answer": "Sí, casi todos los componentes son compatibles entre ambos modelos. Comparten los mismos topes superiores de goma EVA, pomos inferiores, tornillos, arandelas y mangos. Lo único que cambia es la forma de la campana exterior del cuerpo, por lo que puedes reparar o personalizar tu set fácilmente con recambios oficiales de Play."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

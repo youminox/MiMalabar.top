@@ -1,0 +1,273 @@
+{
+  "id": 81,
+  "slug": "play-sil-x-75mm-pelotas-malabares",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pelotas-de-malabares",
+  "title": "Play Sil-X 75 mm: Análisis de la Pelota Rusa de Silicona Líquida",
+  "metaDescription": "Analizamos la Play Sil-X 75 mm (130 g, relleno 1/3 silicona líquida): centro de gravedad bajo, estabilidad en lanzamientos altos y trucos de pies.",
+  "primaryKeyword": "play sil-x 75mm pelotas malabares",
+  "secondaryKeywords": [
+    "pelotas silicona liquida play",
+    "sil-x 75mm 130g",
+    "pelotas rusas escenario"
+  ],
+  "searchIntentSummary": "Análisis profundo de modelo específico play sil-x 75mm pelotas malabares disponible en Amazon.",
+  "amazonBrandsModels": [
+    "Play Sil-X 75mm",
+    "Play MMX 67mm",
+    "Play Sil-X Implosion"
+  ],
+  "propSpecBadge": {
+    "discipline": "Pelotas rusas / Escenario",
+    "weight": "130 g por pelota",
+    "dimensions": "75 mm de diámetro",
+    "material": "PVC blando + 1/3 silicona líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "11 min de lectura",
+  "wordCount": 2197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Play Sil-X 75 mm es una pelota rusa de referencia fabricada en Italia con carcasa de PVC flexible y un relleno parcial de silicona líquida (un tercio del volumen) que suma 130 gramos. Ese núcleo fluido rebaja el centro de gravedad al instante, frena los rebotes en mano y aporta una visibilidad sobresaliente en escenario para lanzamientos altos, atrapadas en pies y números de 3 a 7 bolas.",
+  "comparisonTable": {
+    "caption": "Ficha técnica y comparativa directa de la Play Sil-X 75 mm frente a sus rivales de Play Juggling.",
+    "headers": [
+      "Modelo",
+      "Diámetro y peso",
+      "Relleno interno",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Play Sil-X 75 mm",
+        "75 mm · 130 g",
+        "1/3 silicona líquida",
+        "Escenario, 3-5 bolas, trucos de pies y equilibrio"
+      ],
+      [
+        "Play MMX 67 mm",
+        "67 mm · 135 g",
+        "Semillas de mijo",
+        "Números técnicos, 5-7 bolas y práctica diaria"
+      ],
+      [
+        "Play Sil-X Implosion",
+        "78 mm · 150 g",
+        "1/3 silicona líquida de color",
+        "Escenario con foco visual e iluminación UV"
+      ],
+      [
+        "Play Sil-X 67 mm (referencia)",
+        "67 mm · 100 g",
+        "1/3 silicona líquida",
+        "Manos pequeñas, multiplex y 5+ bolas rápidas"
+      ],
+      [
+        "Carcasa Play Sil-X 75 mm",
+        "PVC blando mate",
+        "Tapón sellado sin costura",
+        "Lavable con agua y jabón neutro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Sil-X 75mm",
+      "badge": "Referencia Rusa de Escenario",
+      "bestFor": "Malabaristas de escenario, trucos de equilibrio y lanzamientos altos",
+      "weightSpec": "130 g c/u",
+      "sizeSpec": "75 mm · Carcasa sin costuras",
+      "materialSpec": "PVC suave + silicona líquida",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "36–44 € / USD (set de 3)",
+      "keySpecs": [
+        "Relleno de 1/3 de silicona líquida de grado alimentario",
+        "Diámetro de 75 mm con alta presencia visual a distancia",
+        "Tapón invisible termosellado para rodamientos limpios",
+        "Colores sólidos y reactivos bajo luz UV"
+      ],
+      "pros": [
+        "Aterrizaje muerto en la palma gracias al desplazamiento fluido de la silicona",
+        "Estabilidad superior en equilibrios sobre cabeza, cuello y empeine",
+        "Superficie lavable que no absorbe sudor ni polvo del suelo"
+      ],
+      "cons": [
+        "Los 75 mm resultan voluminosos en lanzamientos de 6 o 7 pelotas",
+        "En multiplex rápidos puede sentirse un ligero latigazo interno"
+      ],
+      "analysis": "La Play Sil-X 75 mm resuelve el gran problema de las pelotas rusas artesanales llenas de arena o sal: la pérdida de forma con los impactos y el ruido al girar. Al sustituir el granulado sólido por silicona líquida no tóxica, el centro de gravedad se desplaza de forma homogénea hacia la parte inferior cada vez que la pelota toca la mano, absorbiendo la energía cinética sin rebote. Sus 75 mm de diámetro y 130 gramos ofrecen una inercia muy noble en lanzamientos altos (siteswap 5, 7 o 9) y facilitan enormemente los stalls en el dorso de la mano, el codo o la puntera del pie. En comparación con la versión de 67 mm, esta talla de 75 mm sacrifica algo de compacidad en la recogida de tres bolas en una sola mano, pero gana un aplomo visual en teatro y calle que pocas esferas de PVC igualan.",
+      "queryES": "Play Sil-X 75mm pelotas malabares",
+      "queryUS": "Play Sil-X 75mm juggling balls"
+    },
+    {
+      "name": "Play MMX 67mm",
+      "badge": "Alternativa Técnica de Mijo",
+      "bestFor": "Números técnicos rápidos y progresión a 5 pelotas",
+      "weightSpec": "135 g c/u",
+      "sizeSpec": "67 mm · Carcasa híbrida",
+      "materialSpec": "PVC flexible + semillas de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "30–38 € / USD (set de 3)",
+      "keySpecs": [
+        "Diámetro compacto de 67 mm apto para cualquier mano",
+        "Relleno tradicional de mijo dentro de carcasa de PVC",
+        "Comportamiento intermedio entre beanbag y pelota de escenario",
+        "Tapón embutido resistente a caídas repetidas"
+      ],
+      "pros": [
+        "Mucho más cómoda para sostener dos o tres pelotas en una mano",
+        "Cero vibración interna en lanzamientos multiplex y rebotes rápidos",
+        "Mantiene la esfericidad perfecta incluso tras meses de uso"
+      ],
+      "cons": [
+        "No ofrece el efecto de anclaje fluido de la silicona en equilibrios",
+        "Menor visibilidad en escenarios grandes que una bola de 75 mm"
+      ],
+      "analysis": "La Play MMX 67 mm comparte la filosofía de carcasa blanda de la familia Play, pero sustituye la silicona líquida por semillas de mijo calibradas. Eso la convierte en el puente ideal para quienes vienen de pelotas de tela (beanbags) y buscan una esfera lavable que no se deforme. Frente a la Sil-X 75 mm, sus 67 mm permiten cerrar patrones de 5 bolas con menos choques en el aire y facilitan los lanzamientos cruzados de muñeca sin forzar la apertura de los dedos.",
+      "queryES": "Play MMX 67mm pelotas malabares",
+      "queryUS": "Play MMX 67mm juggling balls"
+    },
+    {
+      "name": "Play Sil-X Implosion",
+      "badge": "Versión Visual Translúcida",
+      "bestFor": "Espectáculos con foco de luz y efectos de contraste",
+      "weightSpec": "150 g c/u",
+      "sizeSpec": "78 mm · Carcasa cristalina",
+      "materialSpec": "PVC transparente + silicona de color",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "42–52 € / USD (set de 3)",
+      "keySpecs": [
+        "Carcasa transparente que deja ver el movimiento del líquido",
+        "Mayor diámetro (78 mm) y peso (150 g) para contacto ligero",
+        "Efecto óptico de nivel constante durante giros y aislamientos",
+        "Sellado hermético de alta resistencia"
+      ],
+      "pros": [
+        "Impacto estético muy superior bajo focos frontales o luz negra",
+        "El peso extra de 150 g estabiliza lanzamientos en exteriores con brisa",
+        "Permite combinar técnicas de lanzamiento con ilusiones de contacto"
+      ],
+      "cons": [
+        "Los 78 mm fatigan antes el antebrazo en sesiones de resistencia",
+        "La carcasa transparente muestra antes los microarañazos del asfalto"
+      ],
+      "analysis": "La Play Sil-X Implosion lleva el concepto de la Sil-X 75 mm hacia el terreno visual y del contact juggling básico. Al emplear una cubierta totalmente transparente y una silicona pigmentada en su interior, el público percibe el desplazamiento del líquido en cada parábola. Sus 78 mm y 150 gramos la hacen algo más pesada y exigente en sesiones largas de cascada de 5 bolas, pero para rutinas coreografiadas de 3 o 4 pelotas aporta una lectura escénica difícil de igualar.",
+      "queryES": "Play Sil-X Implosion pelotas malabares",
+      "queryUS": "Play Sil-X Implosion juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-fisica-silicona",
+      "heading": "Construcción y física del relleno de silicona líquida.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de la Play Sil-X 75 mm reside en la combinación entre una pared de PVC rotomoldeado de grosor medio y un volumen exacto de silicona líquida equivalente a un tercio de la esfera. Cuando la pelota gira en el aire, la viscosidad controlada del fluido evita que chapotee de forma errática como ocurriría con agua o aceite ligero. En cambio, durante el descenso, la masa se asienta en el hemisferio inferior y llega a tu mano con el centro de gravedad desplazado hacia abajo.",
+        "En términos biomecánicos, este comportamiento reduce el pico de fuerza que deben aplicar los flexores de los dedos para frenar la bola. La pelota parece quedar clavada en la palma sin rebotar hacia afuera, algo que se nota especialmente al corregir lanzamientos ligeramente desviados en la parte trasera del plano frontal. Además, el tapón de llenado queda enrasado con la superficie mediante termosellado, por lo que no interrumpe los rodamientos por brazos o pecho."
+      ],
+      "bullets": [
+        "Viscosidad calibrada que evita el efecto péndulo brusco en giros rápidos.",
+        "Carcasa de PVC libre de ftalatos con tacto ligeramente adherente en seco.",
+        "Diámetro de 75 mm optimizado para lectura escénica a más de 15 metros."
+      ],
+      "callout": {
+        "label": "Nota técnica de laboratorio",
+        "text": "En invierno o por debajo de 8 °C, el PVC se vuelve algo más rígido y la silicona aumenta su viscosidad. Basta con calentar las pelotas entre las manos durante treinta segundos antes de empezar para recuperar el tacto blando habitual."
+      }
+    },
+    {
+      "id": "rendimiento-escenario-y-lanzamientos",
+      "heading": "Rendimiento en escenario, lanzamientos altos y trucos de pies.",
+      "level": 2,
+      "paragraphs": [
+        "Donde la Play Sil-X 75 mm brilla con luz propia es en el trabajo escénico de 3 y 4 pelotas, así como en secuencias combinadas con stalls corporales. Al atrapar una pelota sobre el empeine del pie, la nuca o la frente, el líquido se nivela en milisegundos y crea una base estable que perdona pequeñas inclinaciones. Si has intentado hacer kick-ups (patadas de rescate) con pelotas rellenas de aire o mijo muy blando, notarás de inmediato que la Sil-X sale despedida con una trayectoria mucho más predecible.",
+        "En lanzamientos altos —como un 531 alto, pirouettes de 360 grados bajo tres bolas o flashes de 5 pelotas— sus 130 gramos cortan el aire con solvencia sin resultar pesados para las muñecas. El tamaño de 75 mm también ayuda a que el público distinga con claridad los cruces y las cascadas inversas incluso en salas con iluminación lateral."
+      ],
+      "bullets": [
+        "Excelente respuesta en patadas (kick-ups) y atrapadas en empeine.",
+        "Trayectorias limpias en exteriores con viento moderado gracias a los 130 g.",
+        "Buen contraste cromático en colores flúor y blanco mate."
+      ]
+    },
+    {
+      "id": "comparativa-frente-a-mmx-e-implosion",
+      "heading": "Play Sil-X 75 mm frente a Play MMX 67 mm y Sil-X Implosion.",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo de Play Juggling existen dos alternativas que suelen generar dudas al momento de comprar en Amazon. La primera es la Play MMX 67 mm: aunque pesa prácticamente lo mismo (135 g frente a 130 g), su diámetro menor y su relleno de mijo la orientan a un malabarismo más técnico y denso. Si tu objetivo principal es consolidar 5 pelotas en cascada continua o practicar siteswaps rápidos con muchos multiplex, la MMX de 67 mm resulta más ágil y cansa menos los dedos al sostener tres bolas en una mano.",
+        "La segunda alternativa es la Play Sil-X Implosion de 78 mm y 150 g. Comparte el principio de silicona líquida, pero su carcasa transparente añade 20 gramos extra y 3 mm de diámetro. Esa diferencia convierte a la Implosion en una pieza más orientada a espectáculos con focos donde el líquido visible genera un efecto hipnótico, mientras que la Sil-X 75 mm opaca mantiene un equilibrio más polivalente entre visibilidad, peso contenido y durabilidad superficial."
+      ],
+      "bullets": [
+        "Elige Sil-X 75 mm si priorizas escenario, stalls, patadas y 3-5 pelotas vistosas.",
+        "Elige MMX 67 mm si buscas velocidad, multiplex y manos más compactas.",
+        "Elige Sil-X Implosion si trabajas bajo focos directos y quieres impacto visual transparente."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí y para quién no conviene esta pelota.",
+      "level": 2,
+      "paragraphs": [
+        "Conviene sin reservas a malabaristas de nivel intermedio o avanzado que actúan en calle, teatro o eventos y necesitan una pelota rusa industrial que no pierda peso ni se agriete en la zona del tapón. También es una opción fantástica para quienes disfrutan mezclando malabares de lanzamiento con equilibrios de cabeza, rodamientos suaves por el brazo y atrapadas con los pies.",
+        "En cambio, no es la mejor primera pelota si tienes manos pequeñas, si estás empezando desde cero en casa sobre suelo de parquet o si tu meta inmediata son los números altos de 6 y 7 bolas. Con 75 mm de diámetro, guardar tres bolas en una sola mano al inicio o al final de una rutina exige una apertura palmar amplia; para esos casos, una beanbag de 62-65 mm o la propia Sil-X en su versión de 67 mm te dará mayor control."
+      ],
+      "bullets": [
+        "Recomendada para manos medianas o grandes en rutinas de 3 a 5 bolas.",
+        "Menos indicada para niños menores de 10 años por el diámetro de 75 mm.",
+        "En suelos rugosos de asfalto conviene limpiar el polvo tras cada sesión."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-durabilidad-pvc",
+      "heading": "Mantenimiento del PVC y vida útil real del sellado.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de la Play Sil-X 75 mm frente a las pelotas rusas caseras fabricadas con pelotas de piscina rellenas de sal es la resistencia estructural de su pared. El PVC empleado por Play soporta miles de caídas sin ovalarse ni desarrollar arrugas permanentes, siempre que no se almacenen aplastadas bajo objetos pesados o expuestas al sol directo dentro del maletero en verano.",
+        "Para mantener el agarre original, basta con lavarlas periódicamente con agua tibia y unas gotas de jabón neutro, secándolas con un paño de microfibra sin pelusa. Evita alcoholes, acetonas o disolventes agresivos, ya que resecan los plastificantes del PVC y vuelven la superficie resbaladiza. Con este cuidado básico, un juego de Sil-X 75 mm supera con facilidad varios años de ensayos diarios."
+      ],
+      "bullets": [
+        "Lavado rápido con agua jabonosa tras entrenar en parques o plazas.",
+        "Almacenamiento en bolsa transpirable lejos de radiadores o calor extremo.",
+        "Tapón termosellado sin fugas incluso tras impactos fuertes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar al comprar las Play Sil-X 75 mm.",
+    "paragraphs": [
+      "Antes de añadir tu juego a la cesta en Amazon, confirma dos detalles esenciales: el diámetro exacto (75 mm frente a la variante de 67 mm) y si el paquete incluye tres unidades individuales o una sola pelota de repuesto. Muchos compradores confunden la ficha de unidad suelta con el set de trío, por lo que revisar el desglose del vendedor evita sorpresas al abrir la caja. Si planeas trabajar 4 o 5 pelotas a medio plazo, adquirir cuatro o cinco unidades del mismo lote garantiza que el tono cromático y la dureza del PVC sean idénticos desde el primer día.",
+      "En cuanto al color, el blanco mate y el amarillo flúor ofrecen la máxima lectura contra fondos oscuros de teatro o arbolado urbano, mientras que el naranja y el rojo destacan muy bien sobre cielos nublados. Si actúas bajo luz negra (UV), las variantes fluorescentes de Play reaccionan con gran intensidad sin necesidad de baterías ni mantenimiento electrónico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Play Sil-X 75 mm rueda mucho si se cae al suelo?",
+      "answer": "Al tener un tercio de silicona líquida en su interior, la pelota frena mucho antes que una esfera hueca o una pelota de escenario tradicional, pero al ser rígida y redonda rodará algo más que una beanbag blanda de mijo. En suelos ligeramente inclinados conviene tener un perímetro despejado."
+    },
+    {
+      "question": "¿Se puede usar la Play Sil-X 75 mm para aprender desde cero?",
+      "answer": "Es posible si tienes manos medianas o grandes, aunque para los primeros días de cascada de tres bolas resulta más cómoda una beanbag de 62-67 mm que no ruede al caer. La Sil-X 75 mm se disfruta mucho más una vez dominas la cascada básica."
+    },
+    {
+      "question": "¿La silicona líquida del interior es tóxica o puede fugarse?",
+      "answer": "Play Juggling utiliza silicona líquida inerte no tóxica y sella el orificio con un tapón embutido térmicamente. En condiciones normales de lanzamiento y caídas sobre suelo urbano no presenta fugas, aunque debe evitarse el contacto con objetos punzantes."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Sil-X 75 mm y la Sil-X 67 mm?",
+      "answer": "La versión de 75 mm pesa 130 gramos y prioriza la visibilidad escénica, los equilibrios y los lanzamientos altos. La versión de 67 mm pesa alrededor de 100 gramos y resulta más manejable para manos pequeñas, multiplex y patrones de 5 o más bolas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

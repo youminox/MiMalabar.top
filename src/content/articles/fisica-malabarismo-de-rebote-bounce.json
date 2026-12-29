@@ -1,0 +1,221 @@
+{
+  "id": 214,
+  "slug": "fisica-malabarismo-de-rebote-bounce",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Malabarismo de Rebote (Bounce Juggling): Fuerza vs Elevación",
+  "metaDescription": "Diferencias entre rebote por elevación (lift bounce) y rebote forzado (force bounce), lectura de superficies duras y patrones con 3 a 5 pelotas.",
+  "primaryKeyword": "tecnica bounce juggling rebote",
+  "secondaryKeywords": [
+    "tecnica bounce juggling rebote",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre tecnica bounce juggling rebote.",
+  "amazonBrandsModels": [
+    "Play G-Force Bounce"
+  ],
+  "propSpecBadge": {
+    "discipline": "Bounce Juggling (Rebote)",
+    "weight": "120–165 g por pelota",
+    "dimensions": "63–68 mm · 85–90 % de rebote",
+    "material": "Silicona pura de alta restitución"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1635,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el malabarismo de rebote existen dos técnicas opuestas: el force bounce (rebote forzado), donde lanzas la pelota hacia el suelo con aceleración descendente para conseguir ritmo rápido y control en números altos, y el lift bounce (rebote por elevación), donde lanzas primero hacia arriba en un arco suave para que la pelota caiga y rebote por gravedad, creando un tempo más lento y visual.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Force Bounce y Lift Bounce en malabares de rebote.",
+    "headers": [
+      "Parámetro",
+      "Force Bounce (Forzado)",
+      "Lift Bounce (Elevación)",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "Dirección de salida",
+        "Directa hacia el suelo (hacia abajo)",
+        "Arco ascendente previo hacia arriba",
+        "Force para velocidad; Lift para fluidez"
+      ],
+      [
+        "Tempo y ritmo",
+        "Rápido, percusivo y constante",
+        "Lento, amplio y con doble cadencia",
+        "5+ pelotas en Force; 3–4 en Lift"
+      ],
+      [
+        "Margen de error angular",
+        "Muy sensible al ángulo del suelo",
+        "Más tolerante en lanzamientos bajos",
+        "Exige suelo plano y rígido en ambos"
+      ],
+      [
+        "Altura de recepción",
+        "A la altura de la cintura o pecho",
+        "A la altura de la cintura",
+        "Recepción activa absorbiendo inercia"
+      ],
+      [
+        "Desgaste físico",
+        "Mayor carga en muñeca y antebrazo",
+        "Movimiento más amplio de hombro",
+        "Alternar estilos en sesiones largas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play G-Force Bounce",
+      "badge": "Estándar Profesional",
+      "bestFor": "Malabaristas de rebote que buscan restitución del 90 % y trayectoria limpia desde 3 hasta 7 pelotas.",
+      "weightSpec": "155 g (versión 68 mm)",
+      "sizeSpec": "68 mm de diámetro",
+      "materialSpec": "Silicona sólida de grado técnico",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "18–24 € / USD por unidad",
+      "keySpecs": [
+        "Índice de rebote superior al 88–90 % sobre suelo duro",
+        "Silicona maciza sin cámara de aire que se desinfle",
+        "Superficie lisa lavable con agua y jabón neutro",
+        "Peso constante de 155 g ideal para force bounce"
+      ],
+      "pros": [
+        "Rebote uniforme sin desviaciones causadas por costuras o válvulas",
+        "El peso de 155 g corta ligeras corrientes de aire y da firmeza al lanzar contra el suelo",
+        "Larga vida útil frente a grietas o deformaciones térmicas"
+      ],
+      "cons": [
+        "El polvo del suelo se adhiere con facilidad a la silicona si no se limpia tras entrenar",
+        "Inversión por unidad notablemente mayor que pelotas de PVC hueco"
+      ],
+      "analysis": "Para dominar la física del rebote necesitas una pelota con coeficiente de restitución predecible. Las Play G-Force de silicona maciza devuelven cerca del 90 % de la altura de caída sobre granito o madera dura, superando con creces a las pelotas de caucho económico o PVC hinchable. Su masa de 155 g en 68 mm permite imprimir fuerza descendente limpia en force bounce de 5 pelotas sin que la muñeca sufra rebotes imprecisos al atrapar.",
+      "queryES": "Play G-Force Bounce pelotas rebote malabares",
+      "queryUS": "Play G-Force Bounce juggling balls"
+    },
+    {
+      "name": "Henrys Silicone Bounce 65mm",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Manos medianas y patrones combinados de rebote y lanzamiento aéreo.",
+      "weightSpec": "140 g por pelota",
+      "sizeSpec": "65 mm de diámetro",
+      "materialSpec": "Silicona alemana de alta elasticidad",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "16–22 € / USD por unidad",
+      "keySpecs": [
+        "Diámetro compacto de 65 mm para sujetar 3 pelotas en una mano",
+        "Acabado de silicona de alto agarre",
+        "Rebote estable en temperaturas entre 10 y 35 °C",
+        "Disponible en colores flúor visibles en escenario"
+      ],
+      "pros": [
+        "Tamaño excelente para salidas de 5 y 6 pelotas desde una mano",
+        "Comportamiento muy equilibrado tanto en force bounce como en lift bounce",
+        "Gran precisión dimensional entre lotes"
+      ],
+      "cons": [
+        "Al ser ligeramente más ligera que una de 68 mm, exige buena técnica en 5+ pelotas",
+        "También atrae pelusa si cae fuera de la zona limpia"
+      ],
+      "analysis": "Quienes alternan malabarismo aéreo tradicional con secuencias de rebote encuentran en las Henrys de 65 mm un compromiso muy cómodo. Sus 140 g permiten lanzar en lift bounce sin fatigar el hombro y conservar un control firme en la mano al recoger dos o tres pelotas juntas al inicio y final de la rutina.",
+      "queryES": "Henrys silicone bounce 65mm malabares",
+      "queryUS": "Henrys silicone bounce juggling ball 65mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-coeficiente-restitucion",
+      "heading": "La física del rebote: coeficiente de restitución y pérdida de energía.",
+      "level": 2,
+      "paragraphs": [
+        "Todo malabarismo de rebote obedece al coeficiente de restitución entre la pelota y la superficie. Una pelota de silicona profesional alcanza alrededor de un 85–90 % de restitución sobre mármol, terrazo o madera maciza bien asentada: si la dejas caer desde 100 centímetros sin impulso, subirá hasta unos 88 centímetros. Ese 12 % de energía perdida en forma de calor y deformación es exactamente lo que debes compensar con tu lanzamiento en cada ciclo.",
+        "La temperatura también altera este comportamiento. En invierno o en locales muy fríos, la silicona se vuelve más rígida y pierde parte de su elasticidad temporalmente, obligándote a aplicar un poco más de impulso. Por el contrario, sobre una tarima flotante con cámara de aire debajo, el suelo absorbe energía al vibrar y la pelota regresa más baja y con un ángulo impredecible."
+      ],
+      "bullets": [
+        "Suelos ideales: hormigón pulido, granito, mármol, gres compacto o escenario de madera maciza sobre vigas.",
+        "Suelos problemáticos: tarima flotante blanda, césped, goma EVA, moqueta o asfalto rugoso.",
+        "Una simple junta de baldosa de 3 mm puede desviar la pelota 15 centímetros fuera de tu mano."
+      ]
+    },
+    {
+      "id": "force-bounce-tecnica-y-ventajas",
+      "heading": "Force Bounce: por qué es el estándar para 5 o más pelotas.",
+      "level": 2,
+      "paragraphs": [
+        "En el force bounce lanzas la pelota directamente hacia abajo contra el suelo, imprimiendo velocidad inicial con la muñeca y el antebrazo. Como la pelota viaja rápido en el tramo descendente y pierde velocidad al subir después del bote, alcanza el punto más alto (ápice) prácticamente parada justo delante de tus manos. Ese instante de velocidad casi nula en el ápice facilita enormemente la recepción limpia.",
+        "Esta característica convierte al force bounce en la técnica dominante para malabarismo de números (5, 6, 7 o más pelotas). Al tener las pelotas menos tiempo acumulado en el aire por unidad de altura, los cruces en cascada o fuente son más compactos, el ritmo se acelera y puedes corregir pequeñas desviaciones acercando o alejando la mano en la parte superior del arco."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "En force bounce, no empujes la pelota desde la altura del hombro; suéltala a la altura del pecho o la cintura con un gesto corto y elástico de muñeca apuntando al punto exacto del suelo entre tus pies."
+      }
+    },
+    {
+      "id": "lift-bounce-cadencia-y-estilo",
+      "heading": "Lift Bounce: cuándo elegir el rebote por elevación.",
+      "level": 2,
+      "paragraphs": [
+        "El lift bounce funciona al revés: lanzas la pelota hacia arriba en un arco suave, dejas que caiga por acción exclusiva de la gravedad, bote en el suelo y vuelva a subir hasta tu mano contraria. Aunque resulta menos eficiente para 6 o 7 pelotas porque la velocidad de impacto al suelo es limitada, genera una cadencia pausada muy expresiva en escena y permite combinar lanzamientos aéreos normales con rebotes dentro de un mismo siteswap.",
+        "Además, el lift bounce permite realizar efectos visuales llamativos como lanzar una pelota alta por encima de la cabeza para que rebote una sola vez y llegue con fuerza hasta tus manos, o ejecutar patrones sincrónicos con pausas rítmicas marcadas. Para dominarlo, evita lanzar demasiado alto al principio; un arco inicial de 30 centímetros por encima de la mano suele bastar para un rebote limpio a la cintura."
+      ]
+    },
+    {
+      "id": "lectura-superficie-y-angulo-incidencia",
+      "heading": "Ángulo de incidencia y cómo compensar suelos imperfectos.",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones ideales, el ángulo con el que la pelota golpea el suelo es igual al ángulo con el que sale rebotada hacia la mano contraria. En una cascada de 3 pelotas, el punto de impacto debe formar un pequeño triángulo o línea centrada justo delante de tus pies, aproximadamente a 40–50 centímetros de tu cuerpo. Si lanzas demasiado cerca de las puntas de los zapatos, la pelota volverá pegada al abdomen y te obligará a retroceder.",
+        "Cuando entrenas en una sala con ligeras irregularidades en el suelo, el primer ejercicio antes de empezar tu rutina consiste en botar una sola pelota varias veces sobre el área elegida para detectar puntos muertos o grietas. Muchos malabaristas profesionales utilizan un pequeño tablero portátil de madera densa o mármol técnico de 80 × 80 centímetros para garantizar un rebote idéntico en cualquier escenario."
+      ]
+    },
+    {
+      "id": "progresion-3-a-5-pelotas-rebote",
+      "heading": "Progresión práctica de 3 a 5 pelotas en rebote.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de intentar 4 o 5 pelotas en rebote, domina los dos tiempos básicos con una y dos pelotas en force bounce: primero realiza 50 botes continuos con una mano manteniendo el impacto en un círculo imaginario de 15 centímetros de diámetro; después pasa a dos pelotas en intercambio alterno (siteswap 2-rebote o cascada incompleta) asegurándote de que el sonido de los impactos marque un compás uniforme.",
+        "Al pasar a 3 pelotas en cascada de rebote, mantén las manos ligeramente más separadas que en el malabarismo aéreo para no chocar en el centro del suelo. Cuando la cascada de 3 pelotas salga fluida durante un minuto sin desplazarte de sitio, entrena 4 pelotas en fuente asíncrona (dos en cada mano botando en paralelo sin cruzarse) y finalmente 55500 y 55550 con 3 y 4 pelotas para preparar la cadencia de 5."
+      ],
+      "bullets": [
+        "Semana 1: 1 y 2 pelotas en force bounce buscando sonido regular y punto fijo en el suelo.",
+        "Semana 2: Cascada de 3 pelotas combinando series de 30 s en force y 30 s en lift bounce.",
+        "Semana 3: Fuente de 4 pelotas paralela y ejercicios de flash de 5 pelotas (55555 con parada limpia)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis pelotas de rebote salen hacia los lados en vez de volver a mis manos?",
+      "answer": "Suele deberse a dos causas: estás aplicando un ligero efecto de giro (spin) al soltar la pelota con los dedos, o estás golpeando juntas entre baldosas. Suelta la pelota con la palma abierta hacia abajo sin rodar los dedos y prueba sobre una superficie continua."
+    },
+    {
+      "question": "¿Puedo aprender malabarismo de rebote con pelotas de tenis o lacrosse?",
+      "answer": "Las pelotas de lacrosse tienen buen rebote, aunque son más pesadas y duras para atrapar repetidamente. Las de tenis pierden demasiada altura (alrededor de 55–60 % de restitución) y su pelo exterior acumula suciedad. Para entrenar en serio conviene usar silicona de 85–90 % de rebote."
+    },
+    {
+      "question": "¿Cómo se limpian las pelotas de silicona cuando pierden agarre por el polvo?",
+      "answer": "Lávalas a mano con agua tibia y unas gotas de jabón neutro suave, acláralas bien y sécalas con un paño de microfibra que no suelte pelusa. Recuperarán su tacto adherente original en menos de un minuto."
+    },
+    {
+      "question": "¿Es más fácil hacer 5 pelotas en rebote que en el aire?",
+      "answer": "Para muchas personas la cascada de 5 pelotas en force bounce resulta ligeramente más accesible al principio que la aérea, porque los lanzamientos tienen menor altura total y el ápice lento facilita las recepciones. Sin embargo, exige mantener un suelo muy estable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

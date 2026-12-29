@@ -1,0 +1,197 @@
+{
+  "id": 150,
+  "slug": "introduccion-contact-poi-stalls-pendulos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Introducción al Contact Poi: Paradas (Stalls), Péndulos y Brazos",
+  "metaDescription": "Cómo detener el poi en el punto muerto superior o inferior sin rebote y aprovechar la energía gravitatoria para rodarlo sobre el antebrazo.",
+  "primaryKeyword": "contact poi stalls y pendulos",
+  "secondaryKeywords": [
+    "contact poi stalls y pendulos",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre contact poi stalls y pendulos.",
+  "amazonBrandsModels": [
+    "UltraPoi OrbPoi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Contact Poi y Flow Arts",
+    "weight": "140–185 g por cabeza",
+    "dimensions": "Cabeza de 90–100 mm · Cuerda de 60–65 cm",
+    "material": "Silicona o vinilo blando con cuerda gruesa (8–11 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1425,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar un stall limpio en contact poi sin que la cuerda rebote, debes acompañar la cabeza con la mano a la misma velocidad justo antes de llegar al punto muerto superior, inferior o horizontal, absorbiendo la inercia con un gesto suave hacia el centro. Desde esa pausa sin tensión, la gravedad inicia un péndulo natural que permite rodar la esfera por el antebrazo manteniendo el codo alineado en el plano.",
+  "comparisonTable": {
+    "caption": "Tipos de paradas (stalls) y puntos de transición en contact poi.",
+    "headers": [
+      "Tipo de Stall",
+      "Punto de detención",
+      "Dirección de acompañamiento",
+      "Transición natural"
+    ],
+    "rows": [
+      [
+        "Up-stall (superior)",
+        "12 en punto sobre el hombro",
+        "Empuje suave vertical hacia arriba",
+        "Péndulo descendente o aislamiento en el plano"
+      ],
+      [
+        "Down-stall (inferior)",
+        "6 en punto junto al muslo",
+        "Bajada de muñeca acompañando la caída",
+        "Cambio de dirección o lanzamiento de 1 giro"
+      ],
+      [
+        "Horizontal stall (in/out)",
+        "3 o 9 en punto frente al pecho",
+        "Extensión lateral paralela al suelo",
+        "Péndulo en arco inferior o brazo rodado"
+      ],
+      [
+        "Arm-roll stall (en brazo)",
+        "Parte posterior del antebrazo",
+        "Flexión de codo a 90° alineada al plano",
+        "Rodamiento hacia el hombro o salida a butterfly"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UltraPoi OrbPoi",
+      "badge": "Referencia Contact LED",
+      "bestFor": "Practicantes de contact poi y flow arts que buscan esferas blandas equilibradas para stalls, lanzamientos y rodamientos",
+      "weightSpec": "165 g c/u",
+      "sizeSpec": "95 mm · Cuerda ajustable",
+      "materialSpec": "Silicona suave de grado profesional + LED recargable",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "85–110 € / USD (par completo)",
+      "keySpecs": [
+        "Esfera de 95 mm diseñada para contact y body rolls",
+        "Silicona blanda que amortigua impactos en antebrazos y nudillos",
+        "Cuerda gruesa de baja elasticidad ideal para stalls precisos",
+        "Pomos con peso opcional para equilibrar lanzamientos y aislamientos"
+      ],
+      "pros": [
+        "Agarre adherente sobre piel y ropa durante rodamientos de brazo",
+        "Peso suficiente para sentir el punto muerto exacto del stall",
+        "Batería recargable USB sin pilas desechables"
+      ],
+      "cons": [
+        "Más voluminoso que un poi de calcetín para guardar en mochila pequeña",
+        "Requiere ajustar bien la longitud de cuerda antes de hacer péndulos bajos"
+      ],
+      "analysis": "El UltraPoi OrbPoi destaca en el aprendizaje del contact poi porque combina una esfera de silicona de 95 mm con una cuerda gruesa de baja elasticidad. En los stalls superiores y horizontales, una cuerda demasiado elástica provoca un efecto latigazo que hace rebotar la cabeza al detenerse; aquí la transmisión de fuerza es directa y predecible. Además, la textura ligeramente adherente de su silicona ayuda a que la bola ruede por el antebrazo sin resbalar de golpe, algo clave cuando estás empezando a enlazar péndulos con contactos sobre el cuerpo.",
+      "queryES": "UltraPoi OrbPoi contact poi LED",
+      "queryUS": "UltraPoi OrbPoi LED contact poi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-de-un-stall-sin-rebote",
+      "heading": "Anatomía de un stall limpio sin rebote en la cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al intentar tu primera parada consiste en frenar la mano en seco mientras la cabeza del poi sigue viajando a máxima velocidad. Al detener el pomo de golpe, la esfera golpea el final de la cuerda y rebota hacia atrás, rompiendo la ilusión de ingravidez y enredando el plano de giro.",
+        "Para conseguir un stall limpio, la mano debe viajar junto a la cabeza durante el último cuarto de círculo y desacelerar de forma progresiva hasta llegar a velocidad cero exactamente en el punto muerto. Piensa en amortiguar el impacto como cuando atrapas un balón medicinal: acompañas el movimiento diez centímetros en la dirección que llevaba la bola y detienes ambos elementos a la vez."
+      ],
+      "bullets": [
+        "Acompaña hacia arriba en el up-stall justo cuando la cabeza supera las 10 o las 2 en punto.",
+        "Acompaña hacia abajo flexionando ligeramente la rodilla en el down-stall inferior.",
+        "Mantén la cuerda ligeramente tensa en todo momento; si se destensa por completo, habrá tirón."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Practica primero los stalls horizontales frente a ti: es mucho más fácil ver la velocidad de la esfera y coordinar el acompañamiento de la muñeca que en el punto superior."
+      }
+    },
+    {
+      "id": "pendulos-y-lectura-de-la-gravedad",
+      "heading": "Péndulos y aprovechamiento de la energía gravitatoria.",
+      "level": 2,
+      "paragraphs": [
+        "Un péndulo en contact poi no es otra cosa que dos stalls horizontales unidos por un arco inferior fluido. En lugar de impulsar la esfera con fuerza usando el hombro, deja que la gravedad acelere la bola desde la altura del pecho hacia abajo y aprovecha esa misma inercia para que suba sola al lado opuesto.",
+        "Cuando dominas el péndulo limpio con una sola mano, puedes introducir el cambio de plano o la inversión de sentido. La clave visual reside en mantener el hombro relajado y dibujar con el pomo un pequeño arco espejo que estabiliza la trayectoria inferior, evitando que la cuerda cabecee fuera del plano frontal."
+      ],
+      "bullets": [
+        "Inicia el péndulo soltando suavemente desde las 3 en punto y acompaña hasta las 9 en punto.",
+        "Usa un movimiento mínimo de muñeca en la parte baja del arco para compensar la pérdida de energía.",
+        "Combina un péndulo con una vuelta completa para entrenar transiciones de ritmo."
+      ]
+    },
+    {
+      "id": "primeros-rodamientos-sobre-el-antebrazo",
+      "heading": "Primeros rodamientos sobre el antebrazo y codo.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que sabes detener la esfera frente a ti mediante un horizontal stall o un up-stall, tienes la puerta abierta al contacto corporal básico: el rodamiento de antebrazo (forearm roll). El principio mecánico es sencillo: en lugar de dejar la bola suspendida en el aire, colocas tu brazo como una rampa inclinada justo debajo de su trayectoria descendente.",
+        "Para que la esfera ruede desde la muñeca hasta el pliegue del codo sin saltar, evita golpearla contra el hueso. Extiende el antebrazo paralelo al plano de giro, orienta la parte carnosa lateral ligeramente hacia arriba y flexiona el codo con suavidad conforme la bola avanza, dejando que el peso de la cabeza guíe el recorrido."
+      ],
+      "bullets": [
+        "Usa ropa de manga ajustada o piel desnuda; las mangas holgadas frenan y desvían la esfera.",
+        "Mantén los dedos juntos y alineados con el antebrazo para no crear escalones en la rampa.",
+        "Acompaña el final del rodamiento levantando ligeramente el codo para lanzar la bola de vuelta al giro."
+      ]
+    },
+    {
+      "id": "como-elegir-longitud-de-cuerda-y-peso-para-contact",
+      "heading": "Longitud de cuerda y peso adecuados para empezar.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cariocas sirven para aprender contact poi. Si tu cuerda es demasiado larga (por ejemplo, si toca el suelo cuando bajas el brazo), los péndulos y los down-stalls golpearán el piso constantemente y tendrás que encoger los codos. La medida ideal para empezar va desde la palma de tu mano hasta la parte interior de tu hombro o axila.",
+        "En cuanto al peso de la cabeza, una esfera entre 140 y 175 gramos ofrece el equilibrio óptimo. Pesos inferiores a 110 gramos pierden inercia demasiado rápido durante un rodamiento y dificultan sentir dónde está la bola sin mirarla; pesos superiores a 200 gramos fatigan el antebrazo en pocos minutos durante las prácticas de stalls repetitivos."
+      ],
+      "bullets": [
+        "Mide la cuerda desde el centro de la esfera hasta la base de los dedos buscando un margen de 5 cm sobre el suelo.",
+        "Elige cuerda trenzada o estática de 8 a 11 mm de grosor para evitar cortes en los dedos al hacer lanzamientos.",
+        "Equilibra los pomos con un ligero contrapeso (15–25 g) si planeas añadir lanzamientos de una mano."
+      ]
+    },
+    {
+      "id": "secuencia-practica-de-10-minutos-para-enlazar-movimientos",
+      "heading": "Secuencia práctica de 10 minutos para enlazar movimientos.",
+      "level": 2,
+      "paragraphs": [
+        "Para que tus stalls y péndulos no parezcan trucos aislados, entrena desde el primer día en pequeñas frases de movimiento con una sola mano antes de juntar ambos pois. Dedica tres minutos al lado derecho y tres al izquierdo ejecutando la siguiente cadena: dos giros hacia adelante, horizontal stall exterior, péndulo hacia el lado opuesto, up-stall y caída directa a giro inverso.",
+        "En los últimos cuatro minutos, junta ambos pois en tiempo dividido (split-time) y realiza péndulos alternos frente al torso. Este ejercicio sincroniza los hemisferios y te acostumbra a leer la tensión de las dos cuerdas sin mirar directamente a tus muñecas."
+      ],
+      "callout": {
+        "label": "Progresión recomendada",
+        "text": "Graba un clip corto de 20 segundos practicando tus péndulos laterales: si las dos líneas de cuerda se cruzan en paralelo al torso sin doblarse hacia adentro, tu plano es correcto."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la cuerda se queda floja y da un tirón en mi up-stall?",
+      "answer": "Ocurre porque dejas de acompañar la esfera antes de que alcance el punto más alto, o porque subes demasiado rápido la mano y la bola cae a plomo sobre la cuerda. Practica subir la muñeca suavemente durante el último cuarto de giro hasta empatar con la velocidad cero de la cabeza."
+    },
+    {
+      "question": "¿Puedo aprender contact poi con calcetines (sock poi) o necesito esferas rígidas?",
+      "answer": "Los sock poi sirven para entender el ritmo de los stalls y péndulos, pero su tela elástica rebota distinto y no rueda bien sobre el antebrazo. Para aprender rodamientos corporales y paradas limpias, conviene usar esferas de silicona o vinilo sobre cuerda gruesa."
+    },
+    {
+      "question": "¿Es mejor empezar los stalls en plano frontal (wall plane) o lateral (wheel plane)?",
+      "answer": "Conviene empezar en el plano lateral (wheel plane) al costado del cuerpo para los up-stalls y down-stalls, ya que el hombro trabaja en su rango natural. Para los péndulos y los horizontal stalls, el plano frontal frente al pecho resulta más visual y sencillo de corregir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

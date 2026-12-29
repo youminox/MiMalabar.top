@@ -1,0 +1,235 @@
+{
+  "id": 96,
+  "slug": "tiempo-y-direccion-cariocas-same-split-time",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Tiempo y Dirección en Cariocas: Same-Time, Split-Time y Opuestos",
+  "metaDescription": "Mapa visual de las 4 combinaciones de ritmo y sentido de giro que desbloquean el 80% de las transiciones del flow arts moderno.",
+  "primaryKeyword": "same time split time poi cariocas",
+  "secondaryKeywords": [
+    "same time split time poi cariocas",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre same time split time poi cariocas.",
+  "amazonBrandsModels": [
+    "Juggle Dream Tail Poi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi y Cariocas (Flow Arts)",
+    "weight": "75–140 g por unidad",
+    "dimensions": "Cuerda de 55–68 cm",
+    "material": "Nailon, silicona o cabezal LED"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1806,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En cariocas y poi, el tiempo define si ambas cabezas alcanzan el mismo punto de la circunferencia a la vez (same-time) o con un desfase de 180 grados (split-time). La dirección indica si giran en el mismo sentido (same-direction) o en sentidos contrarios (opposite-direction). Combinar estas dos variables genera cuatro modos base que estructuran cualquier trenzado, flor o molino.",
+  "comparisonTable": {
+    "caption": "Matriz técnica de las cuatro combinaciones de tiempo y dirección en cariocas.",
+    "headers": [
+      "Modo combinado",
+      "Desfase angular",
+      "Sentido de giro",
+      "Trucos que desbloquea"
+    ],
+    "rows": [
+      [
+        "Same-Time Same-Direction",
+        "0 grados (juntas)",
+        "Paralelo (ambas adelante o atrás)",
+        "Reels, giros de 360°, flores de 4 pétalos"
+      ],
+      [
+        "Split-Time Same-Direction",
+        "180 grados (alternas)",
+        "Paralelo (ambas adelante o atrás)",
+        "2-Beat Weave, 3-Beat Weave, Molino (Windmill)"
+      ],
+      [
+        "Same-Time Opposite-Direction",
+        "0 grados (se cruzan arriba/abajo)",
+        "Contrario (una adelante, otra atrás)",
+        "Butterfly, Thread the Needle, flores opuestas"
+      ],
+      [
+        "Split-Time Opposite-Direction",
+        "180 grados (se cruzan a los lados)",
+        "Contrario (una adelante, otra atrás)",
+        "Cruzamientos laterales, Antispin opuesto, CAPs"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Tail Poi",
+      "badge": "Recomendado para Entender Planos",
+      "bestFor": "Principiantes e intermedios que necesitan leer la trayectoria de giro",
+      "weightSpec": "78 g c/u",
+      "sizeSpec": "Cuerda 60 cm · Cola 110 cm",
+      "materialSpec": "Tela ripstop + cabezal acolchado",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "18–24 € / USD",
+      "keySpecs": [
+        "Cintas de cola de 110 cm de alta visibilidad",
+        "Cabezal blando de 78 g con relleno granular",
+        "Cuerda trenzada ajustable con topes de dedo",
+        "Anillas giratorias (swivels) integradas"
+      ],
+      "pros": [
+        "La cola dibuja el plano y el desfase en el aire con total claridad",
+        "Impacto suave si golpeas tus antebrazos al practicar sentidos opuestos",
+        "Precio accesible para entrenar a diario en exteriores"
+      ],
+      "cons": [
+        "La resistencia del aire frena ligeramente giros muy lentos",
+        "Las colas pueden enredarse si no mantienes tensión en la cuerda"
+      ],
+      "analysis": "Las Juggle Dream Tail Poi son una herramienta didáctica excelente cuando empiezas a distinguir same-time de split-time. Sus colas de tela de 110 cm dejan una estela continua en el aire que permite detectar al instante si una mano va adelantada 20 o 30 grados respecto a la otra. Con un peso contenido de 78 gramos por unidad, ofrecen suficiente inercia para mantener el plano sagital estable sin castigar las muñecas ni provocar moratones durante los primeros intentos de Butterfly o trenzados en split-time.",
+      "queryES": "Juggle Dream Tail Poi cariocas",
+      "queryUS": "Juggle Dream Tail Poi"
+    },
+    {
+      "name": "Fun in Motion Spinballs LED Poi",
+      "badge": "Mejor Opción LED Didáctica",
+      "bestFor": "Practicar simetrías y desfases en condiciones de poca luz",
+      "weightSpec": "115 g c/u",
+      "sizeSpec": "68 mm · Cuerda ajustable",
+      "materialSpec": "Polímero blando translúcido",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "28–35 € / USD",
+      "keySpecs": [
+        "22 modos de color y estroboscopio",
+        "Cuerda ajustable de 35 a 65 cm sin nudos complejos",
+        "Carcasa blanda resistente a caídas en pavimento",
+        "Asas dobles ergonómicas de poliéster"
+      ],
+      "pros": [
+        "El rastro luminoso hace evidente cualquier error de plano o tiempo",
+        "Peso equilibrado de 115 g ideal para stalls y rebotes",
+        "Fácil ajuste de longitud según la estatura del malabarista"
+      ],
+      "cons": [
+        "Funciona con pilas de botón o batería según versión",
+        "Algo más pesadas para sesiones de más de 40 minutos seguidos"
+      ],
+      "analysis": "Entrenar con Spinballs LED Poi al anochecer multiplica tu capacidad de autocorrección. Al observar la circunferencia luminosa completa, cualquier desviación en el plano lateral o un cambio involuntario entre 0 y 180 grados salta a la vista. Sus 115 gramos dan una respuesta táctil firme en los giros de muñeca y facilitan las paradas en seco (stalls) necesarias para invertir de dirección.",
+      "queryES": "Fun in Motion Spinballs LED Poi",
+      "queryUS": "Fun in Motion Spinballs LED Poi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-tiempo-y-direccion",
+      "heading": "Qué significan exactamente tiempo y dirección en poi.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sostienes un par de cariocas o poi, cada mano controla un péndulo que describe una circunferencia continua, normalmente en el plano sagital (a los lados de tu cuerpo) o en el plano frontal (delante de ti). El concepto de tiempo (timing) responde únicamente a la pregunta de dónde está una bola respecto a la otra en el reloj imaginario de ese círculo. Si ambas pasan por las 12 en punto en el mismo instante, estás en same-time; si una está arriba en las 12 mientras la otra pasa por abajo en las 6, estás en split-time.",
+        "La dirección (direction), en cambio, describe hacia dónde giran las manecillas de cada mano. Si las dos giran hacia delante —alejándose de ti por la parte superior del círculo— o las dos giran hacia atrás, compartes la misma dirección (same-direction). Si tu mano derecha gira hacia delante y la izquierda hacia atrás, trabajas en dirección opuesta (opposite-direction). Entender que tiempo y dirección son dos ejes independientes evita la confusión habitual de pensar que todos los movimientos alternos son opuestos."
+      ],
+      "bullets": [
+        "Tiempo (Timing): mide el desfase angular entre ambas manos (0° en same-time, 180° en split-time).",
+        "Dirección (Direction): mide el sentido de rotación (horario o antihorario visto desde el costado).",
+        "La velocidad angular debe ser idéntica en ambos brazos para que el modo se mantenga estable."
+      ],
+      "callout": {
+        "label": "Regla del reloj",
+        "text": "Si te cuesta visualizar el split-time, imagina dos pedales de bicicleta: cuando uno sube al punto más alto, el otro baja al punto más bajo."
+      }
+    },
+    {
+      "id": "same-time-y-split-time-misma-direccion",
+      "heading": "Same-Time y Split-Time en la misma dirección.",
+      "level": 2,
+      "paragraphs": [
+        "El modo Same-Time Same-Direction es el punto de partida natural de casi todo practicante. Ambas manos giran a los lados del cuerpo en paralelo y suben y bajan al unísono. Biomecánicamente, exige muy poca disociación cerebral porque ambos hombros y muñecas replican el mismo impulso rítmico. Sirve para calentar los rotadores, comprobar que la longitud de tus cuerdas de 58 a 65 cm no roza el suelo y ejecutar giros corporales de 360 grados con fluidez.",
+        "Al pasar a Split-Time Same-Direction introduces un desfase exacto de medio giro entre brazo derecho e izquierdo sin cambiar el sentido de rotación. Este patrón alterno es el motor de los trenzados (weaves) de dos y tres tiempos. Como una carioca siempre va medio ciclo por detrás de la otra, puedes cruzar las muñecas por delante del torso sin que las cuerdas choquen entre sí, manteniendo un flujo continuo que parece una trenza infinita."
+      ],
+      "bullets": [
+        "Practica primero 30 segundos en same-time hacia delante y otros 30 hacia atrás.",
+        "Para pasar a split-time, detén brevemente una mano arriba con un stall y suéltala cuando la otra esté abajo.",
+        "Mantén los codos cerca de las costillas para que los círculos no se abran hacia fuera."
+      ]
+    },
+    {
+      "id": "modos-en-direccion-opuesta",
+      "heading": "Cómo dominar los modos en dirección opuesta.",
+      "level": 2,
+      "paragraphs": [
+        "Girar una mano hacia delante y la otra hacia atrás al mismo tiempo rompe la simetría refleja habitual del sistema nervioso. En Same-Time Opposite-Direction, ambas cariocas pasan por la parte superior (las 12) y por la parte inferior (las 6) al mismo tiempo, cruzando el plano frontal como las alas de una mariposa; de ahí nace el truco Butterfly. El secreto técnico está en activar los giros desde las muñecas y no desde los hombros, dibujando círculos pequeños de unos 45 cm de diámetro al principio.",
+        "El cuarto cuadrante, Split-Time Opposite-Direction, es el que requiere mayor control propioceptivo. Aquí una bola gira hacia delante y la otra hacia atrás, pero se encuentran en los puntos laterales (las 3 y las 9) en lugar de arriba y abajo. Aunque al inicio parece antinatural, este modo desbloquea figuras geométricas avanzadas como los cruzamientos limpios frente al pecho y las flores antispin opuestas, muy vistosas con cabezales LED."
+      ],
+      "bullets": [
+        "Empieza girando en plano frontal (delante del cuerpo) mirando directamente el cruce de las dos bolas.",
+        "Si pierdes el ritmo, vuelve a un péndulo simple (balanceo sin dar la vuelta completa) en sentido contrario y relanza.",
+        "Grábate de frente con el móvil para verificar si realmente se cruzan a las 12/6 o a las 3/9."
+      ],
+      "callout": {
+        "label": "Tip de coordinación",
+        "text": "Entrena las direcciones opuestas con la mano no dominante iniciando el giro; así evitas que el brazo fuerte arrastre al débil."
+      }
+    },
+    {
+      "id": "transiciones-entre-cuadrantes",
+      "heading": "Transiciones limpias usando stalls y giros de cuerpo.",
+      "level": 2,
+      "paragraphs": [
+        "Conocer los cuatro modos por separado es solo la mitad del trabajo; la fluidez del flow arts aparece cuando pasas de un modo a otro sin detener el movimiento. La herramienta más limpia para cambiar de tiempo (de same-time a split-time y viceversa) es el stall de una sola mano. Al frenar una carioca en el punto muerto superior durante medio segundo mientras la otra completa media vuelta, cambias el desfase en 180 grados exactos.",
+        "Para cambiar de dirección sin usar stalls, la solución más orgánica es girar tu propio cuerpo 180 grados. Si estás girando ambas cariocas en Same-Time Same-Direction hacia delante y giras sobre tus talones manteniendo las manos en movimiento en el espacio, respecto a tu torso habrás pasado a girar hacia atrás. Si solo cruzas un brazo por delante mientras giras el torso medio cuarto, entrarás directamente en dirección opuesta."
+      ],
+      "bullets": [
+        "Stall superior + reanudación inmediata: cambia de same-time a split-time en 0,5 segundos.",
+        "Giro corporal de 180° con brazos quietos en el plano: invierte el sentido de giro respecto al cuerpo.",
+        "Acompaña cada cambio con una ligera flexión de rodillas para absorber la inercia."
+      ]
+    },
+    {
+      "id": "rutina-practica-diez-minutos",
+      "heading": "Rutina progresiva de 10 minutos para fijar los 4 modos.",
+      "level": 2,
+      "paragraphs": [
+        "La memoria muscular en cariocas responde mucho mejor a sesiones cortas y diarias que a maratones esporádicos de una hora. Dedica dos minutos a cada cuadrante usando un metrónomo a 100 pulsaciones por minuto o música electrónica de ritmo marcado, haciendo coincidir el paso por la parte baja del círculo con el golpe de bombo. Este anclaje auditivo estabiliza el desfase mucho más rápido que contar mentalmente.",
+        "En los últimos dos minutos, combina los modos en bloques de ocho vueltas cada uno: ocho vueltas en Same-Time Same-Direction, ocho en Split-Time Same-Direction mediante un stall derecho, y ocho en Butterfly (Same-Time Opposite-Direction). Mantén la mirada relajada al frente en lugar de perseguir una sola bola con los ojos; la visión periférica procesa mejor la simetría de ambos círculos."
+      ],
+      "bullets": [
+        "Minutos 0–2: Same-Time Same-Direction (adelante y atrás) ajustando planos paralelos.",
+        "Minutos 2–4: Split-Time Same-Direction con transiciones suaves a 2-Beat Weave.",
+        "Minutos 4–7: Same-Time Opposite-Direction (Butterfly delante del cuerpo y por detrás).",
+        "Minutos 7–10: Split-Time Opposite-Direction y encadenamiento libre de transiciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el modo más fácil para empezar con cariocas?",
+      "answer": "El modo más accesible es Same-Time Same-Direction hacia delante, porque ambos brazos realizan el mismo gesto simétrico en paralelo. Una vez que mantienes los planos rectos sin golpearte los hombros durante 30 segundos seguidos, el siguiente paso natural es Split-Time Same-Direction para aprender el trenzado de dos tiempos (2-Beat Weave)."
+    },
+    {
+      "question": "¿Qué longitud de cuerda ayuda a controlar mejor el tiempo?",
+      "answer": "Para aprender timing y dirección sin tropezar, la cuerda ideal debe medir desde la punta de tus dedos hasta la mitad de tu antebrazo o justo antes del codo (aproximadamente entre 55 y 65 cm). Cuerdas más largas reducen las revoluciones por minuto y exigen más fuerza de hombro, mientras que cuerdas muy cortas aceleran demasiado el giro."
+    },
+    {
+      "question": "¿Por qué mis manos terminan yendo al mismo tiempo cuando intento split-time?",
+      "answer": "Ocurre por un fenómeno llamado acoplamiento motor: el cerebro tiende de forma natural a sincronizar ambos hemisferios en fase cero. Para corregirlo, practica frente a un espejo o marca el ritmo en voz alta diciendo 'derecha-izquierda' cada vez que una bola pasa por el punto más bajo del círculo."
+    },
+    {
+      "question": "¿Sirven estos cuatro modos también para mazas o aros?",
+      "answer": "Sí, aunque el término nace en el poi, la misma matriz de tiempo y dirección se aplica a los giros con clavas de malabares, abanicos, bastón doble y hula hoops dobles. Dominar estas cuatro combinaciones en cariocas te dará la base teórica y motora para cualquier disciplina de flow arts."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

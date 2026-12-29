@@ -1,0 +1,187 @@
+{
+  "id": 188,
+  "slug": "trucos-intermedios-kendama-airplane-lighthouse-lunar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Trucos Intermedios de Kendama: Airplane, Lighthouse y Lunar",
+  "metaDescription": "Guía detallada de los tres grandes pilares de equilibrio en kendama: control de péndulo en Airplane, postura recta en Lighthouse y ángulo en Lunar.",
+  "primaryKeyword": "trucos kendama airplane lighthouse lunar",
+  "secondaryKeywords": [
+    "trucos kendama airplane lighthouse lunar",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre trucos kendama airplane lighthouse lunar.",
+  "amazonBrandsModels": [
+    "Krom Kendama Pop"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama",
+    "weight": "140–160 g (ken + tama)",
+    "dimensions": "18 cm alto · Tama 60–62 mm",
+    "material": "Madera de haya con pintura mate o goma adherente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Airplane, Lighthouse y Lunar marcan el salto del nivel básico al intermedio en kendama. Airplane exige sujetar la tama y ensartar el ken tras un giro limpio de 180 grados; Lighthouse requiere equilibrar el ken vertical sobre la bola amortiguando con las rodillas; y Lunar consiste en posar la copa pequeña sobre la tama manteniendo el centro de gravedad inclinado unos 15 grados.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de agarre, rotación y punto de equilibrio en los tres pilares intermedios.",
+    "headers": [
+      "Truco",
+      "Pieza sujetada",
+      "Rotación previa",
+      "Clave biomecánica principal"
+    ],
+    "rows": [
+      [
+        "Airplane",
+        "Tama (bola)",
+        "180° en eje vertical del ken",
+        "Tirón suave hacia arriba y lectura visual del agujero"
+      ],
+      [
+        "Lighthouse",
+        "Tama (bola)",
+        "Subida vertical recta (0° giro)",
+        "Amortiguación profunda de rodillas al aterrizar la base"
+      ],
+      [
+        "Lunar",
+        "Tama (bola)",
+        "Subida lateral con inclinación de 15°",
+        "Alinear el bisel de la copa con la curvatura de la tama"
+      ],
+      [
+        "Inward Lunar",
+        "Tama (bola)",
+        "Subida inversa hacia el cuerpo",
+        "Control fino de muñeca para frenar el cabeceo de la punta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Krom Kendama Pop",
+      "badge": "Estándar de Progresión",
+      "bestFor": "Dominar Airplane, Lighthouse y Lunar con agarre fiable",
+      "weightSpec": "150 g aprox. (emparejado)",
+      "sizeSpec": "18 cm · Tama de 61 mm",
+      "materialSpec": "Madera de haya con pintura rubber mate",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "22–28 € / USD",
+      "keySpecs": [
+        "Copas ampliadas que facilitan el equilibrio en Lunar",
+        "Pintura adherente mate de alta tracción para Lighthouse",
+        "Agujero biselado amplio que perdona entradas en Airplane",
+        "Cuerda extra larga con cuenta metálica o rodamiento"
+      ],
+      "pros": [
+        "Tracción excelente entre la base del ken y la tama sin resultar pegajosa en exceso",
+        "Buen reparto de peso entre copa grande y copa pequeña para Lunar estable",
+        "Precio muy contenido para empezar a entrenar trucos de equilibrio"
+      ],
+      "cons": [
+        "La madera de haya se marca si entrenas caídas frecuentes sobre cemento",
+        "La pintura mate pierde algo de agarre tras meses de uso intenso"
+      ],
+      "analysis": "El Krom Kendama Pop resuelve dos problemas clásicos cuando pasas de las copas básicas a los trucos de equilibrio: la falta de fricción y el tamaño reducido de las copas. Su recubrimiento mate ofrece la adherencia justa para que la base del ken no patine al aterrizar un Lighthouse, pero sigue permitiendo microajustes cuando inclinas el conjunto en Lunar. Además, el borde ancho de la tama ayuda a visualizar el agujero durante el péndulo de Airplane, reduciendo la frustración en las primeras cien repeticiones.",
+      "queryES": "Krom Kendama Pop madera",
+      "queryUS": "Krom Kendama Pop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-estos-tres-trucos-definen-el-nivel-intermedio",
+      "heading": "Por qué Airplane, Lighthouse y Lunar cambian tu control del kendama.",
+      "level": 2,
+      "paragraphs": [
+        "Hasta que no empiezas a sujetar la tama en lugar del ken, solo estás explorando la mitad del juego. En los trucos básicos —Big Cup, Small Cup, Spike— controlas la madera rígida con la mano y la bola cuelga de la cuerda. En Airplane, Lighthouse y Lunar la relación se invierte por completo: sujetas la esfera con las yemas de los dedos y debes gobernar el centro de gravedad de una pieza asimétrica que tiende a girar y volcar.",
+        "Dominar esta tríada entrena tres habilidades distintas que luego se combinan en secuencias avanzadas: la lectura de trayectoria en Airplane, la absorción vertical con las piernas en Lighthouse y el equilibrio estático por fricción en Lunar. Además, los tres exigen usar las rodillas como amortiguadores reales en lugar de intentar corregirlo todo con la muñeca."
+      ],
+      "bullets": [
+        "Sujeta la tama con tres o cuatro dedos alrededor del ecuador, dejando la parte superior libre y horizontal.",
+        "Mantén el agujero apuntando hacia ti en Airplane y hacia abajo en Lighthouse y Lunar para estabilizar la cuerda.",
+        "Asegúrate de que el peso entre tu ken y tu tama no difiera en más de 10 o 12 gramos."
+      ]
+    },
+    {
+      "id": "como-ejecutar-airplane-sin-golpear-la-punta",
+      "heading": "Airplane: control del péndulo y giro limpio de 180 grados.",
+      "level": 2,
+      "paragraphs": [
+        "En Airplane partes sujetando la tama con el agujero mirando hacia arriba o ligeramente inclinado hacia tu pecho (unos 30 grados), mientras el ken cuelga quieto en la vertical. El error más común es lanzar el ken hacia adelante con un tirón brusco de brazo: eso provoca una rotación descontrolada de una vuelta y media que hace imposible ensartar la punta.",
+        "En su lugar, realiza una pequeña flexión de rodillas y tira suavemente hacia arriba y hacia ti, como si dibujaras una coma en el aire. El ken debe completar exactamente medio giro (180 grados) para quedar con la punta mirando hacia el suelo justo encima de la tama. Acompaña la bajada flexionando las rodillas al momento del impacto para que la punta entre en el agujero sin rebotar."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si el ken gira demasiado rápido y se pasa de largo, acorta ligeramente el movimiento hacia atrás antes de subir y deja que el peso de la copa grande marque un péndulo lento."
+      }
+    },
+    {
+      "id": "claves-de-lighthouse-verticalidad-y-amortiguacion",
+      "heading": "Lighthouse: subir en línea recta y clavar la base del ken.",
+      "level": 2,
+      "paragraphs": [
+        "Lighthouse consiste en elevar el ken sin que rote, aterrizando su base plana sobre la parte superior de la tama como un faro encendido. Al igual que en Airplane, el secreto está en eliminar cualquier giro accidental. Antes de tirar, espera medio segundo a que la cuerda deje de balancearse por completo.",
+        "Sube la mano de forma estrictamente vertical mientras extiendes las piernas, manteniendo el ken paralelo a tu torso. Cuando la base del ken alcance la altura de tus ojos, detén la subida y recibe la caída bajando la tama unos cinco centímetros al ritmo de tus rodillas. Una vez apoyado, equilibra mirando la punta superior del ken, igual que harías al equilibrar una escoba en la palma de la mano."
+      ],
+      "bullets": [
+        "No inclines la tama hacia adelante; la superficie superior debe ofrecer un apoyo plano.",
+        "Si el ken se inclina hacia un lado al subir, corrige la trayectoria inicial de tu muñeca, no la recepción.",
+        "Para rematar el truco, flexiona y empuja suavemente hacia arriba para caer en Falling In (ensartar la punta)."
+      ]
+    },
+    {
+      "id": "mecanica-del-lunar-angulo-de-15-grados-y-copa-pequena",
+      "heading": "Lunar: cómo equilibrar la copa sobre la esfera sin que resbale.",
+      "level": 2,
+      "paragraphs": [
+        "Lunar es el truco que más intimida al principio porque parece desafiar la gravedad: el ken queda tumbado sobre la tama apoyado únicamente en el borde de la copa grande (o de la copa pequeña, en versiones más técnicas), con la punta inclinada hacia arriba. Para lograrlo, el ken no sube recto como en Lighthouse; debe realizar un cuarto de giro suave hasta quedar casi horizontal frente a ti.",
+        "La clave física del Lunar reside en el reparto de masa entre el cuerpo del ken y el sarado (la pieza transversal de las copas). Como la base pesa más que la punta, el conjunto encuentra un punto de equilibrio estable cuando el ken queda inclinado unos 15 grados respecto al suelo. Recibe el contacto amortiguando con las rodillas y ajusta la inclinación de la tama con microcambios de muñeca."
+      ]
+    },
+    {
+      "id": "rutina-de-practica-y-transiciones-para-encadenar-los-tres",
+      "heading": "Rutina progresiva para encadenar Airplane, Lighthouse y Lunar.",
+      "level": 2,
+      "paragraphs": [
+        "Entrenar los tres trucos por separado durante sesiones largas suele fatigar la vista y la muñeca. Funciona mucho mejor dividir veinte minutos en bloques de cinco minutos por truco y dedicar los últimos cinco a transiciones simples, como pasar de Lighthouse a Falling In o de Airplane a Jumping Stick.",
+        "Si notas que el ken resbala constantemente en Lighthouse o Lunar, revisa dos factores materiales antes de culpar a tu técnica: la limpieza de la tama (el sudor y el polvo reducen la fricción) y el desgaste del bisel de la base. Pasar un paño seco por la pintura mate cada pocas sesiones devuelve el agarre original al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál de los tres trucos conviene aprender primero?",
+      "answer": "Lo más recomendable es empezar por Airplane porque te enseña a controlar la tensión de la cuerda y la lectura del péndulo. Después pasa a Lighthouse para dominar la amortiguación vertical con las rodillas y deja Lunar para el final."
+    },
+    {
+      "question": "¿Importa el tipo de pintura de la tama para Lighthouse y Lunar?",
+      "answer": "Sí, influye muchísimo. Las pinturas mate o tipo rubber (goma adherente) ofrecen mucha más fricción entre la madera y la bola, facilitando sostener Lighthouse y Lunar varios segundos frente a las lacas brillantes tradicionales."
+    },
+    {
+      "question": "¿Cómo sé si mi kendama está bien equilibrado para hacer Lunar?",
+      "answer": "Coloca el ken en posición de Lunar sobre la tama usando tu otra mano para probar. Si tiende a volcar hacia la base con demasiada violencia o hacia la punta, puedes comprobar el peso de ambas piezas o usar modelos con copa grande ampliada."
+    },
+    {
+      "question": "¿Cómo se termina correctamente un Lighthouse o un Lunar?",
+      "answer": "Para cerrar el truco en competición o en práctica limpia, debes empujar ligeramente con las piernas para que el ken gire medio giro y caiga ensartado en la punta de la tama, movimiento conocido como Falling In o In."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

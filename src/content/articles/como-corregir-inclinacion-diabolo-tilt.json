@@ -1,0 +1,196 @@
+{
+  "id": 37,
+  "slug": "como-corregir-inclinacion-diabolo-tilt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Cómo Corregir la Inclinación del Diábolo para que No se Vuelque",
+  "metaDescription": "Domina el control de plano (tilt control) empujando hacia delante o atrás el palo dominante para nivelar el eje en menos de dos segundos.",
+  "primaryKeyword": "como corregir inclinacion diabolo",
+  "secondaryKeywords": [
+    "como corregir inclinacion diabolo",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como corregir inclinacion diabolo.",
+  "amazonBrandsModels": [
+    "Henrys Circus Free"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "240–275 g",
+    "dimensions": "120–130 mm de diámetro",
+    "material": "Copas de TPE de alta inercia + eje de precisión"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para corregir la inclinación del diábolo (tilt) cuando apunta hacia abajo o hacia arriba, nunca gires el cuerpo ni muevas los dos palos a la vez: adelanta o atrasa ligeramente la punta del palo dominante mientras das un golpe de aceleración. En diestros, adelantar el palo derecho levanta la copa delantera y atrasarlo la inclina hacia abajo.",
+  "comparisonTable": {
+    "caption": "Guía rápida de corrección según hacia dónde apunta el diábolo (para diestros).",
+    "headers": [
+      "Síntoma visual",
+      "Qué está pasando",
+      "Movimiento del palo derecho",
+      "Resultado en el eje"
+    ],
+    "rows": [
+      [
+        "La copa delantera apunta al suelo",
+        "La cuerda roza la cara trasera de la copa",
+        "Empuja la punta 5–10 cm hacia delante",
+        "El eje sube hasta quedar horizontal"
+      ],
+      [
+        "La copa delantera apunta al techo",
+        "La cuerda roza la cara delantera de la copa",
+        "Tira de la punta 5–10 cm hacia tu pecho",
+        "El eje baja y recupera el nivel"
+      ],
+      [
+        "El diábolo gira hacia la izquierda/derecha",
+        "Pérdida de alineación con tus hombros",
+        "Gira tus pies acompañando el plano del eje",
+        "Vuelves a quedar paralelo a la copa"
+      ],
+      [
+        "Bamboleo rápido (wobble)",
+        "Velocidad insuficiente o golpes bruscos",
+        "Suaviza el tirón y acelera con trazos cortos",
+        "El efecto giroscópico estabiliza el conjunto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Circus Free",
+      "badge": "Máxima estabilidad de eje",
+      "bestFor": "Jugadores que buscan un diábolo noble que aguante el plano sin cabeceos",
+      "weightSpec": "265 g",
+      "sizeSpec": "130 mm copa · 142 mm ancho",
+      "materialSpec": "Copas de elastómero flexible + eje Free Hub con rodamiento",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "55–68 € / USD",
+      "keySpecs": [
+        "130 mm de diámetro para alta inercia",
+        "265 gramos muy estables al viento",
+        "Eje Free Hub silencioso y suave",
+        "Fabricación alemana de alta durabilidad"
+      ],
+      "pros": [
+        "Su diámetro de 130 mm y masa perimetral mantienen el eje nivelado mucho más tiempo",
+        "Reacciona de forma progresiva y predecible al ajuste del palo dominante",
+        "Soporta caídas repetidas sobre hormigón sin deformar las copas"
+      ],
+      "cons": [
+        "Precio superior al de modelos de iniciación básica",
+        "Palos no siempre incluidos según el pack de venta"
+      ],
+      "analysis": "Aprender a nivelar el diábolo es mucho más sencillo con un modelo de tamaño completo como el Henrys Circus Free. Al repartir sus 265 gramos en copas amplias de 130 mm, el momento de inercia es elevado y cualquier pequeña inclinación tarda más en agravarse, dándote tiempo de sobra para adelantar o retrasar la mano dominante y corregir el plano.",
+      "queryES": "Henrys Circus Free diabolo",
+      "queryUS": "Henrys Circus Free diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-inclina-el-diabolo",
+      "heading": "Por qué se inclina el diábolo y la física de la precesión.",
+      "level": 2,
+      "paragraphs": [
+        "Un diábolo girando se comporta exactamente igual que un giróscopo: si aplicas una fuerza en un punto del eje, la respuesta aparece 90 grados más adelante en la dirección de rotación. Por eso, cuando inclinas los palos hacia un lado intentando enderezarlo a la fuerza, el diábolo se tuerce hacia delante o hacia atrás y parece rebelarse contra ti.",
+        "La inclinación suele aparecer por dos motivos sencillos: o bien la cuerda está rozando ligeramente contra el borde interior de una de las copas en cada tirón, o bien tu velocidad de giro ha bajado tanto que la gravedad vence al efecto giroscópico. Antes de buscar soluciones raras, comprueba que tienes suficiente velocidad de giro."
+      ],
+      "bullets": [
+        "El rozamiento contra la copa delantera o trasera es la causa del 80 % de los vuelcos.",
+        "Si las dos manos no están en el mismo plano vertical, la cuerda empuja el eje de lado.",
+        "Un diábolo lento siempre cabecea; acelerar un poco suele arreglar pequeños desniveles."
+      ]
+    },
+    {
+      "id": "regla-del-palo-dominante-diestros-y-zurdos",
+      "heading": "La regla de oro: adelanta o atrasa solo el palo dominante.",
+      "level": 2,
+      "paragraphs": [
+        "Para nivelar el eje en menos de dos segundos, olvídate de mover las muñecas en círculo. Si eres diestro y ves que la copa que mira hacia ti se hunde apuntando al suelo, empuja la punta del palo derecho unos 5 a 10 centímetros hacia delante mientras sigues dando pequeños golpes de aceleración. Verás cómo el diábolo sube suavemente hasta quedar horizontal.",
+        "Si ocurre lo contrario y la copa delantera apunta hacia el techo, tira del palo derecho unos centímetros hacia tu pecho mientras mantienes el ritmo. Si eres zurdo, la mecánica se invierte exactamente: adelantar el palo izquierdo baja la copa delantera y atrasarlo la sube. Practica inclinarlo a propósito y devolverlo a cero para interiorizar el reflejo."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica para diestros",
+        "text": "Copa caída hacia abajo = palo derecho adelante. Copa levantada hacia el cielo = palo derecho atrás."
+      }
+    },
+    {
+      "id": "corregir-la-rotacion-lateral-girando-el-cuerpo",
+      "heading": "Qué hacer cuando el diábolo gira hacia izquierda o derecha.",
+      "level": 2,
+      "paragraphs": [
+        "A veces el eje está perfectamente horizontal respecto al suelo, pero el diábolo ha empezado a rotar sobre el plano vertical y ya no apunta hacia tu ombligo sino hacia un lateral. Si sigues jugando desde la misma postura, la cuerda quedará cruzada en diagonal sobre el eje y acabará frenando las copas de golpe.",
+        "En este caso no intentes forzar la cuerda con los palos. Da un paso lateral rápido acompañando el giro del diábolo hasta volver a enfrentarte con la cara plana de la copa. Es un ajuste muy común al aire libre cuando una racha de viento lateral empuja el conjunto."
+      ],
+      "bullets": [
+        "Mantén siempre los hombros paralelos a la cara frontal de la copa.",
+        "En trucos como los saltos o el sol, alinea tus pies con el eje antes de recibir.",
+        "Si quieres girar el plano a propósito en el sitio, desliza la cuerda en un látigo suave."
+      ]
+    },
+    {
+      "id": "ejercicio-practico-del-reloj-para-dominar-el-plano",
+      "heading": "Ejercicio de dos minutos para automatizar el control de plano.",
+      "level": 2,
+      "paragraphs": [
+        "Arranca el diábolo y dale una velocidad media estable. Ahora, de forma voluntaria, adelanta el palo dominante unos 10 centímetros durante tres golpes hasta que el diábolo se incline claramente hacia arriba unos 30 grados. Acto seguido, atrasa ese mismo palo para devolverlo a la horizontal perfecta.",
+        "Repite el proceso en sentido inverso inclinándolo hacia el suelo y recuperando el nivel. Hacer este ejercicio durante dos minutos al principio de cada entrenamiento enseña a tus dedos exactamente cuánta presión necesita tu modelo concreto de diábolo para responder sin pasarse de rosca."
+      ],
+      "callout": {
+        "label": "Evita sobrecorregir",
+        "text": "Una vez el eje vuelva a quedar plano, regresa de inmediato el palo dominante a la línea central; si lo dejas adelantado, seguirá subiendo hasta volcar hacia el otro lado."
+      }
+    },
+    {
+      "id": "errores-que-empeoran-el-tilt-sin-darte-cuenta",
+      "heading": "Errores de postura que provocan inclinación constante.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores inclinan el diábolo sin saberlo porque sujetan un palo más alto que el otro o porque cierran los codos de forma asimétrica. Si tu mano derecha acelera mientras la izquierda se queda pegada a la pierna, la cuerda entra torcida en el carrete y genera una inclinación crónica cada diez segundos.",
+        "Revisa también que los nudos de la cuerda en la punta de los palos no estén flojos y que ambos palos sean idénticos en longitud y rigidez. Un palo de madera ligeramente arqueado o una cuerda más larga de lo debido amplifican cualquier movimiento involuntario de la muñeca."
+      ],
+      "bullets": [
+        "Comprueba que las manos trabajen a la misma distancia respecto al torso.",
+        "Asegúrate de que el diábolo no tenga golpes o grietas que desequilibren una copa.",
+        "Mantén la mirada en la línea inferior del eje para detectar inclinaciones antes de que empeoren."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi diábolo se inclina siempre hacia el mismo lado?",
+      "answer": "Casi siempre se debe a una asimetría en tu postura: el palo de la mano pasiva suele estar más adelantado o más atrasado que el dominante, haciendo que la cuerda roce siempre el mismo borde interno de la copa en cada tirón."
+    },
+    {
+      "question": "¿Cómo se corrige la inclinación si uso un diábolo de rodamientos?",
+      "answer": "El principio físico es idéntico al de eje fijo: adelanta o atrasa la punta del palo dominante. La única diferencia es que en modelos con rodamientos la corrección requiere menos fuerza y responde con un desplazamiento más suave de 4 o 5 centímetros."
+    },
+    {
+      "question": "¿Se puede corregir el tilt mientras el diábolo está en el aire?",
+      "answer": "En el aire no puedes modificar el ángulo del eje sin tocarlo, pero sí puedes amortiguar y corregir el plano justo en la recepción acompañando la caída con la cuerda ligeramente inclinada en la dirección necesaria."
+    },
+    {
+      "question": "¿Un diábolo grande se inclina menos que uno pequeño?",
+      "answer": "Sí. Los diábolos de 125 a 135 mm y alrededor de 250–270 gramos tienen mayor momento de inercia rotacional que los pequeños de 100 mm, por lo que mantienen el plano estable durante más tiempo entre correcciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

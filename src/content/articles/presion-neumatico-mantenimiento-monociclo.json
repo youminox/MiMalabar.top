@@ -1,0 +1,181 @@
+{
+  "id": 174,
+  "slug": "presion-neumatico-mantenimiento-monociclo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equilibrio-circense",
+  "title": "Mantenimiento del Monociclo: Presión PSI, Bielas y Pedales",
+  "metaDescription": "Cómo comprobar la presión ideal para pista interior o calle, identificar bielas izquierda/derecha (L/R) y evitar holguras en el eje cuadrado o ISIS.",
+  "primaryKeyword": "mantenimiento monociclo presion rueda",
+  "secondaryKeywords": [
+    "mantenimiento monociclo presion rueda",
+    "equilibrio circense guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre mantenimiento monociclo presion rueda.",
+  "amazonBrandsModels": [
+    "QU-AX Muni"
+  ],
+  "propSpecBadge": {
+    "discipline": "Monociclo circense y Muni",
+    "weight": "4,5–6,2 kg",
+    "dimensions": "Rueda 20\" a 24\"",
+    "material": "Acero CrMo / Aluminio ISIS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La presión ideal de un monociclo de 20 pulgadas para pista interior lisa o freestyle oscila entre 45 y 60 PSI (3,1–4,1 bares), mientras que en asfalto irregular o tierra (Muni) conviene bajar a 25–35 PSI (1,7–2,4 bares) para ganar tracción y amortiguación. Además, revisa mensualmente el apriete de bielas (35–40 Nm en eje cuadrado) y respeta siempre las marcas L (izquierda) y R (derecha) en bielas y pedales para no trasroscar la rosca.",
+  "comparisonTable": {
+    "caption": "Presiones recomendadas en PSI y bares según disciplina y diámetro de rueda.",
+    "headers": [
+      "Uso / Superficie",
+      "Rueda típica",
+      "Presión (PSI)",
+      "Presión (Bares)"
+    ],
+    "rows": [
+      [
+        "Pista interior / Freestyle",
+        "20\" x 1.95\"",
+        "45–60 PSI",
+        "3,1–4,1 bar"
+      ],
+      [
+        "Aprendizaje en calle lisa",
+        "20\" x 1.95\"",
+        "35–45 PSI",
+        "2,4–3,1 bar"
+      ],
+      [
+        "Street / Trial (saltos)",
+        "19\" x 2.50\"",
+        "20–30 PSI",
+        "1,4–2,1 bar"
+      ],
+      [
+        "Muni (montaña / tierra)",
+        "24\"–27,5\" x 2.6\"",
+        "18–28 PSI",
+        "1,2–1,9 bar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QU-AX Muni",
+      "badge": "Eje ISIS Reforzado",
+      "bestFor": "Monociclistas que buscan fiabilidad mecánica",
+      "weightSpec": "5,8 kg aprox.",
+      "sizeSpec": "20\" / 24\" · Eje ISIS 48 estrías",
+      "materialSpec": "Horquilla acero CrMo + llanta doble pared",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "240–320 € / USD",
+      "keySpecs": [
+        "Eje estriado ISIS que elimina holguras bajo saltos o frenadas",
+        "Llanta de aluminio de doble pared resistente a llantazos",
+        "Neumático ancho con buen balón para rodar a baja presión",
+        "Bielas de aluminio forjado de 125–145 mm"
+      ],
+      "pros": [
+        "Soporta torsiones constantes de idle, saltos y paseos por tierra",
+        "Mantenimiento mínimo comparado con ejes cuadrados básicos",
+        "Fácil disponibilidad de recambios estándar de ciclismo"
+      ],
+      "cons": [
+        "Más pesado que un monociclo ligero de sala o freestyle",
+        "Requiere extractor ISIS específico para desmontar bielas"
+      ],
+      "analysis": "La gama QU-AX Muni representa el salto mecánico definitivo cuando dejas atrás un monociclo escolar de eje cuadrado. Al incorporar un eje estriado ISIS y llanta de doble pared, soporta frenadas bruscas en bajada, equilibrio estático (idle) y saltos sin que las bielas cojan holgura lateral. Su cubierta de gran balón permite jugar con presiones bajas (20–30 PSI) en tierra o asfalto roto sin pellizcar la cámara, manteniendo una respuesta firme y silenciosa.",
+      "queryES": "QU-AX Muni monociclo",
+      "queryUS": "QU-AX Muni unicycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presion-ideal-segun-terreno-y-peso",
+      "heading": "Cómo calcular la presión PSI exacta según tu peso y terreno.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes inflan la rueda del monociclo «a ojo» apretando con el pulgar, lo que suele traducirse en neumáticos blandos que frenan el avance y provocan llantazos en cada bordillo. En una rueda estándar de 20 pulgadas, la goma necesita suficiente presión para mantener una huella de contacto pequeña y rápida, pero sin rebotar como un balón en exceso. Consulta siempre el rango mínimo y máximo grabado en el flanco lateral del neumático (por ejemplo, 35–65 PSI).",
+        "Para aprender sobre suelo liso o practicar giros cerrados en pabellón, situarse entre 45 y 55 PSI reduce la resistencia a la rodadura y hace que el monociclo responda con agilidad al mínimo movimiento de cadera. En cambio, si pesas menos de 55 kg o ruedas por adoquines y caminos de parque, bajar a 35–40 PSI aumenta la comodidad y mejora la adherencia en curvas cerradas."
+      ],
+      "bullets": [
+        "Usa bomba de pie con manómetro: las bombas de mano sin indicador rara vez pasan de 30 PSI con precisión.",
+        "Revisa la presión cada 10–15 días: las cámaras de butilo pierden de forma natural entre 3 y 5 PSI por semana."
+      ]
+    },
+    {
+      "id": "identificar-bielas-y-pedales-lr",
+      "heading": "Regla L/R en bielas y pedales: evita trasroscar el aluminio.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bicicleta convencional, donde la cadena marca claramente el lado derecho, en un monociclo la simetría visual engaña a menudo y provoca errores caros al montar los pedales o las bielas. Tanto las bielas como los ejes de los pedales llevan grabada una letra L (Left, izquierda) y una letra R (Right, derecha) pensando siempre en la posición del monociclista sentado sobre el sillín mirando hacia adelante.",
+        "El pedal derecho (R) tiene rosca normal (aprieta en sentido horario), mientras que el pedal izquierdo (L) tiene rosca invertida (aprieta en sentido antihorario). Esta ingeniería evita que el propio pedaleo hacia adelante desenrosque los pedales con el uso. Si intentas forzar un pedal izquierdo en la biela derecha, destruirás los hilos de aluminio de la biela en dos vueltas."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Aplica una fina capa de grasa de montaje en las roscas de ambos pedales antes de enroscarlos a mano. Si notas resistencia en la primera vuelta, detente al instante: estás cruzando la rosca o usando el lado equivocado."
+      }
+    },
+    {
+      "id": "eje-cuadrado-vs-isis-y-holguras",
+      "heading": "Mantenimiento del eje cuadrado frente al sistema estriado ISIS.",
+      "level": 2,
+      "paragraphs": [
+        "El punto que más sufre en un monociclo es la unión entre el eje de la rueda y las bielas, ya que toda la aceleración, frenada y equilibrio estático (idle) recae sobre ese punto sin piñón libre. En los modelos de iniciación con eje cuadrado (square taper), el aluminio de la biela se asienta a presión sobre un cono de acero de cuatro caras. Si pedaleas con el tornillo central ligeramente flojo aunque sea un solo día, la biela redondeará el alojamiento cuadrado y cogerá una holgura irreversible.",
+        "En los monociclos de gama media-alta con eje ISIS (10 estrías profundas) o Q-Axle, el reparto de fuerzas se multiplica y la tolerancia a saltos es muy superior. Aun así, conviene comprobar el par de apriete de los tornillos de biela tras las tres primeras salidas de un monociclo nuevo (cuando el metal se asienta) y repetir la revisión cada mes."
+      ],
+      "bullets": [
+        "Par de apriete típico: 35–40 Nm en eje cuadrado; 40–45 Nm en eje ISIS.",
+        "Nunca uses fija-tornillos fuerte (rojo) en las bielas; si necesitas seguridad extra, usa fijador medio (azul) únicamente en la punta de la rosca."
+      ]
+    },
+    {
+      "id": "orientacion-del-sillin-y-tija",
+      "heading": "Alineación del sillín, tija y apriete del cierre.",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que el monociclo tira constantemente hacia un lado o te duelen las rodillas tras diez minutos de práctica, comprueba que la parte delantera del sillín esté perfectamente alineada con la rueda. Además, el protector plástico delantero del sillín suele ser más estrecho que el trasero: recuerda que al montar, la parte más ancha y curvada va detrás para recoger los isquiones.",
+        "No lubriques nunca la tija del sillín dentro del tubo del cuadro. Si la tija resbala hacia abajo pese a cerrar la abrazadera con firmeza, limpia ambos tubos con alcohol isopropílico para eliminar restos de aceite y aplica una pizca de pasta de fricción de montaje para bicicletas."
+      ]
+    },
+    {
+      "id": "revision-rapida-antes-de-rodar",
+      "heading": "Lista de chequeo en 60 segundos antes de cada sesión.",
+      "level": 2,
+      "paragraphs": [
+        "Acostumbrarse a revisar el monociclo antes de subir evita caídas por fallo mecánico y alarga la vida útil de los rodamientos. Sujeta el sillín con una mano, levanta la rueda del suelo y hazla girar suavemente para detectar roces en el cuadro o radios flojos. Después, sujeta ambas bielas con las manos e intenta moverlas lateralmente para comprobar que no hay juego en los rodamientos sellados.",
+        "Por último, verifica con los dedos que las tuercas de los cuatro tornillos de los soportes de rodamientos (bearing housings) están firmes por igual. Un soporte apretado en exceso frena el giro de la rueda y desgasta los rodamientos de bolas prematuramente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se aflojan los pedales de mi monociclo si los acabo de apretar?",
+      "answer": "Casi siempre ocurre porque las bielas se montaron al revés (la biela L en el lado derecho y la R en el izquierdo). Al invertir las bielas, las roscas trabajan al contrario del pedaleo hacia adelante y los pedales se desenroscan solos en pocos minutos."
+    },
+    {
+      "question": "¿Qué pasa si uso el monociclo con la rueda demasiado baja de presión?",
+      "answer": "Rodar por debajo de 25 PSI en un neumático de calle de 20 pulgadas aumenta el riesgo de pellizcar la cámara contra un bordillo, frena la inercia de avance y deforma la carcasa lateral de la cubierta, dificultando los giros rápidos."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar los rodamientos de la rueda?",
+      "answer": "Los rodamientos sellados estándar de 40 o 42 mm suelen durar varios años si no ruedan bajo lluvia intensa o barro. Cámbialos únicamente cuando notes un tacto arenoso al girar el eje con la mano o aparezca holgura lateral en la rueda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monociclos-aprender-circo-amazon",
+    "mejores-tablas-rola-bola-y-slacklines-equilibrio",
+    "qu-ax-luxus-20-monociclo",
+    "gibbon-classicline-15m-slackline"
+  ]
+}

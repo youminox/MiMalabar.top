@@ -1,0 +1,183 @@
+{
+  "id": 88,
+  "slug": "truco-genocide-y-suicidio-infinito-diabolo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Introducción al Genocide y Suicidio Infinito con Diábolo",
+  "metaDescription": "Tutorial paso a paso para soltar un palo en el aire y atrapar el bucle de la cuerda sin perder inercia, aprovechando el triple rodamiento.",
+  "primaryKeyword": "truco genocide diabolo tutorial",
+  "secondaryKeywords": [
+    "truco genocide diabolo tutorial",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre truco genocide diabolo tutorial.",
+  "amazonBrandsModels": [
+    "Sundia Shining Triple Bearing"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo / Trucos de Cuerda y Suelta",
+    "weight": "250–265 g",
+    "dimensions": "128–132 mm diámetro de copa",
+    "material": "Copas de TPE flexible + eje de triple rodamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Genocide con diábolo consiste en envolver el eje con una vuelta de cuerda (wrap), lanzar el diábolo ligeramente hacia arriba y soltar un palo para que gire en órbita alrededor del eje mientras atrapas de nuevo la baqueta al completarse la rotación. En el Suicidio Infinito encadenas giros continuos del palo libre mediante impulsos de muñeca sin volver a sujetar el extremo suelto hasta el cierre.",
+  "comparisonTable": {
+    "caption": "Progresión técnica desde el Suicidio clásico hasta el Genocide y Suicidio Infinito.",
+    "headers": [
+      "Truco",
+      "Configuración de cuerda",
+      "Velocidad de eje requerida",
+      "Punto crítico de ejecución"
+    ],
+    "rows": [
+      [
+        "Suicidio clásico (Suicide)",
+        "Cuerda abierta sin nudo en el eje",
+        "Media (2,000–3,000 RPM)",
+        "Soltar y atrapar el palo sin que el diábolo se ladee"
+      ],
+      [
+        "Mini Genocide",
+        "1 vuelta simple (wrap) cerrada",
+        "Media-alta",
+        "Timing exacto de suelta antes de que muerda la cuerda"
+      ],
+      [
+        "Genocide completo",
+        "Wrap + rotación de 360° bajo el brazo o frontal",
+        "Alta (eje de rodamientos)",
+        "Tensión constante del palo guía durante la órbita"
+      ],
+      [
+        "Suicidio Infinito (Infinite Suicide)",
+        "Lazadas continuas sobre el eje libre",
+        "Muy alta (triple rodamiento)",
+        "Pulsos rítmicos de muñeca en plano vertical limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sundia Shining Triple Bearing",
+      "badge": "Estándar Pro para Trucos de Suelta",
+      "bestFor": "Diabolistas intermedios y avanzados que buscan máxima duración de giro en suicidios y genocides",
+      "weightSpec": "252 g",
+      "sizeSpec": "128 mm diámetro · 146 mm largo",
+      "materialSpec": "Copas de policarbonato/TPE + eje ancho de triple rodamiento",
+      "levelSpec": "Intermedio a Competición",
+      "priceRange": "55–68 € / USD",
+      "keySpecs": [
+        "Eje unidireccional de triple rodamiento sellado",
+        "Copas semitranslúcidas de alta resistencia a impactos",
+        "Ranura ancha que facilita encadenar múltiples wraps",
+        "Excelente estabilidad giroscópica a bajas y altas RPM"
+      ],
+      "pros": [
+        "Retiene el giro hasta 4 veces más que un diábolo de eje fijo",
+        "Las copas soportan golpes secos contra el suelo al fallar un genocide",
+        "Eje lo bastante ancho para que el palo no choque con los bordes al orbitar"
+      ],
+      "cons": [
+        "Exige palos con cuerda de buena rigidez para no enredarse en la ranura",
+        "No permite hacer el truco del ascensor (elevator) al girar libre en un sentido"
+      ],
+      "analysis": "El Sundia Shining Triple Bearing es una referencia directa para dominar el Genocide y el Suicidio Infinito. Su sistema de triple rodamiento elimina casi por completo la fricción cuando la cuerda se queda floja durante la fracción de segundo en que sueltas el palo. Además, su peso de 252 gramos reparte la masa en el perímetro de las copas, generando un efecto giroscópico muy estable que perdona pequeños desvíos de plano al atrapar la baqueta en el aire.",
+      "queryES": "Sundia Shining Triple Bearing diabolo",
+      "queryUS": "Sundia Shining Triple Bearing diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-y-equipo",
+      "heading": "Velocidad de giro, cuerda y tipo de eje necesarios.",
+      "level": 2,
+      "paragraphs": [
+        "Intentar un Genocide con poca velocidad angular o con una cuerda desgastada termina invariablemente en un nudo brusco que lanza el diábolo fuera de plano. Necesitas acelerar el diábolo con firmeza usando el látigo chino (whip acceleration) hasta que el sonido del eje sea agudo y estable.",
+        "La longitud de la cuerda debe llegar aproximadamente desde el suelo hasta tu axila o el centro del pecho. Si es demasiado larga, el palo suelto describirá un radio enorme y perderás el control de la órbita; si es demasiado corta, golpearás las copas antes de completar el giro. Usa baquetas de fibra de carbono o aluminio con agarre de espuma para que el equilibrio del palo sea predecible al soltarlo."
+      ],
+      "bullets": [
+        "Eje recomendado: el triple rodamiento ofrece un margen de error mucho mayor que el eje fijo porque el diábolo no frena al rozar la cuerda suelta.",
+        "Estado de la cuerda: sustitúyela si está deshilachada; las fibras sueltas enganchan el eje en pleno wrap.",
+        "Orientación: recuerda que en un diábolo de rodamiento debes acelerar siempre en el sentido libre del eje."
+      ]
+    },
+    {
+      "id": "mecanica-del-suicidio-clasico-paso-a-paso",
+      "heading": "Paso 1: dominar el Suicidio clásico antes de envolver.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir una vuelta en el eje, automatiza el Suicidio básico (Suicide). Con el diábolo girando rápido frente a ti, da un pequeño tirón vertical hacia arriba para darle un palmo de vuelo limpio y suelta inmediatamente el palo izquierdo (si eres diestro).",
+        "Tu mano derecha debe describir un pequeño círculo hacia arriba y hacia el centro para mantener la tensión centrífuga. El palo izquierdo girará 360 grados alrededor del eje del diábolo y volverá exactamente frente a tu mano izquierda para atraparlo de nuevo antes de que el diábolo caiga sobre la cuerda tensa."
+      ],
+      "callout": {
+        "label": "Error frecuente",
+        "text": "No lances el palo libre hacia arriba con fuerza. Solo debes abrir los dedos en el instante en que el diábolo despega; la tensión de la mano contraria se encarga de generar la órbita."
+      }
+    },
+    {
+      "id": "ejecucion-del-genocide-con-wrap",
+      "heading": "Paso 2: cómo ejecutar el Genocide con vuelta en el eje.",
+      "level": 2,
+      "paragraphs": [
+        "El Genocide añade una vuelta (wrap) alrededor del eje antes de soltar el palo, lo que cambia la física del lanzamiento y evita que el diábolo caiga libremente mientras la baqueta orbita. Para prepararlo, cruza el palo derecho por encima del izquierdo y rodea el eje de modo que la cuerda abrace el rodamiento desde el lado opuesto al habitual.",
+        "En ese instante, tira hacia arriba con ambos palos de forma simétrica para elevar el diábolo unos 40 centímetros y suelta el palo izquierdo en el punto de máxima tensión. La vuelta en el eje actúa como ancla temporal: el palo izquierdo gira por delante o por detrás de tu plano corporal y vuelve a tu mano mientras la vuelta se deshace limpiamente en la recepción."
+      ],
+      "bullets": [
+        "Plano frontal estricto: mantén los dos palos paralelos a tu pecho para que el palo suelto no choque con tus antebrazos.",
+        "Recepción amortiguada: al atrapar el palo, baja ligeramente ambas manos acompañando el peso del diábolo para evitar rebotes.",
+        "Prueba en sentido inverso: una vez dominado soltando la izquierda, practica el wrap contrario para soltar la mano derecha."
+      ]
+    },
+    {
+      "id": "transicion-al-suicidio-infinito",
+      "heading": "Paso 3: encadenar el Suicidio Infinito sin perder plano.",
+      "level": 2,
+      "paragraphs": [
+        "El Suicidio Infinito (Infinite Suicide) lleva el control de la fuerza centrífuga un paso más allá: en lugar de atrapar el palo tras una sola vuelta, mantienes la baqueta girando en órbita continua alrededor del eje del diábolo.",
+        "Para lograrlo, realiza un pequeño impulso rítmico hacia arriba con la mano que sujeta el palo guía cada vez que el palo libre pasa por la parte inferior de su trayectoria. Es el mismo principio físico que hacer girar una honda: si aplicas un pulso seco demasiado pronto o demasiado tarde, el diábolo saldrá despedido lateralmente. Cuando decidas cerrar el truco, reduce ligeramente el ritmo del pulso y atrapa el palo al subir por el lateral."
+      ]
+    },
+    {
+      "id": "diagnostico-de-fallos-comunes",
+      "heading": "Por qué se enreda la cuerda o se ladea el diábolo.",
+      "level": 2,
+      "paragraphs": [
+        "Si al intentar el Genocide el diábolo sale disparado hacia tu cara o se queda atascado en un nudo ciego, estás haciendo el wrap en el sentido equivocado respecto al giro del rodamiento. Comprueba visualmente que al tirar de ambos palos la cuerda desliza con suavidad y no muerde el eje.",
+        "Si el diábolo se inclina hacia delante o hacia atrás durante el Suicidio Infinito, significa que tu mano guía no está alineada en el mismo plano vertical que las copas. Practica frente a un espejo o grábate de perfil para verificar que el movimiento de muñeca es puramente vertical y no describe un cono lateral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el Genocide con un diábolo de eje fijo?",
+      "answer": "Es posible hacer un Genocide aislado con eje fijo, pero requiere una velocidad inicial altísima y una precisión milimétrica porque la fricción frena el diábolo en cuanto hay contacto. Para encadenar varios o hacer el Suicidio Infinito es prácticamente obligatorio usar un diábolo de rodamientos."
+    },
+    {
+      "question": "¿Qué longitud de palo es mejor para estos trucos de suelta?",
+      "answer": "Los palos cortos o medios (entre 30 y 32 cm) en fibra de carbono o aluminio ofrecen el mejor equilibrio entre momento de inercia y manejabilidad. Los palos de madera muy largos resultan lentos al orbitar y golpean con más facilidad los antebrazos."
+    },
+    {
+      "question": "¿Por qué el palo libre golpea las copas del diábolo a mitad del giro?",
+      "answer": "Suele ocurrir por falta de tensión centrífuga de la mano guía en el instante de soltar. Si dejas la cuerda floja después de abrir los dedos, el radio de giro colapsa hacia el centro y la baqueta choca contra la copa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

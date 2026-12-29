@@ -1,0 +1,285 @@
+{
+  "id": 165,
+  "slug": "contact-poi-esfera-80mm-90mm-guia",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Contact Poi (80–90 mm): Guía de Compra y Mejores Modelos",
+  "metaDescription": "Todo sobre el Contact Poi con esfera pesada y pomo de silicona para paradas, rodamientos y lanzamientos: Play Contact Poi y UltraPoi OrbPoi.",
+  "primaryKeyword": "contact poi 80mm 90mm",
+  "secondaryKeywords": [
+    "poi de contacto silicona",
+    "poi lanzamientos pomos",
+    "play contact poi ultrapoi"
+  ],
+  "searchIntentSummary": "Guía comercial especializada por tipo de producto: contact poi 80mm 90mm.",
+  "amazonBrandsModels": [
+    "UltraPoi OrbPoi",
+    "Play Contact Poi 90mm",
+    "Flowtoys Podpoi v2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Contact Poi / Flow Arts",
+    "weight": "140 – 210 g por unidad",
+    "dimensions": "Esfera 80–90 mm · cuerda 60–70 cm",
+    "material": "PVC / Silicona + cuerda estática + pomo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "11 min de lectura",
+  "wordCount": 2171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para practicar contact poi con rodamientos por brazos, paradas y lanzamientos limpios, la medida estándar está entre 80 mm y 90 mm con cuerda gruesa (8–10 mm) y pomo pesado de silicona. La Play Contact Poi 90 mm es la opción de entrenamiento diurno más equilibrada por su peso e inercia; si buscas versión luminosa LED recargable, la UltraPoi OrbPoi destaca por su forma esférica real, mientras que las Flowtoys Podpoi v2 son la alternativa blanda más resistente.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores modelos de contact poi y poi LED en Amazon.",
+    "headers": [
+      "Modelo",
+      "Diámetro / Forma",
+      "Peso aprox.",
+      "Iluminación",
+      "Puntos fuertes"
+    ],
+    "rows": [
+      [
+        "Play Contact Poi 90 mm",
+        "90 mm (esfera)",
+        "185 g c/u",
+        "No (diurno / UV)",
+        "Inercia real de contacto y bajo coste"
+      ],
+      [
+        "UltraPoi OrbPoi",
+        "90 mm (esfera)",
+        "180 g c/u",
+        "LED RGB recargable",
+        "Esfera perfecta para aislamientos nocturnos"
+      ],
+      [
+        "Flowtoys Podpoi v2",
+        "72 x 102 mm (cápsula)",
+        "145 g c/u",
+        "LED Capsule 2.0",
+        "Silicona blanda irrompible y garantía de por vida"
+      ],
+      [
+        "Juggle Dream Contact Poi 80 mm",
+        "80 mm (esfera)",
+        "155 g c/u",
+        "No (diurno)",
+        "Ligereza para manos pequeñas y lanzamientos rápidos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Contact Poi 90 mm",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Entrenamiento técnico diurno, body rolls, aislamientos y gunslingers",
+      "weightSpec": "185 g por poi",
+      "sizeSpec": "Esfera 90 mm · cuerda 10 mm ajustable",
+      "materialSpec": "PVC rotomoldeado + cuerda poliéster + pomo silicona",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "24–32 € / USD (par)",
+      "keySpecs": [
+        "Cabeza esférica de 90 mm con relleno equilibrado",
+        "Cuerda estática gruesa de 10 mm muy cómoda para enrollar en dedos",
+        "Pomo de silicona (knob) con contrapeso para lanzamientos",
+        "Longitud regulable cortando y anudando en segundos"
+      ],
+      "pros": [
+        "Superficie esférica exacta que rueda sin saltos por antebrazos y hombros",
+        "La cuerda de 10 mm no se clava en la piel ni se enreda fácilmente",
+        "Precio muy accesible para empezar con material de nivel profesional"
+      ],
+      "cons": [
+        "No incluye luz LED para actuaciones nocturnas",
+        "Los golpes en las espinillas a máxima velocidad se notan más que con un poi textil"
+      ],
+      "analysis": "La Play Contact Poi de 90 mm es la referencia directa cuando quieres aprender contact poi puro sin distracciones. A diferencia de las cariocas tradicionales de tela ligera o calcetín, aquí la cabeza pesa alrededor de 185 gramos y mantiene una esfericidad perfecta, lo que permite que la bola ruede de forma continua desde la muñeca hasta el hombro (arm rolls) y se detenga en equilibrio sobre el dorso de la mano o la frente. Otro acierto clave es el conjunto cuerda-pomo: la cuerda estática de 10 mm ofrece rigidez suficiente para ejecutar gunslingers, fishtails y lanzamientos de pomo sin que se retuerza, mientras que el pomo de silicona aporta el contrapeso exacto para que ambos extremos giren en armonía.",
+      "queryES": "Play Contact Poi 90mm cariocas",
+      "queryUS": "Play Contact Poi 90mm juggling"
+    },
+    {
+      "name": "UltraPoi OrbPoi",
+      "badge": "Mejor Contact Poi LED",
+      "bestFor": "Flow arts nocturno que combina rodamientos de contacto y efectos visuales LED",
+      "weightSpec": "180 g por poi",
+      "sizeSpec": "Esfera 90 mm · cuerda 10 mm",
+      "materialSpec": "Silicona translúcida + módulo LED USB",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "110–140 € / USD (par)",
+      "keySpecs": [
+        "Carcasa esférica de 90 mm en silicona difusora",
+        "Módulo LED recargable por micro-USB / USB-C con decenas de modos",
+        "Incluye pomos Ultraknob con luz opcional",
+        "Cuerda gruesa de 10 mm lista para lanzamientos"
+      ],
+      "pros": [
+        "Uno de los pocos pois LED realmente esféricos pensados para contact poi",
+        "Tacto de silicona suave que amortigua impactos accidentales",
+        "Brillo uniforme en toda la esfera sin puntos ciegos"
+      ],
+      "cons": [
+        "Inversión notablemente superior a un par diurno sin electrónica",
+        "Requiere recargar las dos cabezas antes de cada sesión nocturna"
+      ],
+      "analysis": "La mayoría de pois luminosos del mercado tienen forma de tubo o cápsula alargada, lo cual limita muchísimo los trucos de contacto porque ruedan de manera irregular sobre el cuerpo. El UltraPoi OrbPoi resuelve esa carencia integrando electrónica LED recargable dentro de una esfera real de silicona de 90 mm. Su tacto ligeramente gomoso mejora el agarre en los stalls y en los giros sobre el antebrazo, al tiempo que protege tus codos y rodillas si pierdes el control en un lanzamiento. Con un peso cercano a los 180 g y cuerda de 10 mm, la transición desde unas Play diurnas de 90 mm resulta prácticamente inmediata.",
+      "queryES": "UltraPoi OrbPoi contact poi LED",
+      "queryUS": "UltraPoi OrbPoi LED contact poi"
+    },
+    {
+      "name": "Flowtoys Podpoi v2",
+      "badge": "Máxima Durabilidad LED",
+      "bestFor": "Spinners híbridos que priorizan resistencia, sincronización y lanzamientos",
+      "weightSpec": "145 g por poi",
+      "sizeSpec": "72 x 102 mm · cuerda Smithy 8–10 mm",
+      "materialSpec": "Silicona médica blanda + Capsule 2.0",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "135–165 € / USD (par)",
+      "keySpecs": [
+        "Cápsulas v2 sincronizables de forma inalámbrica",
+        "Carcasa de silicona muy blanda que no duele al golpear",
+        "Batería interna recargable de larga duración",
+        "Más de 60 modos personalizables y acelerómetro reactivo"
+      ],
+      "pros": [
+        "Prácticamente irrompibles: soportan caídas sobre cemento sin problema",
+        "El impacto contra el cuerpo es casi indoloro frente a cabezas rígidas",
+        "Ecosistema de iluminación y sincronización líder en el sector"
+      ],
+      "cons": [
+        "Al no ser una esfera perfecta, los rodamientos largos por el brazo son menos limpios",
+        "Peso algo más ligero (145 g) que un contact poi clásico de 90 mm"
+      ],
+      "analysis": "Aunque la Flowtoys Podpoi v2 no tiene forma esférica pura sino de lágrima o cápsula acolchada, merece un puesto destacado en esta guía porque muchísimos practicantes de poi moderno la usan para lanzamientos, isolations y contacto básico. Su silicona de alta elasticidad absorbe los golpes de tal manera que puedes ensayar trucos arriesgados sin miedo a hacerte daño ni dañar el LED interno. Además, su electrónica Capsule 2.0 permite sincronizar ambas unidades para que cambien de patrón cromático al unísono o reaccionen a la velocidad de giro. Eso sí: si tu objetivo principal son los body rolls largos y milimétricos, una esfera real de 80 o 90 mm sigue siendo superior.",
+      "queryES": "Flowtoys Podpoi v2 LED poi",
+      "queryUS": "Flowtoys Podpoi v2"
+    },
+    {
+      "name": "Juggle Dream Contact Poi 80 mm",
+      "badge": "Alternativa 80 mm",
+      "bestFor": "Manos pequeñas, lanzamientos rápidos y secuencias de alta velocidad",
+      "weightSpec": "155 g por poi",
+      "sizeSpec": "Esfera 80 mm · cuerda 8–9 mm",
+      "materialSpec": "PVC firme + pomo de silicona",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "20–26 € / USD (par)",
+      "keySpecs": [
+        "Esfera compacta de 80 mm para menor fatiga en muñeca",
+        "Peso equilibrado de ~155 g",
+        "Pomo ergonómico para agarre con dos dedos",
+        "Colores brillantes de alta visibilidad"
+      ],
+      "pros": [
+        "Mucho más ágil en weaves rápidos, hiperloops y anti-spins",
+        "Menos exigente con los hombros en sesiones largas",
+        "Tamaño cómodo para aislar la esfera con manos pequeñas"
+      ],
+      "cons": [
+        "Menor inercia en rodamientos lentos por la espalda que una de 90 mm",
+        "La cuerda de 8–9 mm puede sentirse algo más fina si estás acostumbrado a 10 mm"
+      ],
+      "analysis": "No todo el mundo se siente cómodo moviendo casi 400 gramos totales entre las dos manos. La versión de 80 mm de Juggle Dream reduce el diámetro en diez milímetros y baja el peso a unos 155 g por unidad, creando un poi más nervioso y ágil. Si tu estilo mezcla lanzamientos de pomo, trucos rápidos de cuerda y aislamientos breves —o si tienes complexión menuda—, los 80 mm permiten acelerar y frenar el plano de giro con menor esfuerzo de muñeca y antebrazo.",
+      "queryES": "Juggle Dream Contact Poi 80mm",
+      "queryUS": "Juggle Dream Contact Poi 80mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "80mm-vs-90mm-en-contact-poi",
+      "heading": "Diferencias reales entre 80 mm y 90 mm en Contact Poi.",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre una esfera de 80 mm y una de 90 mm determina el carácter de tu estilo. La esfera de 80 mm pesa habitualmente entre 145 y 160 gramos; ofrece menor resistencia al aire y cambia de dirección con rapidez, lo que favorece patrones técnicos veloces, lanzamientos bajos y giros cerrados cerca del torso.",
+        "La medida de 90 mm sube hasta los 180–195 gramos y aporta un radio mayor. Ese volumen adicional hace que la bola ruede de forma más estable y lenta sobre el antebrazo, el codo o el pecho, perdonando pequeños errores de alineación. En el circuito actual de flow arts, 90 mm es la talla más popular para contact poi puro, mientras que 80 mm sigue siendo la favorita de quienes buscan velocidad o tienen manos pequeñas."
+      ],
+      "bullets": [
+        "80 mm (~155 g): ideal para rapidez, complejos de cuerda, manos pequeñas y menor fatiga.",
+        "90 mm (~185 g): estándar actual para rodamientos largos, aislamientos limpios y mejor lectura visual.",
+        "100 mm (>210 g): tamaño extremo solo recomendable para especialistas de contacto lento."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si vienes de cariocas de calcetín o tela muy ligeras, el salto directo a 90 mm puede sobrecargar tus muñecas los primeros días. Entrena en bloques de 15 minutos y ajusta la cuerda a una longitud algo más corta al principio."
+      }
+    },
+    {
+      "id": "cuerda-y-pomo-silicona",
+      "heading": "Por qué la cuerda gruesa y el pomo de silicona cambian el juego.",
+      "level": 2,
+      "paragraphs": [
+        "En el poi clásico se usaban cintas planas o cadenas con presillas de tela para meter dos dedos (finger loops). En el contact poi moderno las presillas desaparecen y se sustituyen por un pomo macizo de silicona (knob) sujeto entre el pulgar y el índice o entre el índice y el corazón. Al no estar atado a tus dedos, puedes soltar el poi al aire en cualquier instante, atraparlo por el pomo o lanzarlo alrededor del cuerpo.",
+        "El grosor de la cuerda también es determinante. Una cuerda estática de 9 a 11 mm (como las VPC o las cuerdas trenzadas de poliéster grueso) mantiene cierta estructura en el aire: cuando empujas la esfera en un gunslinger o enrollas la cuerda en un tangle, no se enreda ni corta la piel como haría un cordón fino de 4 mm."
+      ]
+    },
+    {
+      "id": "como-ajustar-la-longitud-de-cuerda",
+      "heading": "Cómo medir y ajustar la longitud ideal de tus pois.",
+      "level": 2,
+      "paragraphs": [
+        "Una cuerda demasiado larga golpea el suelo en cada giro bajo y entorpece los cruces frente a las piernas; una demasiado corta te impide rodear el cuerpo con fluidez. La medida inicial más fiable consiste en sujetar la esfera con el brazo estirado hacia abajo y comprobar que el pomo llegue aproximadamente hasta la axila o un par de centímetros por debajo del hombro.",
+        "Si priorizas trucos técnicos con lanzamientos y gunslingers, muchos malabaristas recortan dos o tres centímetros adicionales para ganar control. Antes de cortar la cuerda de forma definitiva, haz un nudo provisional bajo el pomo o ata una goma temporal y prueba tus patrones favoritos durante un par de sesiones."
+      ],
+      "bullets": [
+        "Para empezar: distancia desde la punta de los dedos hasta la axila.",
+        "Para lanzamientos y giros técnicos rápidos: 2–3 cm más corta que la axila.",
+        "Sella siempre el extremo cortado con un mechero con cuidado para que el trenzado no se deshilache."
+      ]
+    },
+    {
+      "id": "pvc-vs-silicona-en-la-esfera",
+      "heading": "Esferas de PVC rotomoldeado frente a cabezas de silicona.",
+      "level": 2,
+      "paragraphs": [
+        "Las cabezas de PVC rotomoldeado (como las Play) son ligeramente firmes, muy económicas y mantienen una esfericidad impecable con el paso de los años. Su superficie lisa desliza rápido sobre la ropa, lo cual gusta a quienes ejecutan pases veloces por detrás de la espalda, aunque el impacto accidental contra la cara o los nudillos resulta más seco.",
+        "Las esferas de silicona —habituales en modelos LED como el UltraPoi OrbPoi o en contact pois de gama alta— ofrecen un tacto más blando y adherente. Se agarran mejor en paradas sobre el antebrazo sin resbalar, absorben golpes y resultan mucho más amables si estás aprendiendo lanzamientos por encima de la cabeza."
+      ]
+    },
+    {
+      "id": "trucos-basicos-para-estrenar-tu-contact-poi",
+      "heading": "Primeros trucos para aprovechar el peso de tu contact poi.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez ajustada la cuerda, empieza por consolidar las paradas limpias (stalls) hacia abajo y hacia los lados, dejando que la esfera descanse brevemente sobre el dorso de la mano antes de invertir el plano. Después, practica el rodamiento básico por el antebrazo (arm roll) con el codo ligeramente flexionado para que la bola trace un camino recto hacia el hombro.",
+        "Cuando domines la sensación de peso en la esfera, introduce los lanzamientos de pomo (knob throws) y los giros de un tiempo en horizontal (pendulums y fishtails), donde el contrapeso de silicona demuestra su verdadera utilidad frente a las presillas textiles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar en tu compra.",
+    "paragraphs": [
+      "Si estás empezando en el contact poi o quieres un par fiable para entrenar todos los días a plena luz del día, la Play Contact Poi de 90 mm es la compra más sensata: cuesta alrededor de 30 euros, trae cuerda gruesa de 10 mm, pomo ergonómico y una esfera exacta que no se deforma. Si prefieres algo más ligero y rápido o tienes manos pequeñas, la versión de 80 mm de Juggle Dream te dará mayor agilidad.",
+      "Si lo tuyo es el escenario nocturno o los festivales y quieres iluminación LED sin renunciar a la forma esférica para hacer rodamientos, el UltraPoi OrbPoi de 90 mm es la opción más fiel al contact poi real. Y si valoras por encima de todo la suavidad en los impactos, la sincronización inalámbrica de colores y la resistencia extrema ante caídas, las Flowtoys Podpoi v2 siguen siendo imbatibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor empezar con contact poi de 80 mm o de 90 mm?",
+      "answer": "La medida de 90 mm (~185 g) es la más popular porque ofrece mayor inercia y estabilidad en rodamientos por brazos y paradas. Sin embargo, si tienes manos pequeñas, poca fuerza de muñeca o prefieres un estilo muy rápido con weaves y lanzamientos cortos, 80 mm (~155 g) te resultará más cómoda."
+    },
+    {
+      "question": "¿Puedo cambiar la cuerda o los pomos de un contact poi?",
+      "answer": "Sí, casi todos los modelos profesionales como Play, UltraPoi o Juggle Dream utilizan sistemas modulares. Puedes sustituir la cuerda gastada por otra de poliéster o nylon de 8 a 11 mm y cambiar los pomos cuando quieras simplemente deshaciendo el nudo interno o sacando el tapón de silicona."
+    },
+    {
+      "question": "¿Las Flowtoys Podpoi v2 sirven para contact poi?",
+      "answer": "Sirven para lanzamientos de pomo, aislamientos básicos y paradas gracias a su tacto de silicona y su peso de 145 g, pero al tener forma de cápsula alargada en lugar de esfera perfecta, los rodamientos largos por antebrazos y hombros son más irregulares que con una bola de 80 o 90 mm."
+    },
+    {
+      "question": "¿Cuánto debe medir la cuerda de un contact poi?",
+      "answer": "Como punto de partida, con el brazo relajado hacia abajo y la esfera tocando apenas el suelo o a la altura de los dedos, el pomo debe quedar justo bajo la axila. A partir de ahí, los malabaristas centrados en lanzamientos suelen acortarla entre 2 y 4 cm para ganar precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

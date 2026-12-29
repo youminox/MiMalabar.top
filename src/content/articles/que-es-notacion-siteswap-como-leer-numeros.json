@@ -1,0 +1,199 @@
+{
+  "id": 55,
+  "slug": "que-es-notacion-siteswap-como-leer-numeros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-y-manipulacion",
+  "title": "Qué es la Notación Siteswap y Cómo Leer Trucos con Números",
+  "metaDescription": "Aprende en 5 minutos el idioma matemático de los malabaristas: qué significa cada número (0 al 7), la regla del promedio y ejemplos como 441 y 531.",
+  "primaryKeyword": "que es siteswap malabares",
+  "secondaryKeywords": [
+    "que es siteswap malabares",
+    "accesorios y manipulacion guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre que es siteswap malabares.",
+  "amazonBrandsModels": [
+    "Play MMX 67mm"
+  ],
+  "propSpecBadge": {
+    "discipline": "Teoría y Patrones Siteswap",
+    "weight": "130 g (Play MMX)",
+    "dimensions": "67 mm de diámetro",
+    "material": "PVC blando + mijo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La notación Siteswap es un sistema matemático estándar que describe trucos de malabares mediante secuencias numéricas donde cada dígito indica cuántos tiempos tarda un objeto en volver a ser lanzado. Los números impares (3, 5, 7) cruzan de una mano a otra, los pares (2, 4, 6) regresan a la misma mano y el promedio aritmético de la secuencia revela exactamente cuántas pelotas o clavas requiere el patrón.",
+  "comparisonTable": {
+    "caption": "Significado práctico de los dígitos en Siteswap asíncrono básico.",
+    "headers": [
+      "Número Siteswap",
+      "Dirección del lanzamiento",
+      "Altura aproximada (pelotas)",
+      "Equivalencia práctica"
+    ],
+    "rows": [
+      [
+        "0",
+        "Mano vacía (pausa)",
+        "Sin objeto",
+        "Hueco de un tiempo sin pelota en la mano"
+      ],
+      [
+        "1",
+        "Pase directo horizontal (cruza)",
+        "Altura del pecho",
+        "Pase rápido recto de izquierda a derecha o viceversa"
+      ],
+      [
+        "2",
+        "Sostén en la misma mano",
+        "Sin vuelo (retención)",
+        "Pausa manteniendo la pelota en la mano durante un beat"
+      ],
+      [
+        "3",
+        "Cruza de mano a mano",
+        "Justo por encima de la cabeza",
+        "Lanzamiento estándar de la cascada de 3 pelotas"
+      ],
+      [
+        "4",
+        "Vuelve a la misma mano",
+        "30 cm sobre el 3",
+        "Columna o fuente estándar de 4 pelotas"
+      ],
+      [
+        "5",
+        "Cruza de mano a mano",
+        "60–70 cm sobre la cabeza",
+        "Lanzamiento alto de cascada de 5 pelotas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play MMX 67 mm Pelotas de Malabares (Set de 3 o 5)",
+      "badge": "Estándar para Practicar Siteswap",
+      "bestFor": "Malabaristas que entrenan 441, 531 y transiciones hacia 4 o 5 pelotas",
+      "weightSpec": "130 g c/u",
+      "sizeSpec": "67 mm · Híbrida",
+      "materialSpec": "Carcasa de PVC flexible + relleno de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Forma perfectamente esférica que mantiene la trayectoria limpia",
+        "130 gramos de peso estable para lanzamientos altos tipo 5 y 6",
+        "Relleno de mijo que evita el rebote molesto en suelo duro",
+        "Acabado mate lavable con agua y jabón neutro"
+      ],
+      "pros": [
+        "No se deforman al hacer multiplex o capturas rápidas",
+        "Excelente visibilidad aérea en lanzamientos altos",
+        "Durabilidad muy superior a las pelotas cosidas de tela"
+      ],
+      "cons": [
+        "67 mm puede resultar algo grande para manos infantiles pequeñas",
+        "Precio por unidad superior al de las beanbags económicas"
+      ],
+      "analysis": "Cuando pasas de la cascada básica a experimentar con Siteswap como 441, 531 o 423, la consistencia en altura y peso de tus pelotas marca la diferencia. Las Play MMX de 67 mm combinan la redondez de una pelota de escenario con el comportamiento muerto al caer de una beanbag rellena de mijo. Sus 130 gramos atraviesan bien el aire en lanzamientos de altura 5 sin desviarse, y su carcasa flexible absorbe impactos en manos y suelos de cemento.",
+      "queryES": "Play MMX 67mm pelotas malabares",
+      "queryUS": "Play MMX 67mm juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-logica-tiempo",
+      "heading": "Por qué los números miden tiempo y no altura física.",
+      "level": 2,
+      "paragraphs": [
+        "Inventada de forma independiente a mediados de los años ochenta por Paul Klimek, Bruce Tiemann y Bengt Magnusson, la notación Siteswap revolucionó el malabarismo al permitir escribir trucos nuevos en papel sin haberlos lanzado jamás. El error más común al empezar a leerla es pensar que un 3 o un 5 miden centímetros de altura. En realidad, cada número representa un intervalo de tiempo discreto llamado beat (pulso), suponiendo que alternas mano derecha e izquierda en ritmo constante.",
+        "Imagina un metrónomo marcando tiempos 1, 2, 3, 4, 5. Si lanzas una pelota en el tiempo 1 y dices que es un 3, significa que esa pelota volverá a ser lanzada tres tiempos más tarde, es decir, en el tiempo 4. Como las manos se alternan (derecha en impares, izquierda en pares), cualquier número impar aterriza en la mano contraria, mientras que cualquier número par regresa inevitablemente a la misma mano que lo lanzó."
+      ],
+      "bullets": [
+        "Beat 1 (mano derecha) lanza un 3 -> aterriza para relanzarse en Beat 4 (mano izquierda).",
+        "Beat 2 (mano izquierda) lanza un 4 -> aterriza para relanzarse en Beat 6 (mano izquierda).",
+        "A mayor número, más tiempo permanece en el aire y por física requiere mayor altura."
+      ]
+    },
+    {
+      "id": "regla-del-promedio-cuantas-pelotas",
+      "heading": "La regla del promedio para saber cuántas pelotas usa un truco.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las combinaciones de dígitos se pueden malabarear físicamente. Para verificar al instante cuántos objetos necesita un patrón Siteswap válido, basta con sumar todos los números de la secuencia repetida y dividir el resultado entre la cantidad de dígitos. Si el resultado no es un número entero exacto, la secuencia es imposible en la vida real.",
+        "Por ejemplo, en el patrón 441 sumamos 4 + 4 + 1 = 9; al dividir 9 entre 3 dígitos obtenemos 3. Eso confirma que 441 es un truco de tres pelotas. En cambio, en 531 sumamos 5 + 3 + 1 = 9, dividido entre 3 vuelve a dar 3 pelotas. Si probamos con 552, sumamos 5 + 5 + 2 = 12, dividido entre 3 da 4: estamos ante un truco elegante de cuatro pelotas donde una de ellas descansa brevemente en la mano."
+      ],
+      "callout": {
+        "label": "Truco rápido de verificación",
+        "text": "Que el promedio dé un número entero es condición necesaria, pero no suficiente: además ninguna pelota puede aterrizar en el mismo beat que otra (regla de no colisión)."
+      }
+    },
+    {
+      "id": "ejemplos-practicos-441-531-423",
+      "heading": "Cómo leer y ejecutar 423, 441 y 531 paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El primer patrón mixto que conviene dominar es el 423 (promedio 3). Desde una cascada normal de tres pelotas, lanzas un 4 recto hacia arriba con la mano derecha, retienes la pelota de la mano izquierda durante un pulso (el 2) y lanzas un 3 cruzado normal con la derecha mientras la mano izquierda retoma el ritmo. Es un ejercicio excelente para entender cómo conviven lanzamientos verticales y cruzados.",
+        "Una vez cómodo con el 423, da el salto al 441 (promedio 3). Aquí lanzas dos columnas paralelas rápidas (4 con derecha, 4 con izquierda) y pasas la tercera pelota de forma horizontal directa de mano a mano justo por debajo (el 1). Por último, el 531 combina un lanzamiento alto cruzado de nivel cinco, un lanzamiento estándar de cascada de nivel tres y un pase horizontal rápido de nivel uno, creando una ilusión visual muy dinámica."
+      ],
+      "bullets": [
+        "423: Entrena la transición entre lanzamientos paralelos (pares) y cruzados (impares).",
+        "441: Enseña a acelerar la mano con un pase horizontal corto sin perder la altura de los 4.",
+        "531: Introduce la altura real de cinco pelotas usando únicamente tres bolas."
+      ]
+    },
+    {
+      "id": "siteswap-sincrono-y-multiplex",
+      "heading": "Qué significan los paréntesis y corchetes en trucos avanzados.",
+      "level": 2,
+      "paragraphs": [
+        "Hasta aquí hemos visto el Siteswap vanilla o asíncrono, donde las manos lanzan de manera alterna. Sin embargo, cuando lanzas dos pelotas exactamente al mismo tiempo con ambas manos —como en las columnas simultáneas de cuatro pelotas—, la notación utiliza paréntesis separados por una coma, por ejemplo (4,4). Si las pelotas cruzan de mano simultáneamente se añade una equis al número, como en (4x,4x), y todos los números pasan a ser pares.",
+        "Por su parte, los corchetes indican lanzamientos multiplex: arrojar dos o más pelotas desde una misma mano en un único beat. La secuencia [33]3 representa lanzar dos pelotas juntas desde una mano seguidas de un lanzamiento simple desde la otra. Conocer estas dos convenciones te permitirá descifrar casi cualquier vídeo o tutorial técnico de malabares modernos."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-leer-siteswap",
+      "heading": "Errores típicos al interpretar notación numérica por primera vez.",
+      "level": 2,
+      "paragraphs": [
+        "El tropiezo más habitual ocurre con el número 2. Muchos principiantes leen un 2 como un lanzamiento diminuto de diez centímetros, cuando en la práctica el 2 suele ejecutarse simplemente sosteniendo la pelota en la mano durante un tiempo sin soltarla. Intentar lanzar cada 2 genera prisas innecesarias y descoordina el patrón siguiente.",
+        "El segundo fallo consiste en ignorar que el tiempo entre beats debe mantenerse constante. Si lanzas un 5 demasiado bajo, tendrás que acelerar el ritmo de tus manos y el 3 o el 1 posteriores chocarán en el aire. Practica siempre escuchando un metrónomo mental uniforme y adapta la altura de tu brazo al número que toca lanzar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Siteswap describe dónde pasan los brazos, como en el Mills Mess?",
+      "answer": "No. El Siteswap estándar solo registra la cadencia temporal y qué mano atrapa cada objeto, pero no indica si lanzas por debajo de la pierna, detrás de la espalda o cruzando los brazos. Por ejemplo, la cascada normal y el Mills Mess comparten exactamente el mismo Siteswap: 3."
+    },
+    {
+      "question": "¿Qué significa una letra en lugar de un número en Siteswap, como 97531 o b?",
+      "answer": "A partir del número 10 se utilizan letras minúsculas en sistema hexadecimal para mantener un solo carácter por beat: la letra a equivale a 10, la b a 11, la c a 12 y así sucesivamente. Un 97531 no lleva letras, pero trucos de seis o siete pelotas con lanzamientos muy altos sí recurren a ellas."
+    },
+    {
+      "question": "¿Sirve la notación Siteswap también para clavas y aros?",
+      "answer": "Sí, funciona exactamente igual para cualquier objeto lanzado en el aire: pelotas, aros, clavas e incluso malabares en pareja (passing). En clavas, un número más alto además implica dar más vueltas de rotación en el aire (giro doble o triple) para que el mango llegue a tiempo a la mano."
+    },
+    {
+      "question": "¿Cuál es la mejor app o web para visualizar un Siteswap antes de intentarlo?",
+      "answer": "El simulador gratuito Juggling Lab (disponible en navegador y escritorio) te permite escribir cualquier secuencia como 441 o 531 y ver una animación en 3D en cámara lenta, validando automáticamente si el patrón es matemáticamente posible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panuelos-de-malabares-ninos-educacion",
+    "mejores-bolsas-mochilas-accesorios-malabaristas",
+    "juggle-dream-panuelos-malabares-60cm",
+    "zeekio-pro-juggling-kit-completo"
+  ]
+}

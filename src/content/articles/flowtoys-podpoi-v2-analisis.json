@@ -1,0 +1,252 @@
+{
+  "id": 105,
+  "slug": "flowtoys-podpoi-v2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Flowtoys Podpoi v2: Análisis de los Poi LED de Referencia Mundial",
+  "metaDescription": "Evaluación de los Flowtoys Podpoi v2 con cápsulas 2.0: carcasa de silicona ultra blanda, sincronización inalámbrica y por qué lideran el flow arts.",
+  "primaryKeyword": "flowtoys podpoi v2",
+  "secondaryKeywords": [
+    "podpoi v2 opiniones",
+    "mejores poi led profesionales",
+    "flowtoys capsule 2.0"
+  ],
+  "searchIntentSummary": "Análisis profundo de modelo específico flowtoys podpoi v2 disponible en Amazon.",
+  "amazonBrandsModels": [
+    "Flowtoys Podpoi v2",
+    "UltraPoi OrbPoi",
+    "Fun in Motion Spinballs LED Poi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi LED / Cariocas Flow Arts",
+    "weight": "140 g por unidad (con correa Smithy)",
+    "dimensions": "95 mm alto x 70 mm diámetro",
+    "material": "Silicona médica ultra blanda + cápsula 2.0"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 2029,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Flowtoys Podpoi v2 siguen siendo la referencia indiscutible en poi LED gracias a la combinación de sus cápsulas 2.0 con sincronización inalámbrica, más de 60 modos personalizables y una carcasa de silicona en pétalos prácticamente indestructible que amortigua cualquier impacto corporal. Son ideales desde el primer día hasta escenarios profesionales, aunque su forma de lágrima exige adaptarse si buscas lanzamientos puramente esféricos de contacto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Flowtoys Podpoi v2 frente a sus rivales directos en Amazon.",
+    "headers": [
+      "Modelo",
+      "Peso y Diámetro",
+      "Batería y Carga",
+      "Sincronización y Modos"
+    ],
+    "rows": [
+      [
+        "Flowtoys Podpoi v2",
+        "140 g · 70 x 95 mm (lágrima)",
+        "Li-Ion USB · hasta 60 horas",
+        "Inalámbrica RF · 60+ modos"
+      ],
+      [
+        "UltraPoi OrbPoi",
+        "155 g · 75 mm (esfera)",
+        "Li-Ion USB · 8–12 horas",
+        "Sin sincronización · 35 modos"
+      ],
+      [
+        "Fun in Motion Spinballs LED Poi",
+        "110 g · 68 mm (esfera)",
+        "Batería recargable / pilas · 6–8 h",
+        "Sin sincronización · 20 modos"
+      ],
+      [
+        "Flowtoys Podpoi v1 (referencia previa)",
+        "135 g · 70 x 95 mm (lágrima)",
+        "Micro-USB · 15–20 horas",
+        "Sin sincronización · 10 modos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flowtoys Podpoi v2",
+      "badge": "Referencia Mundial",
+      "bestFor": "Spinners exigentes y principiantes que quieren comprar una sola vez",
+      "weightSpec": "140 g c/u",
+      "sizeSpec": "95 x 70 mm",
+      "materialSpec": "Silicona blanda + policarbonato",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "135–160 € / USD",
+      "keySpecs": [
+        "Cápsula 2.0 con acelerómetro de alta precisión",
+        "Sincronización inalámbrica entre múltiples props",
+        "Hasta 60 horas de autonomía por carga",
+        "Cuerda Smithy de 6 mm con anillas ajustables"
+      ],
+      "pros": [
+        "Carcasa de silicona sumamente blanda que evita moratones en impactos",
+        "Garantía de por vida del fabricante sobre defectos y reemplazo barato",
+        "Ecosistema modular compatible con bastones, aros y clavas Flowtoys"
+      ],
+      "cons": [
+        "Forma de lágrima menos apta para contact poi puro",
+        "Curva de aprendizaje inicial para navegar por los submenús de la cápsula"
+      ],
+      "analysis": "Al sacar los Flowtoys Podpoi v2 de la bolsa sorprende la suavidad de la silicona traslúcida en forma de pétalos. Esta geometría no es meramente estética: dispersa la luz de forma uniforme en 360 grados y absorbe golpes contra codos, espinillas o cabeza sin causar dolor, algo clave cuando practicas flores, anti-spins o wraps rápidos. El corazón del sistema es la cápsula 2.0, que integra LEDs RGBW de altísimo brillo y un acelerómetro capaz de cambiar el color según la velocidad de giro o el ángulo de parada. En mano, la cuerda Smithy incluida tiene un grosor de 6 mm con tacto trenzado muy agradable, cero elasticidad residual y nudos regulables en segundos para adaptar el largo desde la palma hasta la axila. La sincronización inalámbrica funciona en grupo sin cables ni mandos adicionales: basta pulsar un botón para que ambos poi cambien de patrón al unísono o se emparejen con el equipo de otros malabaristas en festivales.",
+      "queryES": "Flowtoys Podpoi v2 cariocas led",
+      "queryUS": "Flowtoys Podpoi v2 LED poi"
+    },
+    {
+      "name": "UltraPoi OrbPoi",
+      "badge": "Alternativa Esférica",
+      "bestFor": "Quienes priorizan lanzamientos, contact poi y agarre redondo",
+      "weightSpec": "155 g c/u",
+      "sizeSpec": "75 mm diámetro",
+      "materialSpec": "Silicona semiblanda + núcleo LED",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "95–120 € / USD",
+      "keySpecs": [
+        "Geometría esférica de 75 mm equilibrada para contact rolls",
+        "Incluye pomos UltraKnob con luz LED secundaria",
+        "Puerto micro-USB accesible sin desmontar la carcasa",
+        "35 patrones de color con ajuste de brillo"
+      ],
+      "pros": [
+        "Forma redonda ideal para rodamientos en brazo y aislamientos",
+        "Pomos iluminados de serie incluidos en el kit completo",
+        "Precio inferior al conjunto equivalente de Flowtoys"
+      ],
+      "cons": [
+        "Silicona más firme que resulta dura si te golpeas a alta velocidad",
+        "Autonomía notablemente menor frente a la cápsula 2.0"
+      ],
+      "analysis": "Los UltraPoi OrbPoi atacan directamente el único punto donde el Podpoi v2 cede terreno: el contact poi y los lanzamientos limpios. Su esfera de 75 mm y 155 gramos ofrece una inercia redonda predecible para rodar sobre el dorso de la mano, hacer stalls en el pecho o ejecutar gunslingers sin que una punta cónica desvíe la trayectoria. La silicona exterior tiene un punto de dureza medio: resiste bien las caídas en asfalto, aunque un impacto en la cara o en los nudillos se nota bastante más que con la carcasa en pétalos de Flowtoys. El gran valor añadido del paquete suele ser la inclusión de los UltraKnobs luminosos en los extremos de agarre, lo que aporta un segundo punto de luz en escena sin gastar dinero extra. Su electrónica cumple con solidez y ofrece colores vivos, aunque carece de sincronización inalámbrica automática entre ambos poi.",
+      "queryES": "UltraPoi OrbPoi malabares",
+      "queryUS": "UltraPoi OrbPoi LED poi"
+    },
+    {
+      "name": "Fun in Motion Spinballs LED Poi",
+      "badge": "Opción Económica",
+      "bestFor": "Primer contacto recreativo, niños y sesiones ocasionales",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "68 mm diámetro",
+      "materialSpec": "PVC suave / goma ligera",
+      "levelSpec": "Principiante",
+      "priceRange": "30–45 € / USD",
+      "keySpecs": [
+        "20 modos de iluminación preprogramados",
+        "Cuerdas ajustables con lazos sencillos para los dedos",
+        "Peso ligero de 110 g fácil de frenar",
+        "Disponible en versión recargable USB o pilas"
+      ],
+      "pros": [
+        "Coste muy bajo para probar la disciplina sin gran inversión",
+        "Peso contenido seguro para uso juvenil o espacios cerrados",
+        "Encendido inmediato con un solo botón sin menús complejos"
+      ],
+      "cons": [
+        "Cuerdas finas con menor estabilidad en planos técnicos",
+        "Brillo y fluidez de estelas inferiores en fotografía nocturna"
+      ],
+      "analysis": "Si buscas unas cariocas luminosas para fiestas, campings o para comprobar si el poi te engancha antes de invertir más de cien euros, las Fun in Motion Spinballs cumplen con su cometido. Con 110 gramos por bola y un diámetro compacto de 68 mm, resultan ligeras y fáciles de detener en seco cuando estás aprendiendo el weave de tres tiempos o el butterfly. Sus materiales están pensados para un uso recreativo: la goma exterior amortigua caídas moderadas sobre césped o tarima, pero las cuerdas de nailon fino y los lazos simples no transmiten la misma precisión que una cuerda Smithy de 6 mm con rodamientos giratorios en el pomo. Los 20 modos LED ofrecen arcoíris y destellos llamativos a simple vista, aunque la tasa de refresco es menor y en giros muy rápidos las estelas muestran un ligero parpadeo discontinuo.",
+      "queryES": "Spinballs LED Poi cariocas",
+      "queryUS": "Fun in Motion Spinballs LED Poi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-silicona-y-capsula-2-0",
+      "heading": "Arquitectura de silicona blanda y electrónica de la cápsula 2.0.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de la longevidad comercial de los Flowtoys Podpoi v2 reside en cómo separan la estructura mecánica de la electrónica. En el exterior encontramos la funda Pod Shell, moldeada en silicona médica de grado blando con nervaduras en forma de pétalo que dejan un colchón de aire alrededor del núcleo. Cuando una bola de poi impacta contra el suelo o contra tu antebrazo a 40 kilómetros por hora, esa cámara de aire se deforma y disipa la energía cinética sin transferir el golpe a la placa electrónica.",
+        "En el interior se aloja la Capsule 2.0, un cilindro sellado de policarbonato de 22 gramos que contiene cuatro diodos LED de alta eficiencia, memoria interna, antena de radiofrecuencia y un acelerómetro de tres ejes. Gracias a este sensor, el poi distingue si estás girando suave, acelerando un buzzsaw o deteniendo la cabeza en un stall vertical, permitiendo programar transiciones cromáticas reactivas al movimiento real del malabarista."
+      ],
+      "bullets": [
+        "Peso equilibrado de 140 g totales ideal para mantener planos limpios sin fatigar las muñecas.",
+        "Tasa de refresco ultrarrápida que dibuja estelas continuas sin efecto estroboscópico en vídeos.",
+        "Conector micro-USB integrado directamente en la cápsula tras retirar la tapa superior."
+      ]
+    },
+    {
+      "id": "modos-de-luz-y-sincronizacion",
+      "heading": "Modos de iluminación, brillo y sincronización inalámbrica en grupo.",
+      "level": 2,
+      "paragraphs": [
+        "La cápsula 2.0 organiza más de 60 patrones en distintas páginas de menú accesibles mediante pulsaciones cortas y largas de su único botón de silicona. Al principio requiere diez minutos de lectura de la tarjeta guía para memorizar cómo pasar de modos fijos a modos cinéticos, pero una vez dominado puedes ajustar brillo, velocidad de parpadeo, paleta de color y crear listas de favoritos guardadas en memoria.",
+        "Donde este modelo marca una diferencia abismal respecto a rivales de precio medio es en la sincronización inalámbrica por radiofrecuencia. Si vinculas tu par de poi, ambos arrancan, cambian de color y ejecutan barridos de arcoíris exactamente en el mismo milisegundo. En escenarios o quedadas nocturnas, varios artistas pueden enlazar sus Podpoi v2 en un mismo canal para ejecutar coreografías perfectamente coordinadas."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Activa el modo de bajo brillo cuando practiques en interiores o habitaciones con poca luz: duplicarás la autonomía por encima de las 45 horas y evitarás deslumbramientos al practicar planos cercanos al rostro."
+      }
+    },
+    {
+      "id": "cuerdas-pomos-y-ergonomia",
+      "heading": "Cuerdas Smithy, pomos y ergonomía en giros técnicos.",
+      "level": 2,
+      "paragraphs": [
+        "Un cabezal LED brillante sirve de poco si la cuerda se enreda o rebota como un elástico. Flowtoys incluye de serie cuerda Smithy de 6 mm fabricada en poliéster trenzado de tacto algodonoso. Este diámetro ofrece el equilibrio exacto entre rigidez para isolations y flexibilidad para wraps alrededor de brazos y cuello sin quemar la piel por fricción.",
+        "En el extremo de agarre incorpora dos anillas de silicona (o posibilidad de ampliar a pomos con peso como los Capsule Handles). Además, el sistema de conexión mediante eslabón rápido y quitavueltas interno permite acortar o alargar las cuerdas en cuestión de segundos quemando o reubicando un simple nudo de tope, adaptándose tanto a la estatura de un adulto como a la de un joven."
+      ],
+      "bullets": [
+        "Longitud recomendada inicial: desde la palma de la mano hasta el centro del hombro.",
+        "Cero estiramiento longitudinal incluso en hyperloops y orbitales de alta tensión.",
+        "Posibilidad de sustituir las anillas por pomos luminosos Capsule 2.0 en el futuro."
+      ]
+    },
+    {
+      "id": "rendimiento-en-practica-y-escenario",
+      "heading": "Rendimiento real en entrenamiento diario y actuaciones nocturnas.",
+      "level": 2,
+      "paragraphs": [
+        "En sesiones largas de práctica, la combinación de 140 gramos y perfil aerodinámico en lágrima transmite una sensación fluida y dócil. Los planos laterales (wall plane y wheel plane) se mantienen estables con muy poco esfuerzo de muñeca, y las paradas bruscas o stalls resultan cómodas porque la punta cónica acompaña la inercia de la cuerda sin cabeceos extraños.",
+        "En actuaciones en vivo al aire libre, la potencia lumínica destaca incluso cuando hay farolas o focos ambientales cercanos. Los blancos puros y los tonos cian o magenta saturan con nitidez y, gracias a la carcasa difusora, la cámara no quema el centro del LED mientras conserva todo el halo de color en las estelas."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién son los Flowtoys Podpoi v2 y cuándo elegir otra opción.",
+      "level": 2,
+      "paragraphs": [
+        "Este modelo es la compra definitiva si buscas un par de poi duradero, seguro contra golpes accidentales y con soporte técnico real a largo plazo. Si estás empezando y sabes que vas a practicar varias veces por semana, ahorras dinero comprando directamente los Podpoi v2 en lugar de pasar por dos pares económicos que acabarán rotos o con baterías degradadas en seis meses.",
+        "Por el contrario, si tu estilo se centra casi en exclusiva en el contact poi (rodar bolas por los brazos, fish-tails sobre el dorso de la mano y lanzamientos de tres poi), te sentirás más cómodo con una esfera perfecta como los UltraPoi OrbPoi o adaptando unos cabezales esféricos de silicona sobre estas mismas cápsulas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar al comprar tus Podpoi v2 en Amazon.",
+    "paragraphs": [
+      "Antes de añadir el kit al carrito, verifica que el paquete incluya específicamente las cápsulas versión 2.0 recargables por USB y el par de fundas Pod Shell con cuerdas Smithy premontadas. Algunos vendedores externos listan por separado las carcasas o venden unidades antiguas con cápsula v1 sin sincronización inalámbrica ni acelerómetro avanzado. Revisa siempre que la descripción mencione 'Capsule 2.0' y cable doble de carga USB incluido en la caja.",
+      "También conviene pensar en tu evolución a medio plazo. Si te interesa iluminar también los extremos que sujetas con los dedos, puedes adquirir más adelante dos pomos compatibles o dos cápsulas extra sin tener que desechar tus cuerdas actuales. Guarda la pequeña tarjeta plastificada con el mapa de modos dentro de la bolsa de transporte durante las primeras semanas; te evitará perder tiempo buscando cómo activar el ajuste de brillo o el emparejamiento inalámbrico antes de salir a girar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Flowtoys Podpoi v2 sirven si nunca he practicado cariocas?",
+      "answer": "Sí, de hecho son una de las mejores opciones para empezar porque la silicona en pétalos es muy blanda y reduce drásticamente el dolor cuando te golpeas por error en codos, rodillas o cabeza mientras aprendes los primeros giros y cruces."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería con una carga completa?",
+      "answer": "En modos de brillo medio y colores combinados alcanzan entre 20 y 35 horas de uso real. Si utilizas colores simples o bajas el nivel de intensidad en interiores, pueden superar las 50 horas antes de pedir recarga por USB."
+    },
+    {
+      "question": "¿Se pueden mojar o usar bajo lluvia ligera?",
+      "answer": "La cápsula 2.0 es altamente resistente a salpicaduras y humedad ambiental gracias a su ajuste estanco dentro de la silicona, pero no está diseñada para sumergirse bajo el agua ni usarse bajo lluvia intensa sin secar los puertos después."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Podpoi v2 y el v1 antiguo?",
+      "answer": "El v2 incorpora cápsulas 2.0 con sincronización inalámbrica automática, acelerómetro sensible al movimiento, más de 60 modos personalizables y una batería de litio recargable con mucha mayor autonomía que el modelo original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

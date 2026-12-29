@@ -1,0 +1,187 @@
+{
+  "id": 47,
+  "slug": "planos-fundamentales-poi-wall-vs-wheel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Planos Fundamentales del Poi: Plano Mural (Wall) vs Rueda (Wheel)",
+  "metaDescription": "Por qué las cariocas se enredan al principio y cómo entrenar frente a una pared invisible para mantener giros paralelos y transiciones de 90°.",
+  "primaryKeyword": "planos poi wall plane wheel plane",
+  "secondaryKeywords": [
+    "planos poi wall plane wheel plane",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre planos poi wall plane wheel plane.",
+  "amazonBrandsModels": [
+    "Play Sock Poi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi / Geometría y Control de Planos",
+    "weight": "95–120 g por unidad",
+    "dimensions": "Cuerda o calcetín de 52–60 cm",
+    "material": "Tela elástica licra/algodón + lastre de mijo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1377,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los dos planos verticales básicos del poi definen la orientación de tus círculos respecto al cuerpo: en el plano rueda (wheel plane) las cariocas giran a tus costados paralelas entre sí como las ruedas de una bicicleta, mientras que en el plano mural (wall plane) giran delante o detrás de ti paralelas a una pared frontal. Dominar ambos y transicionar a 90 grados evita que las cuerdas se crucen y enreden.",
+  "comparisonTable": {
+    "caption": "Diferencias biomecánicas y trucos asociados al plano Rueda y al plano Mural.",
+    "headers": [
+      "Característica",
+      "Plano Rueda (Wheel Plane)",
+      "Plano Mural (Wall Plane)",
+      "Transición de 90°"
+    ],
+    "rows": [
+      [
+        "Orientación del círculo",
+        "Lateral (izq./der. del cuerpo)",
+        "Frontal (delante o detrás)",
+        "Rotación limpia de hombro/torso"
+      ],
+      [
+        "Dirección de los nudillos",
+        "Apuntando hacia fuera o suelo",
+        "Apuntando al frente o atrás",
+        "Giro de muñeca de 90 grados"
+      ],
+      [
+        "Trucos representativos",
+        "2-Beat y 3-Beat Weave, Reels",
+        "Butterfly, Mariposa, Molinos (Windmill)",
+        "Giros de 90° (Turns) y Reels frontales"
+      ],
+      [
+        "Error típico de principiante",
+        "Torcer los círculos en forma de V",
+        "Golpear las rodillas al bajar el plano",
+        "Perder el plano inclinando a 45°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play Sock Poi",
+      "badge": "Favorito de Entrenadores",
+      "bestFor": "Perfeccionar la limpieza de planos mediante tensión continua",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "60 cm en reposo (elástico hasta 75 cm)",
+      "materialSpec": "Licra de alta resistencia + bolsa interior de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": [
+        "Tejido elástico que responde al ritmo de la muñeca",
+        "Cabezal suave relleno de semillas o granulado",
+        "Lazo integrado sin piezas metálicas rígidas",
+        "Lavable y ultracompacto para llevar en el bolsillo"
+      ],
+      "pros": [
+        "Permite sentir al instante cualquier desviación de 10 o 15 grados en el plano",
+        "Cero riesgo de golpes dolorosos al entrenar giros frente a la cara en wall plane",
+        "Muy silencioso para practicar en casa"
+      ],
+      "cons": [
+        "La elasticidad requiere un pequeño ajuste si luego pasas a cuerda rígida",
+        "No incluye iluminación LED"
+      ],
+      "analysis": "Los Play Sock Poi son la herramienta predilecta en talleres de Flow Arts para corregir planos sucios. Al tener un cuerpo textil continuo y ligeramente elástico, cualquier inclinación del eje hace que la tela pierda tensión y te avise de inmediato en la mano. Además, entrenar el plano mural frente al rostro con un lastre blando elimina el miedo a rozarte la nariz o los codos.",
+      "queryES": "Play Sock Poi cariocas tela",
+      "queryUS": "Play Sock Poi juggling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-planos-evitan-enredos",
+      "heading": "Por qué entender los planos elimina el 80 % de los enredos.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien empieza con cariocas sin conocer la geometría de los planos, suele girar en ángulos intermedios de 35 o 45 grados. Ese plano inclinado hace que las trayectorias de la mano izquierda y la derecha se crucen justo en el espacio que ocupa tu cuerpo o que choquen entre sí a la altura de las rodillas. En el poi, la limpieza visual proviene de mantener círculos estrictamente paralelos o perpendiculares al torso.",
+        "Imagina tu cuerpo dentro de un cubo transparente. Las paredes laterales izquierda y derecha forman el plano rueda (wheel plane), la pared frontal y trasera forman el plano mural (wall plane), y el suelo junto al techo definen el plano horizontal (floor/ceiling plane). Casi todo el repertorio de Flow Arts se construye combinando estos planos con precisión geométrica."
+      ],
+      "bullets": [
+        "Un plano limpio significa que, visto de canto, el círculo parece una línea recta delgada.",
+        "Si visto de lado el círculo parece un óvalo ancho, estás inclinando la muñeca.",
+        "La limpieza del plano depende más de la orientación de tus nudillos que de la fuerza del brazo."
+      ]
+    },
+    {
+      "id": "plano-rueda-wheel-plane",
+      "heading": "El Plano Rueda (Wheel Plane): mecánica y alineación lateral.",
+      "level": 2,
+      "paragraphs": [
+        "El plano rueda recibe su nombre porque tus cariocas giran a ambos lados de tu cuerpo exactamente igual que las dos ruedas de una bicicleta o una silla de ruedas. Es el plano natural donde aprendes los primeros giros hacia delante, hacia atrás y los trenzados (weaves). Para mantenerlo recto, tus hombros deben permanecer relajados y tus muñecas deben mirar hacia el frente o ligeramente hacia abajo.",
+        "Un ejercicio infalible para pulir el plano rueda consiste en colocarte en un pasillo estrecho o entre dos sillas altas con los respaldos hacia ti. Si giras las cariocas sin rozar los respaldos ni tus propios muslos, tus círculos están viajando en paralelo real. Este control es indispensable antes de pasar a trucos donde ambas manos trabajan en el mismo costado."
+      ]
+    },
+    {
+      "id": "plano-mural-wall-plane",
+      "heading": "El Plano Mural (Wall Plane): el secreto de la pared invisible.",
+      "level": 2,
+      "paragraphs": [
+        "En el plano mural, las cariocas giran delante de tu pecho (o detrás de tu espalda) en un plano paralelo a una pared imaginaria situada frente a ti. Es el plano protagonista de figuras tan vistosas como la mariposa (butterfly), el molino (windmill) y las flores (flowers). Al principio resulta menos intuitivo porque los círculos cruzan delante de tu campo visual.",
+        "Para entrenar el plano mural sin vicios, colócate de verdad frente a una pared lisa a unos treinta centímetros de distancia. Empieza con una sola mano girando el poi delante de tu abdomen, buscando que la pelota pase lo más cerca posible de la pared sin llegar a tocarla en ningún punto del círculo. Si la pelota golpea la pared en la parte alta o baja, tu muñeca está basculando hacia delante."
+      ],
+      "callout": {
+        "label": "Ejercicio de la pared",
+        "text": "Practica frente a una pared real con poi blandos durante tres minutos por brazo. Escuchar o notar el mínimo roce contra el muro te da una retroalimentación instantánea que ningún espejo iguala."
+      }
+    },
+    {
+      "id": "transiciones-de-90-grados-entre-planos",
+      "heading": "Cómo hacer transiciones limpias de 90 grados entre Wheel y Wall.",
+      "level": 2,
+      "paragraphs": [
+        "La magia visual del poi aparece cuando pasas de girar a los lados (wheel) a girar delante de ti (wall) sin que las cuerdas pierdan tensión ni se tambaleen. La técnica más directa para lograr este cambio de 90 grados no está en doblar la muñeca de forma forzada, sino en rotar tu cuerpo o guiar el círculo en el punto muerto superior o inferior.",
+        "Prueba primero el giro corporal: mientras giras en plano rueda al frente, da un cuarto de vuelta (90°) sobre tus pies hacia la izquierda sin cambiar la orientación de tus brazos respecto al espacio. Automáticamente, tus cariocas habrán pasado a girar en plano mural delante y detrás de ti. Una vez interiorizada esa sensación, practica mantener los pies quietos y rotar solo los hombros y las muñecas en el instante en que la pelota pasa por el punto más bajo del círculo."
+      ],
+      "bullets": [
+        "Cambia de plano siempre en el punto más alto o más bajo del círculo, nunca a media altura.",
+        "Acompaña el giro de muñeca con una ligera apertura del codo para evitar que la cuerda choque con el pecho.",
+        "Combina 4 giros en plano rueda + 4 giros en plano mural (butterfly) como rutina diaria."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-plano-horizontal",
+      "heading": "Errores frecuentes al cambiar de plano y mención al plano horizontal.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al pasar del plano rueda al plano mural es bajar demasiado las manos, lo que acerca la trayectoria a las rodillas y rompe la simetría frente al pecho. Mantén los codos ligeramente elevados a la altura de las costillas flotantes cuando trabajes delante del cuerpo. Asimismo, evita mirar fijamente una sola pelota; mantén una visión periférica suave centrada en el horizonte.",
+        "Cuando ya domines el plano rueda y el plano mural, te resultará muy natural explorar el tercer plano fundamental: el plano horizontal (floor/ceiling plane), donde giras las cariocas paralelas al suelo por encima de la cabeza o a la altura de las caderas, abriendo el camino hacia los helicópteros y giros continuos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Wall Plane y Wheel Plane en poi?",
+      "answer": "En el Wheel Plane (plano rueda) las cariocas giran a los lados de tu cuerpo en paralelo a tus costados, mientras que en el Wall Plane (plano mural) giran delante de tu pecho o detrás de tu espalda en paralelo a una pared frontal."
+    },
+    {
+      "question": "¿Por qué mis círculos en plano mural salen ovalados o torcidos?",
+      "answer": "Suele ocurrir porque giras el antebrazo hacia dentro al subir la mano y hacia fuera al bajarla. Practica a treinta centímetros de una pared real con poi blandos para obligar a tu muñeca a mantener un plano recto constante."
+    },
+    {
+      "question": "¿Qué plano debería aprender primero un principiante?",
+      "answer": "Es más seguro y natural empezar por el plano rueda (Wheel Plane) con una mano a la vez, ya que aprovecha el movimiento pendular natural del brazo al caminar y reduce el riesgo de golpearte el rostro."
+    },
+    {
+      "question": "¿Cómo se llaman los trucos que combinan ambos planos?",
+      "answer": "Entre los más conocidos están los turnos o giros de 90 grados, los reels frontales (que alternan planos delante y detrás del cuerpo) y las flores de cuatro pétalos (flowers), donde el brazo dibuja un círculo grande mientras la muñeca cambia de plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

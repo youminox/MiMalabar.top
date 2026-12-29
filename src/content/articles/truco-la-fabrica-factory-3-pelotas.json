@@ -1,0 +1,203 @@
+{
+  "id": 100,
+  "slug": "truco-la-fabrica-factory-3-pelotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "La Fábrica (The Factory): El Truco Mecánico con 3 Pelotas",
+  "metaDescription": "Tutorial paso a paso de La Fábrica, el patrón que imita el movimiento de un brazo robótico soltando una bola desde arriba sobre dos columnas.",
+  "primaryKeyword": "truco la fabrica factory malabares",
+  "secondaryKeywords": [
+    "truco la fabrica factory malabares",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre truco la fabrica factory malabares.",
+  "amazonBrandsModels": [
+    "Zeekio Taylor Tries"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares con 3 Pelotas",
+    "weight": "110–130 g por pelota",
+    "dimensions": "62–67 mm de diámetro",
+    "material": "Cuero sintético y mijo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Fábrica (The Factory) es un truco visual de 3 pelotas basado en el patrón de Columnas (Siteswap 4-2-3 modificado). Mientras una mano lanza una pelota en vertical, la otra mano sostiene una bola en alto, la desplaza lateralmente como un brazo robótico sobre la columna central y la suelta desde arriba en el instante exacto en que la primera mano queda libre.",
+  "comparisonTable": {
+    "caption": "Desglose técnico de las 4 fases de La Fábrica y sus requisitos previos.",
+    "headers": [
+      "Fase del truco",
+      "Acción de mano pasiva",
+      "Acción de mano activa (brazo robot)",
+      "Punto crítico de sincronización"
+    ],
+    "rows": [
+      [
+        "1. Preparación (Columnas)",
+        "Lanza 2 bolas en columnas paralelas",
+        "Sostiene la 3ª bola a la altura del hombro",
+        "Estabilidad vertical sin cruces"
+      ],
+      [
+        "2. Elevación y desplazamiento",
+        "Lanza bola exterior y recibe interior",
+        "Sube la bola por encima de las columnas y cruza en horizontal",
+        "Línea recta horizontal a 90°"
+      ],
+      [
+        "3. Suelta mecánica (Drop)",
+        "Queda vacía tras lanzar la columna central",
+        "Abre los dedos y deja caer la bola verticalmente",
+        "Soltar justo cuando la mano de abajo queda libre"
+      ],
+      [
+        "4. Retorno y reinicio",
+        "Atrapa la bola caída y continúa columna",
+        "Baja rápido al lateral para recoger la siguiente",
+        "Evitar choque con la bola que sube"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeekio Taylor Tries Pelotas de Malabares",
+      "badge": "Ideal para Trucos de Agarre",
+      "bestFor": "Practicar La Fábrica, Fake Mess y patrones con sueltas desde arriba",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "62 mm · 12 paneles",
+      "materialSpec": "Cuero sintético y mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "26–34 € / USD",
+      "keySpecs": [
+        "110 g de peso equilibrado",
+        "62 mm de diámetro fácil de sujetar en pinza",
+        "Superficie de cuero sintético con agarre progresivo",
+        "Relleno de mijo sin rebote"
+      ],
+      "pros": [
+        "Excelente agarre para sujetar la bola boca abajo antes de soltarla",
+        "Tamaño compacto de 62 mm que facilita desplazamientos rápidos",
+        "Caída limpia y vertical al abrir los dedos en la fase de drop"
+      ],
+      "cons": [
+        "Necesitan unas horas de uso para ablandarse al máximo",
+        "Menos visibles a gran distancia que las pelotas de escenario de 75 mm"
+      ],
+      "analysis": "En La Fábrica, la mano que actúa como brazo mecánico tiene que atrapar la pelota en movimiento, transportarla por encima de las columnas con la palma hacia abajo y soltarla en caída libre. Las Zeekio Taylor Tries de 62 mm y 110 g son especialmente cómodas para ese agarre superior (claw catch): su cuero sintético de 12 paneles ofrece la fricción justa para no resbalar al frenar el impulso, y su relleno de mijo hace que caiga recta al abrir la mano.",
+      "queryES": "Zeekio Taylor Tries pelotas malabares",
+      "queryUS": "Zeekio Taylor Tries juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-antes-de-empezar",
+      "heading": "Requisitos previos: dominar Columnas y Fake Columns.",
+      "level": 2,
+      "paragraphs": [
+        "La Fábrica no es un patrón completamente nuevo, sino una ilusión óptica construida encima de las Columnas de 3 pelotas (1-2 Columnas). Antes de intentarla, debes ser capaz de mantener al menos 20 ciclos seguidos de columnas normales: dos pelotas subiendo y bajando en líneas verticales a los lados mientras una tercera sube por el centro en sincronía con una de ellas. Si tus columnas tienden a cruzarse hacia el centro, el brazo mecánico chocará constantemente.",
+        "El segundo paso previo es practicar Fake Columns (columnas falsas) con solo dos pelotas. Lanza una pelota en columna vertical con tu mano izquierda mientras tu mano derecha sostiene la segunda pelota y simplemente la sube y baja con el brazo al mismo ritmo que si la hubiera lanzado. Este gesto disocia la vista de la mano y acostumbra al cerebro a acompañar el ritmo vertical sin soltar el objeto."
+      ],
+      "bullets": [
+        "Columnas limpias de 3 pelotas (al menos 20 lanzamientos seguidos sin desplazarte).",
+        "Fake Columns con 2 pelotas (subir y bajar la mano sosteniendo la bola).",
+        "Atrapada superior o en garra (claw catch) cómoda con la mano que hará de brazo robótico."
+      ]
+    },
+    {
+      "id": "mecanica-del-brazo-robotico",
+      "heading": "La ilusión óptica: ángulos rectos y movimiento robótico.",
+      "level": 2,
+      "paragraphs": [
+        "Lo que convierte a La Fábrica en un truco tan llamativo para el público es el contraste entre la gravedad natural de las bolas que caen y el movimiento rígido, casi industrial, del brazo que transporta la tercera pelota. En lugar de trazar curvas suaves, el brazo activo debe moverse en ángulos de 90 grados: primero sube en línea recta vertical, luego se desliza en horizontal por encima de las columnas, se detiene un instante en seco y abre los dedos.",
+        "Para que la ilusión funcione, mantén el codo alto y la muñeca firme durante todo el recorrido horizontal. Si doblas demasiado la muñeca o bajas el brazo en diagonal, el efecto mecánico desaparece y parece un simple transporte apresurado. Piensa en una grúa de feria o en una cadena de montaje: cada segmento del movimiento tiene un inicio y una parada bien marcados."
+      ],
+      "bullets": [
+        "Traza tres líneas rectas: arriba, hacia el lado (encima de la otra mano) y caída libre.",
+        "Haz una micropausa de una décima de segundo justo antes de abrir los dedos.",
+        "Mantén la mirada fija al frente para que el espectador siga el recorrido del brazo."
+      ],
+      "callout": {
+        "label": "Detalle visual",
+        "text": "Si inclinas ligeramente la cabeza siguiendo el movimiento lateral de tu mano robótica, refuerzas todavía más el efecto cómico y mecánico del truco."
+      }
+    },
+    {
+      "id": "paso-a-paso-con-3-pelotas",
+      "heading": "Secuencia paso a paso para ejecutar La Fábrica.",
+      "level": 2,
+      "paragraphs": [
+        "Comienza en un patrón estable de Columnas donde tu mano izquierda lanza la bola central (Bola A) y la derecha lanza las dos laterales alternativamente, o bien en el formato clásico donde una mano hace dos columnas (una exterior y otra central) y la otra solo transporta. Supongamos que tu mano izquierda lleva las columnas y tu mano derecha será el brazo robótico. Sostén dos bolas en la izquierda y una en la derecha.",
+        "Lanza la Bola 1 desde la mano izquierda en columna vertical. Justo cuando alcanza su pico y va a caer, lanza la Bola 2 desde la mano izquierda un poco más hacia el centro. Mientras la Bola 2 está en el aire, tu mano derecha sube con la Bola 3 por el lateral derecho, la pasa por encima de la Bola 2 en línea horizontal y la suelta directamente hacia abajo para que caiga en tu mano izquierda vacía. Tu mano derecha baja de inmediato para recoger la Bola 1 o la siguiente del ciclo."
+      ],
+      "bullets": [
+        "Paso 1: Estabiliza 4 o 5 lanzamientos de Columnas normales.",
+        "Paso 2: Sube la mano derecha con la bola agarrada y crúzala por encima de la columna central.",
+        "Paso 3: Abre los dedos y deja caer la bola recta hacia la palma izquierda.",
+        "Paso 4: Baja el brazo derecho en línea recta para atrapar la columna lateral y repite."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-como-corregirlos",
+      "heading": "Errores habituales al aprender La Fábrica y cómo corregirlos.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es chocar con la pelota que está subiendo por la columna central. Esto ocurre cuando cruzas el brazo robótico demasiado bajo o demasiado pronto. La solución es aumentar ligeramente la altura del lanzamiento de la columna central o elevar el codo del brazo transportador unos 15 cm por encima de la cabeza para dejar espacio aéreo limpio.",
+        "Otro error frecuente es lanzar la pelota hacia abajo en lugar de simplemente soltarla. Si empujas la bola hacia abajo, llegará con demasiada velocidad a tu otra mano, romperá el ritmo uniforme de las columnas y probablemente rebotará fuera de la palma. Abre los dedos de forma relajada y deja que la gravedad haga el trabajo; como la altura es similar a la de tus lanzamientos, caerá con la misma cadencia natural."
+      ],
+      "bullets": [
+        "Colisión en el centro: sube más la mano transportadora antes de iniciar el desplazamiento lateral.",
+        "Desfase de ritmo: no lances la bola hacia abajo; limítate a soltarla en caída libre.",
+        "Atrapada difícil en el lateral: practica antes el cambio rápido de arriba abajo con 2 bolas."
+      ]
+    },
+    {
+      "id": "variaciones-para-evolucionar-el-truco",
+      "heading": "Variaciones: Fábrica Doble y Fábrica Inversa.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que ejecutes diez ciclos seguidos de La Fábrica con tu mano dominante como brazo mecánico, el siguiente reto lógico es entrenarla con la mano no dominante. Hacerlo hacia ambos lados te permitirá alternar ciclos: tres repeticiones con el brazo derecho, transición rápida a columnas normales y tres repeticiones con el brazo izquierdo.",
+        "Cuando domines ambos lados, puedes combinarlos en la llamada Fábrica Alterna o añadir un rebote en pinza donde la mano robótica atrapa la bola desde arriba en el punto más alto de la columna (en lugar de esperar a recogerla abajo) para arrastrarla al otro lado. Esta variante avanzada, conocida como The Factory con Claw Catch directo, elimina casi por completo la sensación de pausa entre ciclos."
+      ],
+      "bullets": [
+        "Fábrica bilateral: alterna cada 4 o 5 ciclos entre brazo derecho e izquierdo.",
+        "Doble transporte: realiza dos sueltas seguidas antes de volver al ritmo base.",
+        "Salida limpia: regresa a la cascada normal lanzando la última bola en diagonal en vez de soltarla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el Siteswap de La Fábrica?",
+      "answer": "La base rítmica de La Fábrica corresponde a las Columnas sincrónicas o asincrónicas, habitualmente notadas como (4,2)* o variantes de 4-2-3 con transporte (carry). Aunque el Siteswap describe los tiempos de lanzamiento, no refleja el recorrido horizontal del brazo robótico, que es una modificación espacial del tiempo '2' (sostener la bola)."
+    },
+    {
+      "question": "¿Necesito saber hacer Mills Mess antes de aprender La Fábrica?",
+      "answer": "No es obligatorio. De hecho, La Fábrica suele ser más accesible que el Mills Mess porque no requiere cruzar ambos brazos de forma continua ni invertir el orden de las manos. Si ya dominas la cascada de 3 pelotas y las Columnas paralelas, estás listo para practicarla."
+    },
+    {
+      "question": "¿Qué hago si la pelota que suelto desde arriba golpea la que sube?",
+      "answer": "Significa que la mano que lleva la columna central está lanzando demasiado alto o que estás soltando la bola demasiado pronto. Prueba a hacer lanzamientos un poco más compactos en la columna central y espera a que la bola alcance su punto más alto antes de deslizar el brazo por encima."
+    },
+    {
+      "question": "¿Se puede hacer La Fábrica con clavas o pelotas grandes?",
+      "answer": "Sí, aunque con pelotas de 62 a 67 mm resulta mucho más cómodo al principio. Con clavas requiere mayor separación lateral para no golpear los mangos al bajar el brazo, y se conoce habitualmente como 'The Machine' o variante robótica de columnas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

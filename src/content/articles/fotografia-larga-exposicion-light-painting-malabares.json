@@ -1,0 +1,226 @@
+{
+  "id": 210,
+  "slug": "fotografia-larga-exposicion-light-painting-malabares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Fotografía de Larga Exposición (Light Painting) con Malabares LED",
+  "metaDescription": "Ajustes exactos de velocidad de obturación (2 a 6 s), ISO bajo, apertura f/8 y trípode para capturar trazas luminosas nítidas de cascadas y flores.",
+  "primaryKeyword": "fotografia larga exposicion malabares led",
+  "secondaryKeywords": [
+    "fotografia larga exposicion malabares led",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre fotografia larga exposicion malabares led.",
+  "amazonBrandsModels": [
+    "UltraPoi HelixPoi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares LED y Light Painting",
+    "weight": "90–140 g por elemento LED",
+    "dimensions": "Obturación 2–6 s · f/8 · ISO 100",
+    "material": "Policarbonato difusor y silicona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1819,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fotografiar malabares LED en larga exposición con trazas nítidas, coloca la cámara sobre un trípode rígido en modo manual (M) con ISO 100, apertura entre f/8 y f/11 y velocidad de obturación de 2 a 6 segundos. Usa enfoque manual previo con luz ambiente o linterna sobre el malabarista, dispara con temporizador de 2 segundos o disparador remoto y ejecuta patrones constantes en un entorno oscuro sin focos traseros.",
+  "comparisonTable": {
+    "caption": "Parámetros recomendados según el patrón de malabares LED o flow arts.",
+    "headers": [
+      "Patrón / Disciplina",
+      "Velocidad (s)",
+      "Apertura",
+      "ISO y Flash"
+    ],
+    "rows": [
+      [
+        "Cascada de 3 pelotas LED",
+        "2.0 – 3.0 s",
+        "f/8 – f/10",
+        "ISO 100 · Sin flash o 2.ª cortina"
+      ],
+      [
+        "Flores y antispin con poi LED",
+        "3.5 – 5.0 s",
+        "f/9 – f/11",
+        "ISO 100 · Sin flash"
+      ],
+      [
+        "Fuente de 4 pelotas o 3 clavas",
+        "2.5 – 4.0 s",
+        "f/8 – f/11",
+        "ISO 100–200 · Flash trasero suave"
+      ],
+      [
+        "Aislamientos y contact con aro LED",
+        "1.5 – 3.0 s",
+        "f/7.1 – f/9",
+        "ISO 100 · Ropa oscura mate"
+      ],
+      [
+        "Patrones estroboscópicos / pixel poi",
+        "4.0 – 6.0 s",
+        "f/10 – f/13",
+        "ISO 100 · Trípode + disparador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UltraPoi HelixPoi",
+      "badge": "Referencia Light Painting",
+      "bestFor": "Malabaristas y spinners de poi que buscan trazas estroboscópicas limpias y colores vivos en larga exposición.",
+      "weightSpec": "125 g por poi",
+      "sizeSpec": "Cabezal LED 75 mm · cuerda 60 cm ajustable",
+      "materialSpec": "Carcasa de silicona blanda y policarbonato",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": [
+        "Más de 30 modos estroboscópicos y continuos",
+        "Batería recargable USB-C de hasta 12 horas",
+        "Difusor de silicona resistente a impactos",
+        "Asas giratorias con rodamiento suave"
+      ],
+      "pros": [
+        "Los modos de parpadeo rápido dibujan puntos y geometrías muy definidas en exposiciones de 3 a 5 s",
+        "La silicona absorbe golpes contra el suelo o el cuerpo sin apagar el circuito",
+        "Brillo calibrado que no quema el sensor a f/8"
+      ],
+      "cons": [
+        "En modos de color blanco al 100 % conviene cerrar a f/11 para no sobreexponer",
+        "Las asas simples requieren ajuste inicial de longitud según la envergadura"
+      ],
+      "analysis": "En sesiones de light painting con larga exposición, el problema habitual de los poi económicos es la frecuencia de parpadeo lenta o una carcasa rígida que rebota de forma irregular. Los UltraPoi HelixPoi combinan una silicona flexible de 75 mm con una electrónica de refresco alto, lo que permite dibujar pétalos de cuatro y seis puntas sin huecos irregulares ni sobreexposición central. Con una obturación de 4 segundos a ISO 100 y f/10, la transición entre rojo, cian y violeta conserva el detalle del núcleo luminoso sin halos lavados.",
+      "queryES": "UltraPoi HelixPoi poi LED malabares",
+      "queryUS": "UltraPoi HelixPoi LED poi"
+    },
+    {
+      "name": "Wes Peden Glow.0 Pelotas LED",
+      "badge": "Precisión en Cascadas",
+      "bestFor": "Malabaristas técnicos de 3 a 5 pelotas que desean trazas uniformes y peso de pelota profesional.",
+      "weightSpec": "110 g por pelota",
+      "sizeSpec": "70 mm de diámetro",
+      "materialSpec": "Plástico translúcido blando mate",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "95–120 € / USD (set 3 uds)",
+      "keySpecs": [
+        "Diámetro de 70 mm con tacto mate antideslizante",
+        "Carga simultánea por micro-USB o USB-C según lote",
+        "Modos de color sólido y transición gradual",
+        "Peso equilibrado de 110 g sin desplazamiento interno"
+      ],
+      "pros": [
+        "La luz se reparte de forma homogénea en los 360 grados sin puntos calientes",
+        "El peso de 110 g permite lanzar cascadas altas y sitioswap complejos con control real",
+        "Sin bordes duros al atrapar en multiplex o detrás de la espalda"
+      ],
+      "cons": [
+        "Precio superior al de un set básico de iniciación",
+        "La autonomía en brillo máximo ronda las 3–4 horas continuas"
+      ],
+      "analysis": "Cuando pasas de poi a pelotas lanzadas al aire, cualquier asimetría interna en la cápsula LED desvía la trayectoria y ensucia la foto. Las Glow.0 de 70 mm y 110 g mantienen el centro de gravedad estable durante todo el giro en el aire. Su acabado mate difumina el diodo para que la parábola de una cascada o un shower aparezca como una cinta continua y nítida en exposiciones de 2,5 segundos.",
+      "queryES": "Wes Peden Glow 0 pelotas malabares LED",
+      "queryUS": "Wes Peden Glow 0 LED juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "triangulo-exposicion-light-painting",
+      "heading": "El triángulo de exposición exacto para trazas LED nítidas.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la fotografía nocturna convencional, en el light painting con malabares no buscas captar la máxima cantidad de luz posible, sino controlar exclusivamente la estela que dibujan los diodos mientras el fondo permanece negro. Por eso el punto de partida obligatorio es el modo Manual (M) con ISO 100 —o el ISO nativo más bajo de tu cámara— para eliminar el ruido digital en las sombras y evitar que el sensor amplifique luces parásitas de farolas o pantallas.",
+        "La apertura del diafragma regula el grosor y la saturación del haz luminoso. Trabajar entre f/8 y f/11 ofrece dos ventajas simultáneas: amplía la profundidad de campo para que toda la trayectoria de las pelotas o clavas quede enfocada aunque te muevas unos centímetros hacia delante o atrás, y evita que los LED blancos o azulados quemen el canal de luminancia perdiendo su color real. Si usas un objetivo luminoso abierto a f/1.8 o f/2.8, la traza saldrá gruesa, lavada y con los colores convertidos en blanco puro."
+      ],
+      "bullets": [
+        "Modo Manual (M) obligatorio para que el fotómetro no intente aclarar la escena oscura.",
+        "ISO 100 fijo; sube a ISO 200 solo si utilizas LED tenues o filtros difusores muy densos.",
+        "Apertura entre f/8 y f/11 como zona dulce de nitidez y saturación cromática.",
+        "Desactiva la reducción de ruido en larga exposición dentro de cámara si quieres disparar varias tomas seguidas sin esperar entre fotos."
+      ]
+    },
+    {
+      "id": "velocidad-obturacion-por-patron",
+      "heading": "Cómo elegir la velocidad de obturación según el patrón malabar.",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad de obturación no controla aquí la luminosidad del LED —que es casi constante por unidad de tiempo en cada punto del recorrido—, sino la longitud de la figura dibujada. Una cascada de 3 pelotas a ritmo estándar completa un ciclo limpio en unos 2 a 3 segundos; si alargas la exposición a 8 segundos, las trayectorias se superpondrán tantas veces que la imagen perderá legibilidad y parecerá un ovillo desordenado.",
+        "En disciplinas de giro continuo como las cariocas o poi, la velocidad angular marca la densidad de los pétalos. Para una flor de cuatro pétalos con giro lento e antispin controlado, una obturación de 3,5 a 5 segundos permite completar una vuelta entera de los brazos dejando ver la simetría exacta. Si vas a realizar un patrón complejo como Mills Mess con pelotas LED, prueba primero con 2,5 segundos para aislar un único cruce en forma de ocho sin saturar el centro del encuadre."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Pide a otra persona que cuente en voz alta los segundos mientras haces malabares o utiliza un temporizador audible. Empezar el patrón medio segundo antes de abrir el obturador evita que aparezcan puntos estáticos brillantes en tus manos al inicio de la toma."
+      }
+    },
+    {
+      "id": "enfoque-manual-y-estabilidad",
+      "heading": "Enfoque manual, trípode y disparo sin trepidación.",
+      "level": 2,
+      "paragraphs": [
+        "El enfoque automático fracasa casi siempre en la oscuridad porque busca contraste antes de que enciendas los malabares. La técnica fiable consiste en colocar al malabarista en su marca del suelo, iluminar su cara o pecho con la linterna del teléfono, enfocar en automático o con ayuda de ampliación en pantalla (Live View al 10x) y, acto seguido, cambiar el interruptor del objetivo o del cuerpo a Enfoque Manual (MF). Desde ese momento no muevas el anillo de enfoque ni cambies la distancia focal.",
+        "Un trípode sólido apoyado sobre superficie firme es innegociable; incluso una ligera vibración por viento convierte líneas rectas en zigzags. Para no mover la cámara al pulsar el botón, activa el temporizador de 2 segundos o usa un disparador remoto por cable o aplicación móvil. Si disparas en suelo de madera interior, evita caminar alrededor del trípode durante la exposición porque el suelo transmite el paso directamente al sensor."
+      ],
+      "bullets": [
+        "Desactiva el estabilizador óptico (IS / VR / OSS) cuando la cámara esté fija en el trípode para evitar microvibraciones del motor interno.",
+        "Marca la posición exacta de tus pies en el suelo con cinta de carrocero para mantener el plano de enfoque tras revisar cada foto.",
+        "Usa un parasol en el objetivo para bloquear luces laterales de ventanas o farolas lejanas."
+      ]
+    },
+    {
+      "id": "flash-segunda-cortina-y-vestimenta",
+      "heading": "Uso del flash a la segunda cortina y control del entorno.",
+      "level": 2,
+      "paragraphs": [
+        "Si deseas que en la fotografía aparezcan únicamente las estelas de luz flotando en el vacío, viste ropa negra mate, sin logotipos reflectantes ni zapatillas blancas, y apaga cualquier foco ambiental. Sin embargo, muchas veces resulta más expresivo incluir la silueta del malabarista congelada en el instante final del patrón para dar contexto humano y escala a las trayectorias.",
+        "Para lograrlo sin crear fantasmas dobles, configura el flash externo o integrado en modo de sincronización a la segunda cortina (Rear Curtain Sync) a potencia muy baja —entre 1/32 y 1/64— y con un gel difusor o rebotado suavemente. El obturador captará las trazas LED durante 3 segundos y, justo una milésima antes de cerrarse, el destello congelará tu postura y expresión sin borrar las líneas previas."
+      ],
+      "callout": {
+        "label": "Error frecuente",
+        "text": "Evita usar el flash en primera cortina cuando el fondo tenga paredes claras cerca: la luz rebotará al principio de la toma, iluminará la pared y reducirá drásticamente el contraste de los colores LED."
+      }
+    },
+    {
+      "id": "configuracion-movil-y-revelado",
+      "heading": "Cómo hacerlo con móvil y ajustes básicos de revelado.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una cámara réflex o sin espejo ofrece mayor rango dinámico, hoy es posible lograr buenas capturas con un teléfono móvil usando el modo Pro o aplicaciones dedicadas de obturación lenta como Slow Shutter Cam o ProCam. El requisito clave es fijar manualmente el ISO al mínimo (50 o 100), seleccionar una velocidad de 2 a 4 segundos y bloquear el enfoque (AE/AF Lock) antes de apagar la luz de referencia.",
+        "Al editar el archivo RAW o JPEG después de la sesión, evita subir en exceso la exposición global porque levantarías el ruido del fondo negro. En su lugar, baja ligeramente los negros (-10 a -20) para limpiar el fondo, ajusta la claridad o textura para definir los bordes de cada traza y reduce las altas luces (-30) si algún LED blanco quedó demasiado intenso. Así conservarás el degradado cromático original de tus malabares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las trazas de mis pelotas LED salen blancas en lugar de rojas o azules?",
+      "answer": "Ocurre por sobreexposición del canal luminoso del sensor. Cuando el diafragma está demasiado abierto (por ejemplo f/2.8 o f/4) o el ISO es alto, el diodo satura los píxeles y los convierte en blanco puro. Cierra la apertura a f/9 o f/11, baja a ISO 100 y, si tus malabares tienen regulador de brillo, ajústalo al 60 %."
+    },
+    {
+      "question": "¿Qué distancia es la mejor entre la cámara y el malabarista?",
+      "answer": "Con un objetivo estándar de 24 a 35 mm en formato completo (o 16–24 mm en APS-C), una distancia de entre 3 y 4 metros permite encuadrar de cuerpo entero con margen superior suficiente para lanzamientos altos de 3 y 4 pelotas o giros completos de poi sin cortar los extremos."
+    },
+    {
+      "question": "¿Es mejor usar modo continuo o estroboscópico en los malabares LED?",
+      "answer": "Depende del efecto buscado. El modo de luz continua dibuja cintas suaves y fluidas ideales para cascadas, Mills Mess o isolations. El modo estroboscópico o pixelado funciona mejor con poi y bastones en movimiento rápido, ya que descompone la estela en puntos geométricos y patrones rítmicos muy llamativos."
+    },
+    {
+      "question": "¿Puedo hacer light painting en exteriores con luz de farolas?",
+      "answer": "Sí, siempre que busques un rincón en sombra y coloques el encuadre apuntando hacia vegetación oscura o un muro sin iluminación directa. Al trabajar a ISO 100 y f/10 durante 3 segundos, la luz residual tenue apenas quedará registrada mientras los LED cercanos brillarán con fuerza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

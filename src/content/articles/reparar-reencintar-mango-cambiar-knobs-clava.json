@@ -1,0 +1,181 @@
+{
+  "id": 208,
+  "slug": "reparar-reencintar-mango-cambiar-knobs-clava",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Cómo Reencintar el Mango y Cambiar los Tacos (Knobs) de tus Clavas",
+  "metaDescription": "Guía de mantenimiento paso a paso para sustituir cinta deteriorada, apretar tornillos centrales y renovar topes EVA en clavas Henrys y Play.",
+  "primaryKeyword": "reparar mango clava malabares",
+  "secondaryKeywords": [
+    "reparar mango clava malabares",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre reparar mango clava malabares.",
+  "amazonBrandsModels": [
+    "Henrys Pirouette"
+  ],
+  "propSpecBadge": {
+    "discipline": "Mantenimiento de clavas",
+    "weight": "210–235 g por clava",
+    "dimensions": "52 cm longitud estándar",
+    "material": "Madera/PX3, EVA y cinta vinílica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar el mango de una clava de malabares, retira el tornillo del pomo inferior (knob) con un destornillador Phillips, quita el anillo decorativo y desenrolla la cinta vieja limpiando restos de adhesivo con alcohol. Revisa que el cuerpo no tenga holgura en el alma central, coloca la nueva cinta en espiral tensada desde el cuello hacia la base y atornilla el taco nuevo de goma EVA sin pasar la rosca.",
+  "comparisonTable": {
+    "caption": "Componentes de desgaste habituales en clavas modulares (Henrys y Play).",
+    "headers": [
+      "Pieza",
+      "Material común",
+      "Señal de cambio",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Knob (Pomo inferior)",
+        "Goma EVA o caucho",
+        "Grietas, goma despegada o tornillo suelto",
+        "Tornillo central de 4–5 mm"
+      ],
+      [
+        "Cinta de mango",
+        "Vinilo liso / espuma acolchada",
+        "Bordes levantados o pérdida de agarre",
+        "Universal para clavas con mango envuelto"
+      ],
+      [
+        "Top (Tapa superior)",
+        "Goma EVA moldeada",
+        "Desgaste plano o rotura por golpes",
+        "Específico por diámetro de cuerpo"
+      ],
+      [
+        "Anillo central (Ring)",
+        "PVC / caucho fino",
+        "Corte lateral o desplazamiento",
+        "Mide 19–22 mm según marca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Pirouette (Clava Modular de Referencia)",
+      "badge": "Fácil de Reparar",
+      "bestFor": "Malabaristas que buscan clavas con repuestos oficiales disponibles durante años",
+      "weightSpec": "218 g",
+      "sizeSpec": "52 cm · mango envuelto en cinta plateada o blanca",
+      "materialSpec": "Alma de madera de fresno + cuerpo PE + topes EVA",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "32–38 € / USD por unidad",
+      "keySpecs": [
+        "Construcción modular con tornillos accesibles en pomo y tapa",
+        "Mango fino envuelto en espiral para agarre suave en pases",
+        "Topes de goma EVA de alta densidad reemplazables por separado",
+        "Anillo decorativo sustituible sin pegamento permanente"
+      ],
+      "pros": [
+        "Mantenimiento completo en menos de 15 minutos por clava",
+        "Madera de fresno que absorbe bien la vibración al atrapar",
+        "Gran disponibilidad de knobs, tops y cintas compatibles"
+      ],
+      "cons": [
+        "La cinta blanca original se ensucia con rapidez en entrenamientos al aire libre",
+        "El alma de madera puede partirse ante atropellos o pisotones fuertes"
+      ],
+      "analysis": "La Henrys Pirouette es el ejemplo perfecto de por qué merece la pena invertir en clavas modulares con tornillería estándar frente a mazas económicas de una sola pieza. Todo su conjunto —desde el pomo inferior hasta la tapa superior y la cinta del mango— está pensado para desmontarse con un simple destornillador de estrella. Cuando la cinta acumula rozaduras tras meses de pases, cambiarla y renovar el knob de EVA devuelve a la clava el tacto exacto de fábrica por una fracción mínima del coste de un juego nuevo.",
+      "queryES": "Henrys Pirouette clava malabares",
+      "queryUS": "Henrys Pirouette juggling club"
+    }
+  ],
+  "sections": [
+    {
+      "id": "herramientas-y-diagnostico-previo",
+      "heading": "Herramientas necesarias y diagnóstico antes de desmontar.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a retirar cinta, reúne un destornillador Phillips (tamaño PH2 suele encajar en la mayoría de Henrys y Play), alcohol isopropílico o de limpieza, un paño que no suelte pelusa, tijeras afiladas y cinta aislante o cinta específica de mango para clavas.",
+        "Agita cada clava junto al oído para detectar ruidos internos. Un clic metálico o una holgura en el cuerpo indica que el tornillo interior del alma o la arandela se han aflojado por la vibración acumulada de cientos de atrapes."
+      ],
+      "bullets": [
+        "Trabaja clava por clava para no mezclar tornillos de distinto largo.",
+        "Si la clava tiene mango de plástico rígido moldeado (como las Play PX3 Vegas o Henrys Loop sin cinta), no llevan envoltura textil que retirar."
+      ]
+    },
+    {
+      "id": "desmontar-knob-y-retirar-cinta-vieja",
+      "heading": "Paso 1: desmontar el pomo (knob) y limpiar el mango.",
+      "level": 2,
+      "paragraphs": [
+        "Localiza el orificio central en la base del pomo de goma EVA e introduce el destornillador hasta encajar en la cabeza del tornillo. Sujeta firmemente el cuerpo de la clava entre las rodillas y gira en sentido antihorario hasta extraer el tornillo junto con su arandela metálica.",
+        "Retira el pomo viejo y desliza hacia abajo el anillo de goma que sujeta el inicio del mango junto al cuerpo. A continuación, tira de la cinta deteriorada desde la base hacia el cuello de la clava. Si queda pegamento seco sobre el tubo plástico del mango, frota con un paño humedecido en alcohol hasta dejar la superficie completamente lisa y seca."
+      ],
+      "callout": {
+        "label": "Precaución con el tornillo",
+        "text": "Si el alma de tu clava es de madera de fresno y el agujero del tornillo ha cogido holgura, introduce un trozo fino de palillo de madera con una gota de cola blanca antes de volver a atornillar."
+      }
+    },
+    {
+      "id": "reencintar-el-mango-en-espiral",
+      "heading": "Paso 2: técnica para reencintar el mango sin arrugas ni escalones.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de un mango profesional está en mantener una tensión constante y un solapamiento uniforme de unos 3 a 4 milímetros en cada vuelta. Empieza fijando el extremo de la cinta nueva justo en la parte superior del mango (donde se une con el cuerpo cónico), dando una primera vuelta recta paralela al anillo.",
+        "Desde ahí, inclina ligeramente la cinta para bajar en espiral hacia la base del pomo. Tira con firmeza moderada mientras giras la clava con la otra mano, evitando que queden burbujas de aire. Al llegar al extremo inferior, deja un sobrante de unos 5 mm doblado hacia el interior del tubo o córtalo al ras justo donde quedará aprisionado por la pared del nuevo knob."
+      ],
+      "bullets": [
+        "Si buscas mayor amortiguación para passing rápido, utiliza cinta acolchada tipo overgrip de tenis o cinta específica Henrys.",
+        "Si prefieres un diámetro fino, usa cinta vinílica de agarre suave rematando el borde superior debajo del anillo central."
+      ]
+    },
+    {
+      "id": "instalar-nuevo-knob-y-top",
+      "heading": "Paso 3: montar el nuevo knob y revisar el top superior.",
+      "level": 2,
+      "paragraphs": [
+        "Coloca de nuevo el anillo decorativo en la unión entre el cuerpo y el mango para sellar el inicio de la cinta. Encaja el nuevo taco de goma EVA en la base del mango asegurándote de que asienta plano sobre el borde del tubo.",
+        "Introduce el tornillo con su arandela y aprieta con tacto firme hasta que el knob no gire sobre sí mismo, pero detente en cuanto notes resistencia sólida; forzar en exceso comprime demasiado la goma EVA o pasa la rosca de la madera. Aprovecha el momento para revisar el top superior: si está muy gastado o rajado, sustitúyelo repitiendo exactamente la misma operación en el extremo ancho."
+      ]
+    },
+    {
+      "id": "equilibrio-y-cuidado-preventivo",
+      "heading": "Cómo comprobar el equilibrio tras la reparación y alargar su vida útil.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez reencintadas todas las clavas del juego, comprueba en una báscula de cocina que el peso se mantiene parejo (variaciones de 2 o 3 gramos por distinta cantidad de cinta apenas se notan, pero conviene mantener el mismo número de vueltas en cada unidad).",
+        "Para que las cintas y los topes duren el doble, evita dejar las clavas apoyadas verticalmente sobre el asfalto caliente o dentro del maletero del coche en verano, ya que el calor ablanda el adhesivo del mango y provoca que las vueltas se desplacen al atrapar con fuerza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la cinta de manillar de bicicleta o de raqueta de tenis para una clava?",
+      "answer": "La cinta de raqueta (overgrip) funciona muy bien cuando buscas un mango ligeramente más blando y absorbente, aunque suele desgastarse antes con las uñas y requiere asegurar ambos extremos con cinta aislante. La cinta de manillar suele ser demasiado gruesa para clavas de mango fino."
+    },
+    {
+      "question": "¿Los knobs de Henrys son compatibles con clavas Play PX3?",
+      "answer": "No siempre encajan de forma exacta porque el diámetro exterior del tubo del mango y el paso de tornillo varían ligeramente entre fabricantes. Conviene comprar siempre repuestos originales de la marca correspondiente o verificar la compatibilidad en la ficha."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar los tacos (knobs) de las clavas?",
+      "answer": "Depende de la superficie de entrenamiento: en gimnasio de madera pueden durar varios años, mientras que sobre hormigón o asfalto suelen agrietarse o perder su forma en 6 a 12 meses de uso frecuente. Cámbialos en cuanto notes el borde duro del tornillo al atrapar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

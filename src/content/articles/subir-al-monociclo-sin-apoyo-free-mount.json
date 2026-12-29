@@ -1,0 +1,189 @@
+{
+  "id": 80,
+  "slug": "subir-al-monociclo-sin-apoyo-free-mount",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equilibrio-circense",
+  "title": "Cómo Subir al Monociclo sin Apoyo (Free Mount Estático y Atrás)",
+  "metaDescription": "Tutorial paso a paso del montaje estático bloqueando el pedal trasero con presión controlada y el salto suave hacia la vertical sin valla.",
+  "primaryKeyword": "como subir al monociclo sin apoyo",
+  "secondaryKeywords": [
+    "como subir al monociclo sin apoyo",
+    "equilibrio circense guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como subir al monociclo sin apoyo.",
+  "amazonBrandsModels": [
+    "QU-AX Luxus 20"
+  ],
+  "propSpecBadge": {
+    "discipline": "Equilibrio en Monociclo",
+    "weight": "4.8–5.4 kg (rueda 20\")",
+    "dimensions": "Rueda 20 pulgadas · Bielas 114 mm",
+    "material": "Acero Hi-Ten / Aluminio + neumático 1.95\""
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1492,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para subir al monociclo sin apoyo mediante el montaje estático clásico, coloca las bielas en ángulo de 4 y 10 en punto (con el pedal trasero abajo y hacia atrás), bloquea la rueda aplicando presión descendente y hacia atrás sobre el pedal trasero con tu pie dominante y realiza un salto suave para colocar las caderas directamente encima del eje sin empujar el pedal hacia delante.",
+  "comparisonTable": {
+    "caption": "Tipos de montaje sin apoyo (Free Mount) según nivel, dinámica y uso recomendado.",
+    "headers": [
+      "Técnica de Free Mount",
+      "Posición inicial de bielas",
+      "Dificultad",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Static Mount (Estático)",
+        "4 y 10 en punto (pedal trasero bajo)",
+        "Media",
+        "Control total en espacio reducido y sin rodar"
+      ],
+      [
+        "Rollback Mount",
+        "6 y 12 en punto con ligero retroceso",
+        "Media-Alta",
+        "Fluido, aprovecha la inercia hacia atrás para estabilizar"
+      ],
+      [
+        "Rolling Mount (En carrera)",
+        "En movimiento caminando junto al eje",
+        "Alta",
+        "Permite salir pedaleando rápido sin detenerse"
+      ],
+      [
+        "Jump Mount (Salto directo)",
+        "Horizontales (3 y 9 en punto)",
+        "Muy Alta",
+        "Espectacular en escena, exige gran precisión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QU-AX Luxus 20",
+      "badge": "Recomendado para Aprender",
+      "bestFor": "Principiantes e intermedios que practican free mount y desplazamientos básicos",
+      "weightSpec": "5.2 kg",
+      "sizeSpec": "Rueda 20\" · Bielas 114 mm",
+      "materialSpec": "Horquilla acero + llanta aluminio 36 radios",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Rueda de 20 pulgadas con cubierta de 1.95\" de buen agarre",
+        "Bielas cortas de 114 mm ideales para cadencia y control en subida",
+        "Sillín ergonómico con protectores de plástico delantero y trasero",
+        "Cierre rápido de aluminio para ajustar la altura exacta de pierna"
+      ],
+      "pros": [
+        "Altura muy manejable para subir sin apoyo con seguridad",
+        "Protectores del sillín resisten decenas de caídas al fallar el montaje",
+        "Incluye tija adicional más corta para adaptarse a distintas estaturas"
+      ],
+      "cons": [
+        "No está pensado para saltos agresivos de trial o drops altos",
+        "Los pedales plásticos estándar conviene cambiarlos si buscas máximo agarre en lluvia"
+      ],
+      "analysis": "El QU-AX Luxus de 20 pulgadas es el estándar europeo para aprender tanto a rodar como a ejecutar el free mount sin valla. Su rueda de 20 pulgadas mantiene el centro de gravedad bajo y la cubierta de 1.95 pulgadas aporta la fricción justa contra el suelo para bloquear el pedal trasero sin que el neumático patine. Además, los parachoques de goma dura en los extremos del sillín soportan sin romperse las constantes caídas que inevitablemente acompañan las primeras cincuenta repeticiones del montaje estático.",
+      "queryES": "QU-AX Luxus 20 monociclo",
+      "queryUS": "QU-AX Luxus 20 unicycle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-antes-de-soltar-la-valla",
+      "heading": "Qué debes dominar antes de intentar el montaje sin apoyo.",
+      "level": 2,
+      "paragraphs": [
+        "Intentar subir al monociclo en medio de una plaza antes de saber pedalear con soltura suele generar frustración y malos hábitos posturales. El requisito mínimo indispensable es recorrer al menos treinta o cuarenta metros en línea recta tras salir desde una pared, siendo capaz de girar suavemente hacia ambos lados y detenerte bajando por delante del sillín de forma controlada.",
+        "También es fundamental verificar la altura del sillín y la presión del neumático. Si el sillín está demasiado bajo, tus rodillas quedarán encogidas y perderás palanca para elevar la cadera; si está demasiado alto, no alcanzarás el pedal superior con naturalidad. Como referencia práctica, sentado sobre el monociclo con un pedal en el punto más bajo (las 6 en punto), la pierna debe quedar casi extendida pero con una microflexión cómoda de rodilla. En cuanto a la rueda, mantenla bien hinchada (entre 35 y 45 PSI) para que no flanee bajo tu peso."
+      ],
+      "bullets": [
+        "Usa zapatillas de suela plana (tipo skate o lona) para sentir exactamente el eje del pedal.",
+        "Practica sobre asfalto liso o pista deportiva seca; evita gravilla o hierba alta al principio.",
+        "Protege las espinillas con espinilleras ligeras si sueles golpearte al resbalar del pedal."
+      ]
+    },
+    {
+      "id": "mecanica-del-montaje-estatico-paso-a-paso",
+      "heading": "Biomecánica del montaje estático (Static Mount) paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al intentar el montaje estático consiste en apoyar el primer pie sobre el pedal trasero y empujar hacia abajo como si fuera un escalón fijo. Si haces eso sin contrarrestar la fuerza, la rueda girará hacia atrás al instante y el sillín saldrá disparado hacia delante, dejándote en el suelo. El secreto de este truco reside en el equilibrio de vectores: el sillín encajado contra tu entrepierna actúa como tope, mientras tu pie bloquea la biela en ángulo.",
+        "Colócate de pie detrás del sillín, sujeta la parte delantera del mismo con tu mano no dominante y ajusta las bielas en posición aproximada de las 4 y las 10 en punto (mirando el lateral derecho). El pedal más bajo será tu pedal trasero de apoyo. Sitúa la parte delantera del pie dominante sobre ese pedal, inclina ligeramente el monociclo hacia delante para que la rueda quede pegada al suelo justo frente a ti y prepara el salto con el pie que sigue en tierra."
+      ],
+      "bullets": [
+        "Paso 1: Fija el pedal trasero entre las 4 y las 5 en punto para que el ángulo impida que la biela baje sola.",
+        "Paso 2: Mantén el peso del cuerpo centrado y realiza un impulso suave desde el pie de tierra, no desde el pedal.",
+        "Paso 3: Lleva la cadera directamente encima del sillín mientras el pie libre busca el pedal delantero superior.",
+        "Paso 4: En el instante en que ambos pies tocan los pedales, da media pedalada hacia delante para estabilizar el equilibrio."
+      ]
+    },
+    {
+      "id": "el-error-de-empujar-el-pedal-trasero",
+      "heading": "Cómo evitar que el monociclo salga disparado hacia atrás.",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras sesiones notarás que, justo cuando despegas del suelo, el monociclo rueda medio metro hacia atrás antes de que logres colocar el segundo pie. Esto ocurre por dos motivos: o bien has colocado el pedal trasero demasiado horizontal (cerca de las 3 en punto), o bien estás cargando todo tu peso sobre ese pedal antes de que tu centro de gravedad alcance la vertical de la rueda.",
+        "Para corregirlo, imagina que el pie apoyado en el pedal trasero apenas roza una cáscara de huevo: su función no es impulsarte hacia arriba, sino acompañar el movimiento mientras el pie que estaba en el suelo te propulsa hacia arriba y ligeramente hacia delante. Al mismo tiempo, tira suavemente del asa delantera del sillín hacia tu cuerpo para mantener el sillín firme bajo la pelvis durante todo el vuelo."
+      ],
+      "callout": {
+        "label": "Ejercicio clave con pared",
+        "text": "Practica el gesto completo a medio metro de una valla, pero sin tocarla con la mano a menos que pierdas el equilibrio. Haz diez subidas seguidas bajando el pie de apoyo con suavidad cada vez; así entrenarás la memoria muscular sin miedo a caer de espaldas."
+      }
+    },
+    {
+      "id": "rollback-mount-la-variante-fluida",
+      "heading": "El montaje hacia atrás (Rollback Mount) como alternativa natural.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos monociclistas descubren que, tras dominar el concepto básico, les resulta incluso más natural ejecutar un Rollback Mount que un estático puro. En esta variante se aprovecha deliberadamente ese pequeño retroceso inicial de la rueda para generar momento angular y equilibrar el cuerpo justo antes de arrancar hacia delante.",
+        "Se parte con el monociclo ligeramente más inclinado hacia delante y el pedal de apoyo algo más arriba. Al subir al sillín, permites que la rueda ruede un cuarto de vuelta hacia atrás mientras colocas el segundo pie en el pedal superior; en cuanto sientes la presión en ambos pedales, inviertes el sentido y comienzas a pedalear hacia delante. Es un movimiento continuo muy fluido que evita quedar clavado en punto muerto."
+      ]
+    },
+    {
+      "id": "rutina-de-practica-y-resolucion-de-fallos",
+      "heading": "Rutina de 15 minutos y diagnóstico de fallos frecuentes.",
+      "level": 2,
+      "paragraphs": [
+        "Practicar el montaje sin apoyo consume bastante energía en los gemelos y cuádriceps porque implica pequeños saltos repetidos. En lugar de insistir una hora seguida hasta agotarte y empezar a fallar por fatiga, dedica bloques cortos de quince minutos al inicio de cada sesión, cuando las piernas están frescas y la concentración es máxima.",
+        "Si fallas cayendo sistemáticamente hacia delante, significa que te impulsas con demasiada fuerza horizontal desde el pie de tierra. Si caes hacia atrás nada más sentarte, estás dejando el tronco retrasado respecto al eje de la rueda. Grábate de perfil con el móvil durante treinta segundos: verás de inmediato si tu hombro queda detrás o delante del buje en el momento del contacto."
+      ],
+      "bullets": [
+        "Meta semanal 1: 5 montajes limpios consecutivos seguidos de al menos 10 pedaladas.",
+        "Meta semanal 2: Subir usando indistintamente el pie derecho o el izquierdo en el pedal trasero.",
+        "Meta semanal 3: Ejecutar el montaje sobre una ligera pendiente ascendente o descendente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en aprender a subir al monociclo sin apoyo?",
+      "answer": "Si ya sabes pedalear con soltura tras salir de una pared, la mayoría de personas consigue sus primeros montajes limpios en 3 a 6 sesiones de práctica de unos 20 minutos. Consolidarlo para acertar nueve de cada diez intentos suele llevar entre dos y tres semanas."
+    },
+    {
+      "question": "¿Con qué pie conviene empezar apoyado en el pedal trasero?",
+      "answer": "Lo más sencillo es colocar tu pie dominante (el mismo con el que darías una patada a un balón) en el pedal trasero, ya que ofrece mayor sensibilidad para modular la presión y frenar la biela. El pie no dominante queda en el suelo para dar el impulso."
+    },
+    {
+      "question": "¿Es más fácil hacer el free mount con una rueda de 20 o de 24 pulgadas?",
+      "answer": "La rueda de 20 pulgadas es claramente más fácil para aprender el montaje sin apoyo. Al tener menor altura desde el suelo hasta el sillín y menos inercia rotacional, requiere un salto más corto y permite corregir desequilibrios rápidos con mayor agilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monociclos-aprender-circo-amazon",
+    "mejores-tablas-rola-bola-y-slacklines-equilibrio",
+    "qu-ax-luxus-20-monociclo",
+    "gibbon-classicline-15m-slackline"
+  ]
+}

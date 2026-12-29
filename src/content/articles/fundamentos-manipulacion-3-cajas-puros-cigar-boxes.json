@@ -1,0 +1,189 @@
+{
+  "id": 228,
+  "slug": "fundamentos-manipulacion-3-cajas-puros-cigar-boxes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-y-manipulacion",
+  "title": "Fundamentos de Manipulación con 3 Cajas de Puros (Cigar Boxes)",
+  "metaDescription": "Aprende el cambio central de caja, el giro limpio de 180 grados y el primer takeout manteniendo la presión lateral constante entre las manos.",
+  "primaryKeyword": "como hacer trucos cigar boxes",
+  "secondaryKeywords": [
+    "como hacer trucos cigar boxes",
+    "accesorios y manipulacion guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como hacer trucos cigar boxes.",
+  "amazonBrandsModels": [
+    "Henrys Cigar Boxes"
+  ],
+  "propSpecBadge": {
+    "discipline": "Manipulación de cigar boxes",
+    "weight": "220–260 g por caja",
+    "dimensions": "180 x 120 x 60 mm",
+    "material": "Madera prensada o plástico con cantoneras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La manipulación básica de tres cajas de puros (cigar boxes) se apoya en mantener una compresión lateral constante mientras ejecutas un microsalto vertical con las rodillas para liberar una caja en el aire. Con ese principio dominarás el cambio central, el giro limpio de 180 grados y el primer takeout, encadenando secuencias fluidas sin que las cajas pierdan su alineación plana.",
+  "comparisonTable": {
+    "caption": "Progresión técnica de los cuatro movimientos fundamentales con 3 cigar boxes.",
+    "headers": [
+      "Truco fundamental",
+      "Caja que se libera",
+      "Acción de las manos",
+      "Clave de recepción"
+    ],
+    "rows": [
+      [
+        "Agarre base (Pinch)",
+        "Ninguna (control estático)",
+        "Manos planas en extremos opuestos",
+        "Presión horizontal firme con antebrazos alineados"
+      ],
+      [
+        "Cambio central (Center Switch)",
+        "Caja central queda en el aire",
+        "Extremos se juntan al centro o salen rápido",
+        "Flexión de rodillas para crear tiempo muerto"
+      ],
+      [
+        "Giro de 180° (180 Flip)",
+        "Caja central rota sobre su eje",
+        "Impulso asimétrico desde abajo con las esquinas",
+        "Atraparla al completar media vuelta exacta"
+      ],
+      [
+        "Primer Takeout (Exterior)",
+        "Caja lateral se libera por fuera",
+        "Mano externa sube y vuelve a cazar por debajo",
+        "No soltar la presión entre las dos cajas restantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Cigar Boxes Set de 3",
+      "badge": "Referencia de Escenario",
+      "bestFor": "Aprendizaje sólido gracias a sus bordes con agarre y peso equilibrado",
+      "weightSpec": "240 g por caja",
+      "sizeSpec": "180 x 120 x 60 mm",
+      "materialSpec": "Polipropileno rígido con cintas protectoras",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "42–55 € / USD (set de 3)",
+      "keySpecs": [
+        "Superficie lateral ligeramente texturizada para evitar deslizamientos",
+        "Cantos reforzados con cinta de alta resistencia a caídas",
+        "Peso constante de 240 g por unidad para lanzamientos uniformes",
+        "Interior hueco acústico que marca el ritmo en cada impacto"
+      ],
+      "pros": [
+        "No se astillan ni deforman con caídas sobre suelo duro",
+        "Excelente fricción entre cajas para hacer giros y equilibrios",
+        "Tamaño estándar ergonómico para manos medianas y grandes"
+      ],
+      "cons": [
+        "Al principio las esquinas pueden resultar algo duras hasta coger tacto",
+        "Requieren cinta de repuesto tras meses de uso intensivo en exterior"
+      ],
+      "analysis": "Aprender manipulación de cajas con cartones caseros rellenos suele terminar en frustración porque se hunden al apretar y no rebotan igual. El set de tres Henrys Cigar Boxes ofrece la rigidez estructural exacta para que la presión horizontal se transmita de extremo a extremo sin pérdidas. Sus 240 gramos por caja dan el aplomo necesario para que el giro de 180 grados resulte predecible y el chasquido limpio al cerrar el takeout ayude a interiorizar el ritmo.",
+      "queryES": "Henrys Cigar Boxes malabares",
+      "queryUS": "Henrys Cigar Boxes juggling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "agarre-base-y-presion-lateral",
+      "heading": "El agarre base y el secreto de la compresión lateral.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de soltar ninguna caja, dedica cinco minutos a entender cómo se sostienen tres cigar boxes en horizontal. Coloca las tres cajas alineadas frente a tu pecho, sujetando los extremos exteriores con las palmas abiertas y los dedos ligeramente curvados sobre las aristas superiores. El secreto no está en apretar con fuerza bruta hasta cansar los pectorales, sino en mantener los antebrazos paralelos al suelo ejerciendo una presión horizontal constante y económica.",
+        "La fricción entre las caras laterales de las cajas es tu mejor aliada. Si inclinas ligeramente las muñecas hacia abajo, las cajas tenderán a resbalar y abrirse en abanico; si mantienes las palmas perpendiculares al suelo y los codos cerca del cuerpo, podrás sostener las tres cajas con un esfuerzo mínimo incluso mientras caminas por la sala."
+      ],
+      "bullets": [
+        "Evita apoyar las cajas contra el pecho o el estómago; trabaja siempre a unos quince centímetros por delante del torso.",
+        "Comprueba que las tres cajas forman una línea recta perfecta antes de intentar cualquier impulso."
+      ]
+    },
+    {
+      "id": "el-salto-de-rodillas-para-crear-tiempo",
+      "heading": "Por qué tus rodillas importan más que tus brazos.",
+      "level": 2,
+      "paragraphs": [
+        "El error universal al empezar con cajas de puros es intentar lanzarlas hacia arriba usando solo los hombros y los brazos. Cuando haces eso, las tres cajas salen disparadas a velocidades distintas y se separan en el aire. En manipulación clásica de cigar boxes, el impulso vertical nace de una pequeña flexión y extensión rápida de las rodillas, similar a un rebote elástico.",
+        "Al flexionar ligeramente las piernas y extenderlas hacia arriba acompañando con todo el bloque de tres cajas, consigues que el conjunto alcance un instante de ingravidez en el punto más alto. Es justo en esa décima de segundo de gravedad cero cuando tus manos pueden separarse o cambiar de caja sin que el bloque se desmorone."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Practica primero el rebote vertical sin soltar ninguna caja: sube diez centímetros con las rodillas, deja que el peso se vuelva ligero arriba y acompáñalo al bajar."
+      }
+    },
+    {
+      "id": "cambio-central-y-giro-180",
+      "heading": "El cambio central y el giro limpio de 180 grados.",
+      "level": 2,
+      "paragraphs": [
+        "Para el cambio central básico (Center Switch), realiza el rebote de rodillas y, justo en el ápice, deja flotando la caja del medio mientras llevas una de las cajas laterales al centro —o cruzas rápidamente los brazos en versión avanzada— para volver a atraparla. Un ejercicio previo infalible consiste en sujetar la caja central con una mano mientras la otra suelta y vuelve a cazar su caja lateral en el aire.",
+        "El giro de 180 grados sobre la caja central parte exactamente del mismo principio. Al elevar el bloque, ejerce un ligero toque ascendente con el borde inferior de las dos cajas exteriores sobre las esquinas bajas de la caja central. Esa pequeña palanca hace que la caja del medio dé media vuelta limpia en el aire mientras tú vuelves a cerrar los extremos exactamente cuando completa el giro y recupera la horizontalidad."
+      ],
+      "bullets": [
+        "No separes las manos más de tres o cuatro centímetros de la caja central durante el giro.",
+        "Busca un sonido seco y único al cerrar: si suenan dos golpes, una mano llegó tarde."
+      ]
+    },
+    {
+      "id": "primer-takeout-exterior-sin-soltar",
+      "heading": "Tu primer takeout lateral manteniendo la presión.",
+      "level": 2,
+      "paragraphs": [
+        "El takeout es el movimiento más vistoso de iniciación porque rompe la simetría de la línea horizontal. Consiste en liberar una de las cajas exteriores por un lado mientras las otras dos quedan sujetas entre ambas manos. Para lograrlo, durante el rebote vertical de rodillas, la mano derecha suelta su caja un instante antes para que quede flotando por fuera, y se desplaza hacia adentro para atrapar la caja central.",
+        "El instante crítico es el cierre: en cuanto tu mano derecha atrapa el nuevo bloque de dos cajas contra la izquierda, la caja libre sigue en el aire justo al lado. Antes de que caiga por debajo de la cintura, realiza un segundo microimpulso, abre de nuevo hacia afuera con la derecha y vuelve a pinzar la tercera caja por su cara exterior."
+      ],
+      "callout": {
+        "label": "Clave de precisión",
+        "text": "La mano izquierda (la que no hace el takeout) nunca suelta su caja; su única misión es mantener el eje estable y ofrecer un muro firme contra el que presionar."
+      }
+    },
+    {
+      "id": "rutina-encadenada-y-cuidado-material",
+      "heading": "Cómo encadenar tu primera secuencia de 3 cajas.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que dominas por separado el giro de 180 grados y el takeout por tu lado hábil, el siguiente paso es unirlos en un ritmo continuo de cuatro tiempos. Empieza con dos rebotes de preparación, ejecuta un takeout a la derecha, vuelve al centro, haz un rebote de estabilización y lanza un giro de 180 grados en la caja central. Repite la secuencia hasta que el sonido de los cierres marque un compás regular.",
+        "Practica siempre sobre una alfombra, tatami o césped durante las primeras semanas. Las cajas de puros caen con frecuencia por las esquinas y los golpes repetidos sobre hormigón desgastan las cantoneras y pueden provocar ruidos molestos. Mantener las aristas limpias y secas garantizará que el agarre lateral responda siempre igual."
+      ],
+      "bullets": [
+        "Entrena el takeout tanto hacia la derecha como hacia la izquierda desde el primer mes para evitar asimetrías.",
+        "Si las manos sudan mucho, limpia los laterales de las cajas con un paño seco cada quince minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre practicar con cajas de madera o de plástico?",
+      "answer": "Las cajas de madera tradicionales ofrecen un sonido cálido y una fricción muy agradable, aunque pesan algo más y pueden astillarse en las esquinas si caen sobre suelo duro. Las de polipropileno con cantoneras reforzadas resisten mucho mejor los golpes de aprendizaje y mantienen un peso uniforme en las tres unidades."
+    },
+    {
+      "question": "¿Por qué la caja central siempre se me gira hacia adelante o hacia atrás al intentar el 180?",
+      "answer": "Significa que tus manos no están perfectamente alineadas en el mismo plano vertical o que estás aplicando más fuerza con la parte trasera de la palma que con la delantera. Asegúrate de tocar la caja central de forma simétrica por sus dos caras laterales antes de dar el pequeño toque de rotación."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar los fundamentos básicos con 3 cigar boxes?",
+      "answer": "Con sesiones cortas de quince o veinte minutos diarios, la mayoría de las personas logran sostener el bloque con soltura y ejecutar giros de 180 grados limpios en una o dos semanas. El primer takeout fluido suele consolidarse entre la tercera y la cuarta semana de práctica constante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panuelos-de-malabares-ninos-educacion",
+    "mejores-bolsas-mochilas-accesorios-malabaristas",
+    "juggle-dream-panuelos-malabares-60cm",
+    "zeekio-pro-juggling-kit-completo"
+  ]
+}

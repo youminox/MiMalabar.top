@@ -1,0 +1,193 @@
+{
+  "id": 202,
+  "slug": "cuidar-baterias-li-ion-malabares-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Cómo Cuidar las Baterías Li-Ion de tus Pelotas, Poi y Clavas LED",
+  "metaDescription": "Buenas prácticas de carga USB, almacenamiento al 50–60% entre temporadas y protección frente a humedad para triplicar la vida útil de tus props LED.",
+  "primaryKeyword": "cuidar baterias pelotas poi led",
+  "secondaryKeywords": [
+    "cuidar baterias pelotas poi led",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre cuidar baterias pelotas poi led.",
+  "amazonBrandsModels": [
+    "Fun in Motion Wes Peden Glow.0"
+  ],
+  "propSpecBadge": {
+    "discipline": "Malabares LED y Flow Arts",
+    "weight": "100–220 g según prop",
+    "dimensions": "65–70 mm (pelotas) · 50–52 cm (clavas)",
+    "material": "Batería Li-Ion / LiPo + cuerpo TPE o policarbonato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alargar la vida útil de las baterías Li-Ion o LiPo de tus pelotas, poi y clavas LED evita descargarlas al 0% de forma habitual, cárgalas con adaptadores USB estándar de 5V/1A–2A y guárdalas entre temporadas al 50–60% de carga en un lugar fresco y seco. Además, nunca conectes el cable si el puerto micro-USB o USB-C presenta condensación o humedad.",
+  "comparisonTable": {
+    "caption": "Parámetros críticos de carga y almacenamiento para baterías Li-Ion en props LED.",
+    "headers": [
+      "Fase de uso",
+      "Nivel recomendado",
+      "Qué evitar",
+      "Efecto en la celda"
+    ],
+    "rows": [
+      [
+        "Uso en sesión",
+        "20% a 95% de carga",
+        "Agotar hasta apagado total repetido",
+        "Previene caída irreversible de voltaje (< 2,8 V)"
+      ],
+      [
+        "Carga por USB",
+        "5V / 1A–2A (estándar)",
+        "Cargadores rápidos de portátil sin protocolo",
+        "Evita sobrecalentamiento de la placa BMS interna"
+      ],
+      [
+        "Almacenamiento (> 2 sem)",
+        "50%–60% (aprox. 3,8 V)",
+        "Guardar al 100% o completamente vacío",
+        "Reduce degradación química del electrolito"
+      ],
+      [
+        "Temperatura",
+        "12 °C a 24 °C (seco)",
+        "Maletero al sol o frío bajo cero",
+        "Protege la capacidad nominal y evita hinchamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fun in Motion Wes Peden Glow.0",
+      "badge": "Diseño Protegido USB-C",
+      "bestFor": "Malabaristas que buscan pelotas LED con carga sencilla y buena protección de puerto",
+      "weightSpec": "110 g c/u",
+      "sizeSpec": "69 mm",
+      "materialSpec": "Carcasa blanda translúcida + electrónica LED USB-C",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "55–75 € / USD (set de 3)",
+      "keySpecs": [
+        "Carga mediante puerto USB-C estándar",
+        "Autonomía aproximada de 4 a 6 horas según modo",
+        "Más de 20 patrones de color y estrobo",
+        "Carcasa amortiguada frente a impactos en suelo duro"
+      ],
+      "pros": [
+        "Elimina la fragilidad de los antiguos puertos micro-USB",
+        "Peso ligero de 110 g ideal para sesiones largas de 3 a 5 pelotas",
+        "Indicador luminoso claro de estado de carga"
+      ],
+      "cons": [
+        "El botón empotrado requiere presionar con firmeza para cambiar de modo",
+        "Precio superior a los modelos básicos de pilas de botón"
+      ],
+      "analysis": "Las Wes Peden Glow.0 de Fun in Motion destacan frente a las pelotas LED económicas por la calidad de su gestión energética y su conector USB-C. En equipamiento de malabares, la mayoría de fallos prematuros ocurren por puertos micro-USB arrancados tras una caída o por celdas que mueren tras el invierno. Manteniendo sus baterías entre el 20% y el 80% en uso diario y almacenándolas a media carga, conservan su autonomía de cuatro a seis horas durante años.",
+      "queryES": "Wes Peden Glow.0 pelotas malabares LED",
+      "queryUS": "Wes Peden Glow.0 LED juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-antes-baterias-props",
+      "heading": "Por qué se degradan antes las baterías en malabares LED.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un teléfono móvil, una pelota o clava LED sufre impactos constantes, cambios bruscos de temperatura al aire libre y largos periodos de inactividad entre festivales o actuaciones. Las celdas de ion de litio (Li-Ion) o polímero de litio (LiPo) integradas en estos objetos suelen tener capacidades pequeñas, de entre 250 mAh y 900 mAh, por lo que cualquier estrés eléctrico las castiga más rápido.",
+        "El enemigo silencioso número uno es guardar el prop completamente descargado tras una actuación nocturna. Si la batería baja del umbral mínimo de seguridad (alrededor de 2,8 a 3,0 voltios) y pasa dos meses en un cajón, la autodescarga natural la lleva por debajo de 2,5 voltios, momento en el que el circuito de protección bloquea la recarga para evitar riesgos."
+      ],
+      "bullets": [
+        "No dejes tus poi o pelotas LED descargados en la mochila al volver de un evento.",
+        "Los modos de luz blanca continua al 100% de brillo consumen hasta el triple que un patrón estroboscópico rojo o azul."
+      ]
+    },
+    {
+      "id": "buenas-practicas-carga-usb",
+      "heading": "Buenas prácticas de carga USB y elección de adaptador.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos props modernos incorporan USB-C, su electrónica interna sigue siendo sencilla y está pensada para recibir 5 voltios estándar. Utiliza puertos USB de ordenador, regletas con salida 5V/1A–2A o cargadores básicos de móvil. Evita conectar cables USB-C a USB-C de cargadores de portátil de 65W o 100W si el fabricante no especifica compatibilidad Power Delivery (PD).",
+        "Desenchufa tus objetos en cuanto el piloto indicador pase a verde o se apague según el manual. Dejar una batería pequeña conectada durante 24 horas seguidas genera micro-ciclos de goteo y calor residual dentro de una carcasa cerrada de TPE o silicona, acelerando la pérdida de capacidad máxima."
+      ],
+      "bullets": [
+        "Usa cables múltiples (splitter 1 a 3 o 1 a 4) solo con cargadores de al menos 2A para no sobrecalentar el transformador.",
+        "Carga siempre sobre una superficie dura y ventilada, nunca dentro de una funda acolchada cerrada."
+      ],
+      "callout": {
+        "label": "Seguridad básica",
+        "text": "Si notas que una pelota o empuñadura LED se calienta en exceso al cargar o huele ligeramente dulce (electrolito), desconéctala de inmediato y no la vuelvas a usar."
+      }
+    },
+    {
+      "id": "almacenamiento-entre-temporadas-50-60",
+      "heading": "Almacenamiento al 50–60% entre temporadas o meses sin uso.",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a guardar tus clavas o cariocas LED durante más de dos o tres semanas, el estado ideal de almacenamiento (storage charge) se sitúa entre el 50% y el 60% de capacidad. En este punto químico, el ánodo y el cátodo están en equilibrio estable, reduciendo al mínimo la oxidación interna sin riesgo de sobredescarga.",
+        "Como la mayoría de malabares LED no muestran un porcentaje exacto en pantalla, una regla práctica muy fiable consiste en cargar el prop al 100% y luego dejarlo encendido en un modo de brillo medio durante la mitad de su autonomía nominal (por ejemplo, 90 minutos si dura 3 horas), o bien cargar durante 30–40 minutos desde vacío. Revisa cada tres meses si siguen encendiendo y dales una carga breve si han bajado."
+      ],
+      "bullets": [
+        "Guarda los props en un armario interior entre 12 °C y 24 °C.",
+        "Nunca los dejes en el maletero del coche en verano ni en trasteros con heladas invernales."
+      ]
+    },
+    {
+      "id": "proteccion-humedad-impactos-puerto",
+      "heading": "Protección frente a humedad, sudor y golpes en el conector.",
+      "level": 2,
+      "paragraphs": [
+        "Entrenar flow arts sobre césped húmedo por la noche o con sudor en las manos introduce humedad en las juntas del botón de encendido y en el puerto de carga. Aunque muchos modelos cuentan con tapones de silicona, tras un impacto fuerte pueden quedar ligeramente abiertos. Seca siempre el exterior con un paño antes de abrir el tapón de carga.",
+        "Si una pelota o poi entra en contacto con agua o rocío intenso, no la enciendas ni la enchufes. Abre la tapa del puerto si es posible y déjala secar 24 horas en un ambiente seco con buena ventilación. Por otro lado, al insertar el cable USB hazlo en línea recta: forzar el conector lateralmente es la causa principal de rotura de soldaduras en la placa."
+      ],
+      "bullets": [
+        "Limpia el polvo o tierra del puerto USB con aire comprimido suave o un pincel seco antes de enchufar.",
+        "Comprueba que el tapón de goma queda bien sellado antes de lanzar sobre suelo abrasivo."
+      ]
+    },
+    {
+      "id": "senal-envejecimiento-cuando-reemplazar",
+      "heading": "Señales de envejecimiento y cuándo reemplazar la celda.",
+      "level": 2,
+      "paragraphs": [
+        "Una batería Li-Ion bien cuidada soporta entre 300 y 500 ciclos completos antes de bajar al 80% de su autonomía original. Sabrás que la celda está llegando al final de su vida útil cuando la pelota se cargue en apenas diez minutos y se apague tras veinte minutos de uso en color blanco, o cuando los LEDs parpadeen en rojo nada más realizar un impacto contra la mano.",
+        "En clavas LED modulares de gama alta o en algunos poi de tubo, el fabricante vende baterías de repuesto reemplazables por el usuario. En pelotas selladas de silicona o TPE, intenta evitar golpes secos contra esquinas metálicas y respeta siempre los ciclos de almacenamiento para retrasar el reemplazo todo lo posible."
+      ],
+      "bullets": [
+        "El parpadeo repentino en modos de alto consumo indica caída de voltaje bajo carga.",
+        "Nunca tires baterías Li-Ion dañadas a la basura doméstica; llévalas a un punto limpio de pilas y electrónica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador de carga rápida de móvil (Quick Charge) para mis pelotas LED?",
+      "answer": "La mayoría de cargadores modernos negocian 5V por defecto si el dispositivo no pide más voltaje, pero algunos adaptadores baratos o cables dañados pueden generar picos innecesarios. Siempre es más seguro usar un cargador estándar de 5V/1A o 5V/2A o el puerto USB de un ordenador."
+    },
+    {
+      "question": "¿Es malo recargar mis poi LED cuando todavía les queda un 40% de batería?",
+      "answer": "Al contrario, es lo más saludable para la química Li-Ion. Las baterías de litio no tienen efecto memoria; hacer cargas parciales frecuentes entre el 30% y el 85% genera menos estrés que agotarlas por completo cada vez."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta una pelota LED guardada sin perder su carga?",
+      "answer": "Una celda en buen estado y completamente apagada pierde apenas entre un 2% y un 5% mensual por autodescarga. Si la guardaste al 60%, puede permanecer almacenada cuatro o cinco meses sin riesgo, aunque conviene revisarla cada trimestre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

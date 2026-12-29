@@ -1,0 +1,196 @@
+{
+  "id": 41,
+  "slug": "fundamentos-passing-6-clavas-pareja-4-count",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Fundamentos del Passing de 6 Clavas en Pareja (4-Count y 2-Count)",
+  "metaDescription": "Distancia ideal entre malabaristas, ritmo de pases en mano derecha, conteo en voz alta y primeros patrones sincronizados entre dos personas.",
+  "primaryKeyword": "como hacer passing con clavas",
+  "secondaryKeywords": [
+    "como hacer passing con clavas",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como hacer passing con clavas.",
+  "amazonBrandsModels": [
+    "Play PX3 Sirius"
+  ],
+  "propSpecBadge": {
+    "discipline": "Passing en Pareja (6 clavas)",
+    "weight": "210–225 g por clava",
+    "dimensions": "52 cm de largo",
+    "material": "Alma flexible PX3 / madera de haya"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer passing de 6 clavas en pareja, colocaos frente a frente a unos 2,5–3 metros de distancia, estableced un conteo en voz alta y sincronizad el primer lanzamiento al unísono. En el patrón 4-count (cada cuatro tiempos), ambos pasáis una clava con la mano derecha en el tiempo 1 y realizáis tres auto-lanzamientos en los tiempos 2, 3 y 4 antes del siguiente pase.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los tres patrones base del passing de 6 clavas en pareja.",
+    "headers": [
+      "Patrón",
+      "Frecuencia de pase",
+      "Mano que pasa",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "4-count (Every Others)",
+        "1 pase cada 4 tiempos (1–2–3–4)",
+        "Siempre mano derecha",
+        "Iniciación al passing"
+      ],
+      [
+        "3-count (Waltz)",
+        "1 pase cada 3 tiempos (1–2–3)",
+        "Alterna derecha e izquierda",
+        "Intermedio"
+      ],
+      [
+        "2-count (Lefts/Rights)",
+        "1 pase cada 2 tiempos (1–2)",
+        "Siempre derecha (o izquierda)",
+        "Intermedio-Avanzado"
+      ],
+      [
+        "1-count (Ultimates)",
+        "Pase en cada tiempo (1–1–1)",
+        "Ambas manos alternando",
+        "Avanzado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play PX3 Sirius",
+      "badge": "Estándar para Passing",
+      "bestFor": "Parejas y grupos que buscan mazas resistentes a choques frontales y agarre cómodo",
+      "weightSpec": "225 g c/u",
+      "sizeSpec": "52 cm · alma flexible PX3",
+      "materialSpec": "Núcleo plástico flexible + mango envuelto suave",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "85–105 € / USD (set de 3)",
+      "keySpecs": [
+        "Alma interna de PVC flexible prácticamente irrompible",
+        "225 g que atraviesan bien brisas suaves en exteriores",
+        "Mango envuelto liso que amortigua pases potentes",
+        "Topes de goma de alta absorción en pomo y cabeza"
+      ],
+      "pros": [
+        "Excelente estabilidad en pases largos de 3 metros",
+        "Muy tolerante si dos clavas chocan en el aire durante el passing",
+        "Sensación suave en la palma tras sesiones largas en pareja"
+      ],
+      "cons": [
+        "Peso algo superior (225 g) frente a modelos de iniciación",
+        "Requiere comprar dos juegos idénticos o compatibles para 6 clavas"
+      ],
+      "analysis": "En el passing de 6 clavas los objetos recorren mayor distancia horizontal y llegan con más energía cinética a la mano del compañero. La Play PX3 Sirius brilla precisamente aquí: su alma flexible PX3 absorbe el impacto si la clava llega ligeramente pasada y resiste sin doblarse los inevitables choques en el aire cuando se desajusta el ritmo. Sus 225 gramos mantienen la línea recta incluso en parques con algo de brisa.",
+      "queryES": "Play PX3 Sirius clavas malabares",
+      "queryUS": "Play PX3 Sirius juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "distancia-orientacion-mirada-pareja",
+      "heading": "Distancia ideal, orientación corporal y punto de mirada.",
+      "level": 2,
+      "paragraphs": [
+        "La base de un passing cómodo no está en lanzar fuerte, sino en colocarse a la distancia correcta. Situaos frente a frente separados entre 2,5 y 3 metros, aproximadamente cuatro pasos largos. Si estáis demasiado cerca, los pases llegarán sin tiempo para que la clava complete el giro; si os alejáis más de cuatro metros, tendréis que forzar el hombro y perderéis precisión.",
+        "Orientad el cuerpo en paralelo frente al compañero y mirad siempre por encima de su hombro o hacia el espacio aéreo donde aparecen sus lanzamientos, nunca fijéis la vista en vuestras propias manos. Mantener la visión periférica abierta permite detectar al instante un pase corto o alto y dar medio paso de ajuste sin romper la cascada."
+      ],
+      "bullets": [
+        "Coloca ambos pies a la anchura de los hombros con las rodillas ligeramente sueltas para reaccionar rápido.",
+        "Si ambos sois diestros, los pases viajarán en línea recta desde tu mano derecha hacia la mano izquierda de tu compañero.",
+        "Acordad antes de empezar un «listos, tres, dos, uno, ya» para que el primer lanzamiento sea simultáneo."
+      ]
+    },
+    {
+      "id": "mecanica-pase-recto-un-giro",
+      "heading": "Mecánica del pase recto a un giro (single pass).",
+      "level": 2,
+      "paragraphs": [
+        "Un buen pase en pareja se parece más a entregar una botella en mano con un arco suave que a lanzar una jabalina. Al pasar desde tu mano derecha, dirige la trayectoria hacia la mano izquierda de tu compañero, dibujando una parábola cuya cima quede a la altura de su frente o algo por encima.",
+        "El pase estándar viaja con un solo giro limpio (single spin). Para conseguirlo, reduce ligeramente la rotación de muñeca respecto a un lanzamiento vertical de cascada, porque la clava necesita avanzar unos tres metros hacia adelante durante el mismo tiempo que dura un tiempo musical. El objetivo es que aterrice suave en la palma receptora con el mango apuntando hacia abajo y adelante."
+      ],
+      "callout": {
+        "label": "Regla de oro del pasador",
+        "text": "Tu responsabilidad es que el pase llegue cómodo a la altura de la cintura de tu compañero, nunca a su cara. Si tienes dudas, siempre es mejor un pase ligeramente corto que uno demasiado alto o rápido."
+      }
+    },
+    {
+      "id": "patron-4-count-paso-a-paso",
+      "heading": "El patrón 4-count paso a paso: el idioma universal.",
+      "level": 2,
+      "paragraphs": [
+        "El 4-count (conocido también como «every others») es el primer patrón que toda pareja debe dominar. En este ritmo, cada cuatro lanzamientos uno va hacia el compañero y los otros tres son auto-lanzamientos normales de tu cascada individual. La gran ventaja es que siempre pasas con la misma mano, normalmente la derecha.",
+        "Contad en voz alta al unísono: «¡Uno (PASE), dos (casa), tres (casa), cuatro (casa), uno (PASE)!». En el número uno ambos lanzáis con la derecha hacia la izquierda del otro; en el dos lanzáis vuestra propia clava izquierda en cascada; en el tres la derecha; y en el cuatro la izquierda, quedando la derecha lista para volver a pasar en el siguiente uno."
+      ],
+      "bullets": [
+        "Tiempo 1: Pase con mano derecha (cruza hacia la izquierda del compañero).",
+        "Tiempo 2: Auto-lanzamiento con mano izquierda (cascada normal).",
+        "Tiempo 3: Auto-lanzamiento con mano derecha.",
+        "Tiempo 4: Auto-lanzamiento con mano izquierda."
+      ]
+    },
+    {
+      "id": "salto-al-2-count-ritmo-continuo",
+      "heading": "Cómo pasar del 4-count al 2-count sin perder el compás.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que encadenáis diez pases limpios seguidos en 4-count, el salto natural es el 2-count. Aquí pasáis una clava cada dos tiempos: «Uno (PASE derecha), dos (auto-lanzamiento izquierda), uno (PASE derecha), dos (auto-lanzamiento izquierda)». La sensación visual es mucho más dinámica porque prácticamente siempre hay dos clavas cruzando el espacio central.",
+        "El secreto para que el 2-count no se acelere es mantener exactamente el mismo tempo que usabais en el 4-count. Muchos malabaristas, al eliminar dos tiempos en casa, tienden a lanzar más bajo y más rápido hasta colapsar. Respira, respeta la altura de tu auto-lanzamiento en el tiempo 2 y deja que la mano derecha trabaje como un metrónomo."
+      ],
+      "callout": {
+        "label": "Ejercicio puente sin auto-lanzamientos",
+        "text": "Antes de juntar las 6 clavas, practicad con 2 clavas (una cada uno) haciendo solo el pase simultáneo derecha-izquierda con un ritmo de vals lento para calibrar la distancia y la fuerza de entrega."
+      }
+    },
+    {
+      "id": "resolucion-errores-sincronizacion",
+      "heading": "Errores habituales de sincronización y cómo corregirlos.",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que los pases llegan a tu compañero medio tiempo tarde o demasiado pronto, el culpable suele ser el arranque desigual. Grabarse diez segundos con el móvil desde un lateral revela al instante si uno de los dos está lanzando la cascada mucho más alta que el otro, lo que descompensa todo el conteo.",
+        "Otro fallo clásico es «robar» el pase: intentar atrapar la clava entrante estirando el brazo hacia adelante en lugar de esperarla en tu plano de trabajo. Si estiras el brazo, acortas el tiempo de vuelo y adelantas tu siguiente lanzamiento. Quédate en tu sitio, recibe en la cadera y mantén el ritmo constante pase lo que pase."
+      ],
+      "bullets": [
+        "Si un pase viene mal dirigido, prioriza no chocar con el otro lanzando tu propia clava fuera del camino o deteniendo el patrón con seguridad.",
+        "Procurad usar 6 clavas del mismo peso y longitud (o al menos 3 iguales para cada uno) para que el tiempo de giro sea idéntico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué nivel individual necesito antes de intentar el passing de 6 clavas?",
+      "answer": "Necesitas mantener una cascada estable de 3 clavas durante al menos 30 o 40 lanzamientos seguidos sin desplazarte del sitio, y ser capaz de arrancar limpio al primer intento. Si aún luchas por mantener tus tres mazas en el aire, el passing resultará frustrante para ambos."
+    },
+    {
+      "question": "¿Por qué siempre se empieza pasando con la mano derecha en el 4-count?",
+      "answer": "Es una convención práctica para que dos desconocidos puedan empezar a hacer passing al instante sin confundirse. En el 4-count clásico, ambos lanzan el tiempo 1 con la mano derecha hacia la izquierda del compañero; no obstante, también puede practicarse en versión zurda acordándolo previamente."
+    },
+    {
+      "question": "¿Se puede hacer passing con clavas de marcas distintas en la misma pareja?",
+      "answer": "Sí, siempre que los pesos y longitudes sean similares (por ejemplo, dos juegos de 52 cm y 210–225 g). Mezclar una clava ligera de 180 g con una pesada de 250 g en el mismo patrón obliga a cambiar constantemente la fuerza de lanzamiento y rompe la fluidez."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre passing 4-count y 3-count?",
+      "answer": "En el 4-count pasas siempre con la misma mano cada cuatro tiempos, lo que lo hace muy predecible para empezar. En el 3-count (o vals) pasas cada tres tiempos, alternando obligatoriamente mano derecha y mano izquierda en cada pase, lo que exige dominar el pase con tu mano no dominante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

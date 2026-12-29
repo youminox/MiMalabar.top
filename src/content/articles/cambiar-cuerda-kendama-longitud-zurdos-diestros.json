@@ -1,0 +1,199 @@
+{
+  "id": 196,
+  "slug": "cambiar-cuerda-kendama-longitud-zurdos-diestros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Cómo Cambiar la Cuerda del Kendama y Montarla para Zurdos",
+  "metaDescription": "Paso a paso del encordado con abalorio o rodamiento micro-bearing, ajuste de longitud por dedos (4 a 7 dedos) y configuración diestra o zurda.",
+  "primaryKeyword": "como cambiar cuerda de kendama",
+  "secondaryKeywords": [
+    "como cambiar cuerda de kendama",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como cambiar cuerda de kendama.",
+  "amazonBrandsModels": [
+    "Kendama USA Kaizen"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama",
+    "weight": "140–165 g (completo)",
+    "dimensions": "18 cm alto · cuerda 40–55 cm",
+    "material": "Madera de haya/arce + poliéster trenzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1492,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la cuerda del kendama desmonta el sarado (la pieza transversal con las copas), retira el nudo antiguo del tama y pasa el hilo nuevo por el orificio superior de la bola usando un abalorio o micro-bearing. Luego introduce el extremo por el agujero del sarado correspondiente a tu mano dominante (izquierdo para diestros, derecho para zurdos) y ajusta la longitud entre 4 y 7 dedos antes de anudar.",
+  "comparisonTable": {
+    "caption": "Configuración de longitud de cuerda y tipo de tope según nivel y estilo.",
+    "headers": [
+      "Ajuste (dedos)",
+      "Longitud aprox.",
+      "Tope en el tama",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "4 dedos",
+        "38–42 cm",
+        "Abalorio plástico (bead)",
+        "Iniciación, copas básicas y control de tirón corto"
+      ],
+      [
+        "5–6 dedos",
+        "44–49 cm",
+        "Micro-bearing metálico",
+        "Estándar competitivo, Lighthouse, Lunar y giros múltiples"
+      ],
+      [
+        "7–8 dedos",
+        "51–56 cm",
+        "Micro-bearing metálico",
+        "Juggles, Spacewalk, tap-tricks y transiciones aéreas"
+      ],
+      [
+        "10+ dedos",
+        "60–70 cm",
+        "Bearing + cuerda gruesa",
+        "Trucos de flujo continuo y lanzamientos largos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kendama USA Kaizen",
+      "badge": "Estándar de Referencia",
+      "bestFor": "Jugadores que buscan un montaje moderno con fácil cambio de cuerda",
+      "weightSpec": "150 g aprox.",
+      "sizeSpec": "18 cm · tama 60 mm",
+      "materialSpec": "Madera de haya europea + pintura Silk",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Orificio de sarado pasante de 2,5 mm",
+        "Incluye cuerda de repuesto y abalorio",
+        "Copas ampliadas para mayor margen de error",
+        "Compatible con rodamientos micro-bearing de 5 mm"
+      ],
+      "pros": [
+        "El ajuste entre ken y sarado permite desmontarlo sin herramientas",
+        "Equilibrio muy neutro para aprender Lunar y Lighthouse",
+        "Pintura mate con buen agarre desde el primer día"
+      ],
+      "cons": [
+        "De serie viene con abalorio simple en lugar de rodamiento",
+        "La madera de haya se marca más rápido que el arce en caídas fuertes"
+      ],
+      "analysis": "El Kendama USA Kaizen destaca por la limpieza de sus perforaciones internas, un detalle decisivo cuando toca cambiar la cuerda. Su sarado se desliza con firmeza sobre el ken, evitando holguras tras varios desmontajes, y acepta sin problemas tanto cordones de poliéster estándar de 1,5 mm como rodamientos micro-bearing de 5 mm de diámetro exterior. Para quienes empiezan o quieren practicar ajustes de longitud desde cuatro hasta siete dedos, ofrece un comportamiento muy predecible en el tirón.",
+      "queryES": "Kendama USA Kaizen",
+      "queryUS": "Kendama USA Kaizen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-sustituir-cuerda-herramientas",
+      "heading": "Cuándo sustituir la cuerda y qué necesitas preparar.",
+      "level": 2,
+      "paragraphs": [
+        "La cuerda de un kendama soporta fricción constante contra el borde del agujero del tama (bevel) y contra la madera del sarado en cada tirón. Cuando observas fibras deshilachadas cerca del nudo superior, pérdida de flexibilidad o un enroscamiento permanente que frena los giros de kenflip, es momento de cambiarla antes de que se rompa en mitad de una sesión.",
+        "Para hacer el cambio con comodidad necesitas una cuerda de poliéster trenzado o nailon de entre 1,2 mm y 1,6 mm de grosor, unas tijeras afiladas, un encendedor para sellar las puntas y una aguja roma o clip metálico estirado que sirva de guía. También conviene tener a mano el abalorio original o un rodamiento micro-bearing limpio."
+      ],
+      "bullets": [
+        "Revisa el nudo dentro del tama cada 15 días si entrenas trucos de rotación rápida.",
+        "Quema ligeramente 2 mm de la punta nueva y aplástala en bisel para que pase por agujeros estrechos.",
+        "Evita cordones de algodón puro: absorben humedad, se estiran y se parten antes."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si montas un micro-bearing, aplícale una gota mínima de lubricante seco para rodamientos o límpialo con alcohol isopropílico antes de encordar; una mota de polvo anula su giro libre."
+      }
+    },
+    {
+      "id": "desmontaje-limpieza-sarado-tama",
+      "heading": "Desmontaje seguro del sarado y retirada del hilo viejo.",
+      "level": 2,
+      "paragraphs": [
+        "Sujeta el mango (ken) con una mano y aplica presión firme pero uniforme hacia arriba sobre la base del sarado con los pulgares. Nunca golpees el spike contra una superficie dura para aflojarlo, ya que deformarías la punta cónica. Si está muy apretado por la humedad ambiental, gira suavemente el sarado unos milímetros mientras tiras hacia arriba.",
+        "Una vez separado el sarado, localiza el nudo en el borde del orificio del sarado y deshazlo o córtalo al ras. Extrae la cuerda vieja tirando desde el interior del tama y recupera el abalorio o el rodamiento. Aprovecha que tienes las piezas sueltas para retirar restos de serrín o viruta del conducto interno con un palillo de madera."
+      ],
+      "bullets": [
+        "Comprueba que el hueco cónico del tama no tenga astillas que puedan cortar la cuerda nueva.",
+        "Si el sarado queda flojo al volver a montarlo, coloca un trozo mínimo de papel de fumar alrededor del ken antes de encajarlo."
+      ]
+    },
+    {
+      "id": "montaje-abalorio-micro-bearing",
+      "heading": "Encordado paso a paso con abalorio o micro-bearing.",
+      "level": 2,
+      "paragraphs": [
+        "Introduce un extremo de la cuerda nueva por el agujero estrecho de la parte superior del tama hasta que salga por la cavidad inferior. Enhebra primero el abalorio o el rodamiento micro-bearing y haz un nudo doble de tope (nudo en ocho o doble simple bien apretado) dejando apenas 3 mm de sobrante sellado con calor. Tira de la cuerda hacia arriba para comprobar que el tope queda completamente alojado en la cavidad interna y no sobresale del plano del bevel.",
+        "El uso de un micro-bearing frente al abalorio tradicional reduce de forma drástica la torsión acumulada en el hilo durante trucos como Whirlwind, Spacewalk o múltiplos de Kenflip. Al girar sobre bolas de acero de 5 mm, la cuerda mantiene su caída vertical natural sin enredarse alrededor de tus dedos tras tres o cuatro rotaciones seguidas."
+      ],
+      "bullets": [
+        "Nudo recomendado para micro-bearing: nudo simple doble o nudo de ocho para que no se cuele por el aro interior.",
+        "Verifica girando la bola con los dedos que el rodamiento rota sin rozar contra las paredes de madera."
+      ]
+    },
+    {
+      "id": "configuracion-diestros-vs-zurdos",
+      "heading": "Configuración exacta para diestros y para zurdos.",
+      "level": 2,
+      "paragraphs": [
+        "Este es el paso donde más errores se cometen al montar un kendama por primera vez. Coloca el ken de frente hacia ti, con la punta (spike) hacia arriba y la copa grande (big cup) situada a tu derecha. Si eres diestro, sostendrás el ken con la mano derecha manteniendo la copa grande orientada hacia tu cuerpo cuando quieras recoger la bola de lado; por eso la cuerda debe salir por el lado izquierdo del sarado (justo por debajo de la copa pequeña).",
+        "Si eres zurdo, la lógica se invierte en espejo. Sostendrás el ken con la mano izquierda y querrás que la copa grande quede orientada hacia ti en posición natural. Por tanto, debes pasar la cuerda por el orificio situado debajo de la copa pequeña cuando miras el ken con la copa grande a tu izquierda, es decir, invirtiendo el lado de salida respecto a un montaje diestro estándar."
+      ],
+      "bullets": [
+        "Regla rápida para diestros: big cup a la derecha, cuerda saliendo hacia la izquierda.",
+        "Regla rápida para zurdos: big cup a la izquierda, cuerda saliendo hacia la derecha.",
+        "Si sientes que la cuerda cruza por encima de tu muñeca al hacer Pull-up Spike, la has montado al revés."
+      ],
+      "callout": {
+        "label": "Prueba de verificación",
+        "text": "Sujeta el ken en agarre básico (ken grip) mirando el spike. La copa grande debe apuntar hacia tu pulgar y la cuerda debe colgar por el lado opuesto a tu palma sin cruzarse sobre la madera."
+      }
+    },
+    {
+      "id": "ajuste-longitud-por-dedos",
+      "heading": "Cómo medir y fijar la longitud ideal entre 4 y 7 dedos.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de hacer el nudo definitivo en el sarado, encaja provisionalmente el sarado en el ken y deja caer el tama colgando verticalmente hasta apoyar la punta inferior de la madera en línea con la base del sarado. Coloca los dedos de tu mano libre entre la base del ken (base cup) y el tama para medir la holgura exacta de cuerda que prefieres.",
+        "Una medida de cuatro dedos ofrece un trayecto corto, ideal para principiantes que buscan consistencia en Big Cup, Small Cup y Spike limpio. Subir a seis o siete dedos añade margen para lanzar Juggles, rodear la bola en Spacewalk o corregir trayectorias en trucos aéreos sin que el tirón frene el ken a mitad de giro. Cuando encuentres tu distancia, pasa la cuerda de vuelta por el agujero del sarado, haz un nudo firme en el borde exterior, corta el sobrante a 4 mm y sella la punta."
+      ],
+      "bullets": [
+        "Deja 1 cm extra antes de apretar el nudo definitivo: los nudos nuevos ceden ligeramente en la primera hora.",
+        "Marca tu longitud favorita en una regla (por ejemplo, 47 cm) para repetir el montaje idéntico en futuros kendamas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar hilo de pescar o cordón de zapatilla como cuerda de kendama?",
+      "answer": "No es recomendable. El hilo de pescar monofilamento corta la madera del sarado y lastima los dedos en los trucos de agarre de cuerda, mientras que los cordones de zapatilla son demasiado gruesos y elásticos, restando precisión al tirón. Utiliza siempre poliéster o nailon trenzado de 1,2 a 1,6 mm."
+    },
+    {
+      "question": "¿Qué diámetro de rodamiento micro-bearing es compatible con la mayoría de kendamas?",
+      "answer": "El estándar universal en kendama moderno es el rodamiento de 5 mm de diámetro exterior, 2 mm de diámetro interior y 2,5 mm de ancho (medida MR52ZZ). Cabe sin modificaciones en casi todos los modelos actuales de marcas como Kendama USA, Sweets o Krom."
+    },
+    {
+      "question": "¿Es obligatorio desmontar el sarado si soy zurdo y compro un kendama nuevo?",
+      "answer": "Sí. La gran mayoría de kendamas vienen preensamblados de fábrica para jugadores diestros. Si eres zurdo, notarás que la cuerda estorba al usar la copa grande o al hacer giros hacia tu mano dominante; basta con deshacer el nudo del sarado e invertir el sentido por el mismo orificio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

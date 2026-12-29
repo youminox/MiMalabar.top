@@ -1,0 +1,181 @@
+{
+  "id": 172,
+  "slug": "ajustar-largo-cordon-cariocas-poi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Cómo Ajustar el Largo Perfecto del Cordón de tus Cariocas",
+  "metaDescription": "Regla de medida mano-axila para giros rápidos frente a cordón corto para contact poi y lanzamientos, y cómo anudar sin deslizamiento.",
+  "primaryKeyword": "largo ideal cuerda cariocas poi",
+  "secondaryKeywords": [
+    "largo ideal cuerda cariocas poi",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre largo ideal cuerda cariocas poi.",
+  "amazonBrandsModels": [
+    "Flowtoys Podpoi v2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Cariocas y Poi (Flow Arts)",
+    "weight": "130–185 g por cabeza",
+    "dimensions": "52–68 cm de cordón",
+    "material": "Cordón Smithy/VPC de 6–10 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El largo ideal del cordón de unas cariocas (poi) para aprendizaje y giros generales va desde el centro de la palma hasta el pliegue de la axila (aproximadamente 58–65 cm en adultos). Si buscas trucos técnicos de contact poi, aislamientos y lanzamientos, acorta la cuerda hasta el antebrazo o codo (50–56 cm). Para evitar deslizamientos, usa un nudo en ocho (figure-eight) o nudo de pescador doble sellado con calor.",
+  "comparisonTable": {
+    "caption": "Relación entre longitud del cordón de poi, estilo de manipulación y control.",
+    "headers": [
+      "Referencia corporal",
+      "Largo aproximado",
+      "Estilo recomendado",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Palma a antebrazo",
+        "46–52 cm",
+        "Contact poi, throws y wraps",
+        "Máxima precisión en rebotes y capturas"
+      ],
+      [
+        "Palma a bíceps / codo",
+        "53–58 cm",
+        "Tech poi, aislamientos y flower",
+        "Balance ideal entre velocidad y plano limpio"
+      ],
+      [
+        "Palma a axila (estándar)",
+        "59–65 cm",
+        "Iniciación, weaves y butterfly",
+        "No golpea el suelo y perdona errores de plano"
+      ],
+      [
+        "Palma a hombro extendido",
+        "66–72 cm",
+        "Fuego lento y giros amplios",
+        "Arcos visuales grandes y menor frecuencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flowtoys Podpoi v2",
+      "badge": "Referencia Mundial LED",
+      "bestFor": "Flow arts, tech poi e iniciación avanzada",
+      "weightSpec": "155 g c/u (con cordón)",
+      "sizeSpec": "60 cm ajustable · Smithy 6 mm",
+      "materialSpec": "Silicona blanda + cordón poliéster",
+      "levelSpec": "Todos los niveles",
+      "priceRange": "135–160 € / USD",
+      "keySpecs": [
+        "Cordón Smithy de 6 mm de tacto suave y sin quemaduras",
+        "Sistema de ajuste rápido en el pomo superior (knob)",
+        "Cápsula LED recargable por micro-USB con 60+ modos",
+        "Cuerpo de silicona blanda que amortigua golpes"
+      ],
+      "pros": [
+        "Ajustar la longitud lleva menos de 30 segundos sin cortar nada",
+        "La silicona protege codos, muñecas y cara durante el aprendizaje",
+        "Garantía de por vida del fabricante"
+      ],
+      "cons": [
+        "Inversión inicial más alta que unas cariocas de tela o calcetín",
+        "El cordón de 6 mm es algo fino para contact poi pesado"
+      ],
+      "analysis": "Las Flowtoys Podpoi v2 resuelven uno de los mayores dolores de cabeza de quien empieza con el poi: encontrar la medida exacta sin desperdiciar cuerda. Su sistema interno permite deslizar el cordón dentro del pomo (knob) y probar medidas desde 48 cm hasta 66 cm en cuestión de segundos. Además, su cabeza de silicona blanda de unos 155 gramos tiene el peso justo para mantener la tensión centrífuga en weaves lentos sin castigar las articulaciones si sufres un golpe accidental en la espalda o la barbilla.",
+      "queryES": "Flowtoys Podpoi v2 cariocas LED",
+      "queryUS": "Flowtoys Podpoi v2 LED poi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-mano-axila-y-por-que-funciona",
+      "heading": "La regla mano-axila: cómo medir tus cariocas en 10 segundos.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sujetas el asa o el pomo de la carioca con la mano cerrada y dejas caer la cabeza hacia tu hombro con el brazo relajado y extendido al frente o al costado, el extremo inferior de la bola debe rozar justo el pliegue de tu axila. Esta referencia anatómica universal funciona porque escala automáticamente con la estatura y la longitud de brazo de cada persona: un niño de 1,40 m necesitará unos 46 cm totales, mientras que un adulto de 1,85 m rondará los 64 cm.",
+        "El motivo biomecánico detrás de esta medida es el radio de giro respecto al suelo y al propio cuerpo. Con un cordón de longitud mano-axila, puedes realizar cruces por debajo de la pierna, weaves de tres tiempos y molinos traseros (behind-the-back weaves) sin que la cabeza toque el suelo ni se enrede con tu cadera. Al mismo tiempo, el brazo de palanca resulta lo bastante corto para frenar el giro y cambiar de sentido (stalls) con un ligero golpe de muñeca."
+      ],
+      "bullets": [
+        "Mide siempre desde el punto de agarre real (el centro del pomo o el lazo de los dedos) hasta el centro de gravedad de la bola.",
+        "Comprueba la simetría colgando ambas cariocas de un mismo dedo: una diferencia de apenas 1,5 cm ya altera la sincronía en patrones butterfly."
+      ]
+    },
+    {
+      "id": "cordon-corto-vs-largo-segun-tu-estilo",
+      "heading": "Cordón corto para contact poi frente a cordón largo para giros fluidos.",
+      "level": 2,
+      "paragraphs": [
+        "A medida que evolucionas desde los weaves básicos hacia el poi técnico contemporáneo, notarás que la medida estándar de axila empieza a sobrar en ciertos trucos. En disciplinas como el contact poi (donde la bola rueda por el dorso de la mano, el antebrazo y los hombros sin perder contacto) o los lanzamientos con captura por el pomo (throws), los artistas suelen recortar el cordón hasta la altura del codo o la mitad del bíceps, dejando una longitud total de entre 50 y 56 centímetros.",
+        "Un cordón más corto aumenta la velocidad angular con el mismo esfuerzo de muñeca y reduce drásticamente el riesgo de golpearte los tobillos en planos bajos o en espirales (wraps). Por el contrario, si tu enfoque es el baile escénico, las cariocas de fuego o los trazos luminosos lentos (trails) con LED, mantener una cuerda más larga (63–68 cm) genera círculos amplios y majestuosos con una cadencia más pausada y elegante."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "No cortes el exceso de cuerda el primer día. Deja 6 o 7 centímetros extra escondidos dentro del pomo o realiza un lazo provisional durante dos semanas hasta confirmar qué longitud te resulta más cómoda en tus trucos favoritos."
+      }
+    },
+    {
+      "id": "grosor-y-material-del-cordon",
+      "heading": "Grosor y material del cordón: de 6 mm a 10 mm VPC.",
+      "level": 2,
+      "paragraphs": [
+        "La longitud no actúa sola; el diámetro y el material de la cuerda transforman por completo la respuesta de la carioca. Los cordones clásicos de cuerda trenzada fina (4 a 6 mm, como el poliéster Smithy) son ligeros, flexibles y cómodos para enredos en los dedos, pero ofrecen poca rigidez en el aire si intentas lanzar el poi al estilo malabar.",
+        "En cambio, los cordones de alta densidad tipo VPC (Vinyl/Polyester Core) o paracord grueso de 8 a 10 mm añaden masa a la propia cuerda. Esa masa extra mantiene la línea recta cuando sueltas el pomo en un lanzamiento (toss) y facilita las transiciones de contact sobre el antebrazo, además de resultar mucho más agradable al tacto en espirales alrededor de la muñeca o el cuello."
+      ],
+      "bullets": [
+        "6 mm (Smithy/nylon): ideal para iniciación, cariocas ligeras y trucos de velocidad.",
+        "8–10 mm (VPC/Static): estándar actual para contact poi, throws y cabezas de 160–200 g."
+      ]
+    },
+    {
+      "id": "como-anudar-sin-deslizamiento",
+      "heading": "Cómo anudar el cordón y sellar puntas sin deslizamientos.",
+      "level": 2,
+      "paragraphs": [
+        "Un nudo flojo en mitad de un giro rápido puede convertir una pelota de 180 gramos en un proyectil. Para fijar el cordón dentro de un pomo de silicona o un eslabón giratorio (swivel), evita el nudo simple común, que tiende a deslizarse con el roce del poliéster nuevo. El nudo en ocho (figure-eight knot) abulta más, reparte la tensión de forma uniforme y queda bloqueado contra la arandela o el canal interno del pomo.",
+        "Si utilizas cuerda sintética trenzada (poliéster, polipropileno o nylon), corta el sobrante dejando unos 4 milímetros y derrite la punta con un mechero acercando la llama azul lateralmente durante dos segundos. Luego presiona la punta fundida con la base metálica del mechero (nunca con los dedos desnudos) para formar un pequeño remache plano que impida que el trenzado se deshilache."
+      ]
+    },
+    {
+      "id": "ajuste-de-lazos-frente-a-pomos",
+      "heading": "Asas de tela frente a pomos (knobs): cómo cambia la medida efectiva.",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar medidas entre practicantes, ten en cuenta el tipo de agarre. Las cariocas tradicionales con asas de cinta (finger loops) sujetan la cuerda entre el índice y el corazón, lo que añade entre 3 y 5 centímetros de recorrido efectivo respecto a un pomo de silicona (knob) agarrado en el centro de la palma.",
+        "Si vienes de asas de tela y te pasas a pomos para empezar con lanzamientos y gunslingers, tendrás que dejar el cordón ligeramente más largo —alrededor de 3 centímetros extra— para mantener exactamente el mismo radio de giro total desde el centro de la mano hasta la cabeza luminosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida estándar de cordón de poi para un adulto de 1,75 m?",
+      "answer": "Para una estatura de 1,75 metros, el largo total recomendado desde el agarre hasta el centro de la cabeza suele situarse entre 58 y 62 cm para uso polivalente. Si practicas contact poi o lanzamientos frecuentes, conviene bajar a 53–56 cm."
+    },
+    {
+      "question": "¿Qué hago si mis cariocas me golpean el suelo al girar en plano bajo?",
+      "answer": "Acorta el cordón entre 3 y 5 centímetros haciendo un nudo temporal en el extremo del agarre o deslizando el tope del pomo. También revisa tu postura: flexionar ligeramente las rodillas sin subir los codos suele provocar roces en el suelo aunque la cuerda tenga la medida correcta."
+    },
+    {
+      "question": "¿Es mejor usar eslabones giratorios (swivels) o cuerda continua?",
+      "answer": "Para orbitales, hiperloops y evitar que la cuerda se retuerza al girar sin parar en una misma dirección, los swivels ayudan mucho. Sin embargo, en contact poi moderno se prefiere cuerda continua con pomo para tener una respuesta rígida y directa al lanzar y atrapar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 82,
+  "slug": "truco-ascensor-elevator-diabolo-fijo-rodamientos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "diabolos",
+  "title": "Cómo Hacer el Ascensor (Elevator) en Diábolo Fijo y Rodamientos",
+  "metaDescription": "Por qué el ascensor clásico patina en diábolos de triple rodamiento y qué técnica exacta de nudo y tensión funciona en cada tipo de eje.",
+  "primaryKeyword": "truco ascensor diabolo",
+  "secondaryKeywords": [
+    "truco ascensor diabolo",
+    "diabolos guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre truco ascensor diabolo.",
+  "amazonBrandsModels": [
+    "Juggle Dream Cyclone Quartz V2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo",
+    "weight": "235–260 g",
+    "dimensions": "Ø 105–130 mm",
+    "material": "Copas TPE + Eje acero / Triple rodamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un diábolo de eje fijo, el ascensor funciona enrollando la cuerda una vuelta en el sentido que bloquea el giro y manteniendo tensión vertical firme para que la fricción haga trepar el carrete. En un diábolo de rodamientos (unidireccional), el nudo clásico patina en el sentido de giro libre, por lo que debes dar la vuelta en dirección opuesta para engranar el embrague interno y lograr que ascienda.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas al ejecutar el truco del Ascensor (Elevator) según el tipo de eje.",
+    "headers": [
+      "Tipo de eje",
+      "Dirección del lazo (diestros)",
+      "Factor clave de subida",
+      "Error más habitual"
+    ],
+    "rows": [
+      [
+        "Eje fijo clásico",
+        "Vuelta hacia dentro (sentido horario)",
+        "Fricción pura + tensión constante",
+        "Dejar la cuerda floja al elevar el palo"
+      ],
+      [
+        "Triple rodamiento (1-way)",
+        "Vuelta invertida (sentido antihorario)",
+        "Engranar el bloqueo del rodamiento",
+        "Enrollar en el sentido libre y ver que cae"
+      ],
+      [
+        "Cinco rodamientos",
+        "Vuelta invertida + doble lazada opcional",
+        "Velocidad inicial muy alta",
+        "Exceso de tensión que frena de golpe"
+      ],
+      [
+        "Eje ancho teflón (fijo)",
+        "Vuelta estándar simple",
+        "Alineación vertical exacta de manos",
+        "Rozamiento lateral contra las copas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juggle Dream Cyclone Quartz V2",
+      "badge": "Modelo Versátil",
+      "bestFor": "Quienes practican trucos de cuerda larga como Ascensor, Grind y Nudos mágicos",
+      "weightSpec": "240 g",
+      "sizeSpec": "Ø 105 mm · Ancho 122 mm",
+      "materialSpec": "Copas TPU translúcidas + triple rodamiento",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "28–36 € / USD",
+      "keySpecs": [
+        "Eje ancho de triple rodamiento con giro libre de larga duración",
+        "Copas semitransparentes de TPU altamente resistentes a impactos",
+        "Baquetas de aluminio con empuñadura de espuma incluidas",
+        "Compatible con kits LED para espectáculos nocturnos"
+      ],
+      "pros": [
+        "Mantiene la velocidad hasta 15 veces más que un eje fijo, dando tiempo extra para el ascensor",
+        "Eje ancho muy cómodo para colocar varias vueltas sin pellizcar la cuerda",
+        "Excelente relación calidad-precio dentro de los diábolos con rodamiento"
+      ],
+      "cons": [
+        "Requiere invertir el sentido de la lazada respecto a los tutoriales clásicos de eje fijo",
+        "Si entra arena fina en el rodamiento pierde suavidad hasta limpiarlo"
+      ],
+      "analysis": "El Juggle Dream Cyclone Quartz V2 es uno de los diábolos más populares en Amazon porque combina unas copas indestructibles de TPU con un sistema de triple rodamiento unidireccional muy fiable. Para aprender el ascensor invertido, su eje ancho ofrece un margen de error generoso al pasar la baqueta por debajo para crear la vuelta. Gracias a la enorme conservación de inercia que aporta el rodamiento, puedes acelerar el diábolo suavemente, ejecutar el nudo con calma y disfrutar de una subida limpia hasta la baqueta superior sin que el carrete pierda estabilidad antes de llegar arriba.",
+      "queryES": "Juggle Dream Cyclone Quartz V2",
+      "queryUS": "Juggle Dream Cyclone Quartz V2 diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-ascensor-en-el-diabolo",
+      "heading": "Por qué trepa el diábolo: fricción, tensión y sentido de giro.",
+      "level": 2,
+      "paragraphs": [
+        "El ascensor (o Elevator) es uno de los primeros trucos visualmente mágicos que aprende cualquier diabolista: el carrete parece desafiar la gravedad subiendo por una cuerda completamente vertical hacia la mano superior. Sin embargo, no hay nada de magia y sí mucha mecánica elemental. Al dar una vuelta completa alrededor del eje y tensar ambos extremos de la cuerda en línea vertical, el rozamiento entre el hilo y el carrete transforma la energía rotacional del diábolo en tracción ascendente.",
+        "Para que esa tracción venza al peso del diábolo (entre 230 y 260 gramos), la cuerda debe entrar en contacto con el eje formando un abrazo cerrado. Si la cuerda queda floja, el eje simplemente resbala dentro del bucle; si la tensas demasiado de golpe, bloqueas por completo la rotación y el diábolo se detiene a mitad de camino."
+      ],
+      "bullets": [
+        "Velocidad previa: acelera el diábolo al máximo antes de iniciar la subida.",
+        "Cuerda limpia: una cuerda de nailon trenzado muy gastada o deshilachada pierde agarre.",
+        "Verticalidad: ambas baquetas deben quedar alineadas sobre el mismo eje vertical."
+      ]
+    },
+    {
+      "id": "tecnica-en-diabolo-de-eje-fijo",
+      "heading": "Cómo hacer el ascensor clásico en diábolo de eje fijo.",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un diábolo tradicional de eje fijo (sin rodamientos, como un Henrys Circus o un Jazz), el eje gira solidario con las copas en todo momento. Para un diestro que acelera dando golpes con la mano derecha (el diábolo gira en sentido antihorario visto desde frente), el nudo básico del ascensor se realiza pasando la baqueta izquierda por debajo y hacia el cuerpo o envolviendo el eje en sentido horario.",
+        "Una vez formada esa única vuelta alrededor del eje, levanta la baqueta derecha bien alta por encima de tu cabeza mientras bajas ligeramente la baqueta izquierda hacia la cadera o la mantienes firme abajo. Al estirar la cuerda en vertical, el eje muerde la vuelta de hilo y el diábolo comienza a escalar con rapidez hacia tu mano derecha. Justo antes de que choque contra la punta de la baqueta, relaja la tensión bajando un par de centímetros la mano superior y deja que deshaga la vuelta con un giro suave."
+      ],
+      "callout": {
+        "label": "Regla de oro en eje fijo",
+        "text": "Si al tensar el diábolo baja en lugar de subir, significa que has dado la vuelta en el sentido contrario al giro del carrete. Prueba a pasar la baqueta por el lado opuesto y verás cómo trepa de inmediato."
+      }
+    },
+    {
+      "id": "por-que-patina-en-diabolos-de-rodamientos",
+      "heading": "Por qué patina en rodamientos y cómo adaptarlo paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados compran un diábolo de triple rodamiento como el Cyclone Quartz o un Sundia Shining, siguen un tutorial antiguo de YouTube para hacer el ascensor y descubren desconcertados que el diábolo se queda girando en el fondo de la cuerda sin moverse ni un centímetro. La razón está en el embrague unidireccional (one-way bearing) del eje.",
+        "Un diábolo de rodamientos está diseñado para girar libremente sin fricción en una sola dirección: aquella en la que tú lo aceleras. Cuando haces la lazada estándar del eje fijo, la cuerda abraza el rodamiento justo en su sentido de giro libre, por lo que el cilindro interior patina alegremente sin transmitir fuerza alguna a las copas. Para que el ascensor funcione en un diábolo de rodamientos, debes invertir el sentido de la vuelta para obligar al rodamiento a bloquearse."
+      ],
+      "bullets": [
+        "Diestros en rodamientos: pasa la baqueta izquierda por detrás y envuelve el eje en sentido contrario al habitual (antihorario).",
+        "Al tensar la cuerda en vertical, escucharás un leve clic mecánico cuando el rodamiento engrana.",
+        "En cuanto bloquea, el carrete sube con tanta rapidez que conviene dosificar la tensión para no golpear la mano."
+      ]
+    },
+    {
+      "id": "control-de-la-bajada-y-salida-limpia",
+      "heading": "Salida limpia arriba y variante del ascensor descendente.",
+      "level": 2,
+      "paragraphs": [
+        "Tan importante como subir el diábolo es saber frenarlo arriba con elegancia. Si mantienes la cuerda tensa hasta el final, el eje chocará contra la punta de la baqueta superior y perderá todo el giro. El truco está en soltar ligeramente la tensión de la mano inferior cuando el diábolo esté a un palmo de la mano alta, permitiendo que se quede suspendido o que ruede fuera del bucle.",
+        "Para enlazarlo con otros trucos, puedes realizar una pequeña sacudida lateral con la baqueta superior (como un látigo suave) para deshacer la vuelta en el aire y recoger el diábolo en la cuerda abierta. Si quieres impresionar al público, prueba también el ascensor invertido: en lugar de subirlo, deja que baje suavemente controlando la fricción con los dedos mientras la mano superior permanece quieta."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-soluciones-rapidas",
+      "heading": "Errores comunes que frenan el diábolo y cómo corregirlos.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en principiantes es inclinar el plano del diábolo hacia delante o hacia atrás durante la subida. Si las baquetas no están alineadas exactamente en el mismo plano vertical que las copas, la cuerda rozará contra la goma interior de la copa derecha o izquierda, frenando el carrete en seco y provocando un enredo.",
+        "Otro problema habitual ocurre al dar dos vueltas sin querer alrededor del eje. Aunque a veces se usa la doble lazada cuando la cuerda está muy resbaladiza, en diábolos de rodamientos dos vueltas suelen generar demasiada fricción y hacen que el carrete dé tirones bruscos. Quédate con una sola vuelta limpia y ajusta la tensión separando las manos con suavidad."
+      ],
+      "callout": {
+        "label": "Truco de mantenimiento de cuerda",
+        "text": "Si tu cuerda nueva de poliéster es tan lisa que patina incluso con el sentido correcto, frótala suavemente con un poco de tiza o polvo de magnesio, o simplemente úsala un par de días hasta que pierda el brillo de fábrica."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el truco del ascensor en cualquier diábolo con rodamientos?",
+      "answer": "Sí, se puede hacer en prácticamente cualquier diábolo de uno, tres o cinco rodamientos, siempre y cuando sea un rodamiento unidireccional (el 99% de los modelos modernos). Solo tienes que dar la vuelta en el sentido inverso al eje fijo para que el bloqueo interno agarre la cuerda."
+    },
+    {
+      "question": "¿Por qué mi diábolo se queda atascado a mitad de cuerda y deja de girar?",
+      "answer": "Suele ocurrir por dos motivos: o bien estás aplicando demasiada tensión vertical de golpe (aplastando la rotación contra el eje), o bien has dado dos vueltas en lugar de una y la cuerda se ha montado sobre sí misma creando un nudo real."
+    },
+    {
+      "question": "¿Qué longitud de cuerda es mejor para aprender el ascensor?",
+      "answer": "Una cuerda estándar ajustada desde el suelo hasta la altura del hombro o la axila es ideal. Si la cuerda es demasiado larga, tendrás que estirar el brazo superior muy arriba para lograr tensión; si es demasiado corta, el recorrido del ascensor será muy breve."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

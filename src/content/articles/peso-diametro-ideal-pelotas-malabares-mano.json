@@ -1,0 +1,202 @@
+{
+  "id": 35,
+  "slug": "peso-diametro-ideal-pelotas-malabares-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-de-malabares",
+  "title": "Qué Peso y Diámetro de Pelota de Malabares Elegir según tu Mano",
+  "metaDescription": "Tabla exacta de milímetros (60 a 78 mm) y gramos (90 a 140 g) según el tamaño de tu palma y si practicas 3, 4 o 5 pelotas en interior o exterior.",
+  "primaryKeyword": "peso y tamano ideal pelotas malabares",
+  "secondaryKeywords": [
+    "peso y tamano ideal pelotas malabares",
+    "pelotas de malabares guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre peso y tamano ideal pelotas malabares.",
+  "amazonBrandsModels": [
+    "Play MMX 67mm"
+  ],
+  "propSpecBadge": {
+    "discipline": "Pelotas de malabares",
+    "weight": "90–145 g según nivel",
+    "dimensions": "60–78 mm de diámetro",
+    "material": "PVC blando, vinilo o silicona"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para la mayoría de adultos que practican con 3 o 4 pelotas, el punto óptimo está entre 65 y 67 mm de diámetro y 115 a 130 gramos de peso. Si tienes manos pequeñas o entrenas patrones de 5 a 7 pelotas, conviene bajar a 60–64 mm y 90–110 gramos para sujetar dos o tres bolas cómodamente antes del arranque sin forzar los dedos.",
+  "comparisonTable": {
+    "caption": "Guía rápida de milímetros y gramos según tamaño de mano y número de pelotas.",
+    "headers": [
+      "Perfil / Mano",
+      "Diámetro recomendado",
+      "Peso por pelota",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Infantil / Mano pequeña (< 17 cm)",
+        "60–62 mm",
+        "85–105 g",
+        "Iniciación y 3 pelotas sin fatiga"
+      ],
+      [
+        "Estándar adulto (17–19,5 cm)",
+        "65–67 mm",
+        "115–130 g",
+        "3 y 4 pelotas, trucos técnicos"
+      ],
+      [
+        "Números (5 a 7 pelotas)",
+        "62–65 mm",
+        "95–115 g",
+        "Sujeción múltiple al lanzar rápido"
+      ],
+      [
+        "Mano grande (> 19,5 cm) / Escenario",
+        "70–75 mm",
+        "130–145 g",
+        "Alta visibilidad y estabilidad al viento"
+      ],
+      [
+        "Contact / Mixto escenario",
+        "75–78 mm",
+        "140–160 g",
+        "Body rolls, balance y lanzamientos bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Play MMX 67mm",
+      "badge": "Referencia híbrida más versátil",
+      "bestFor": "Malabaristas que buscan el estándar exacto de 67 mm sin rebote",
+      "weightSpec": "135 g c/u",
+      "sizeSpec": "67 mm · cubierta sin costuras",
+      "materialSpec": "PVC rotomoldeado blando + relleno de mijo",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "30–38 € / USD (set de 3)",
+      "keySpecs": [
+        "67 mm de diámetro exacto",
+        "135 gramos de inercia constante",
+        "Carcasa lavable sin costuras externas",
+        "Comportamiento dead-drop al caer"
+      ],
+      "pros": [
+        "Mantiene su forma esférica perfecta incluso tras miles de caídas",
+        "Peso de 135 g ideal para controlar lanzamientos con brisa ligera",
+        "Fácil de limpiar con agua tras entrenar en parques o suelos sucios"
+      ],
+      "cons": [
+        "Más rígida al tacto que una beanbag clásica de paneles cosidos",
+        "Algo pesada si quieres entrenar sesiones largas de 5 pelotas seguidas"
+      ],
+      "analysis": "La Play MMX de 67 mm combina la esfericidad visual de una pelota de escenario con el relleno de mijo de una beanbag tradicional. Sus 135 gramos ofrecen una respuesta inmediata en la palma y evitan que la bola ruede metros cuando cae al suelo, convirtiéndola en la referencia más equilibrada para quienes buscan una medida universal duradera.",
+      "queryES": "Play MMX 67mm pelotas malabares",
+      "queryUS": "Play MMX 67mm juggling balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-tu-mano-para-acertar-con-los-milimetros",
+      "heading": "Cómo medir tu mano para acertar con el diámetro exacto.",
+      "level": 2,
+      "paragraphs": [
+        "Elegir a ciegas suele acabar en pelotas demasiado grandes que se escapan al intentar sujetar dos en la misma mano, o bolas tan diminutas que desaparecen entre los dedos. Para obtener tu referencia real, mide con una regla la distancia desde el pliegue de la muñeca hasta la punta del dedo corazón con la palma abierta.",
+        "Si tu mano mide menos de 17 centímetros, busca diámetros de 60 a 63 milímetros. Entre 17 y 19,5 centímetros entras de lleno en el estándar universal de 65 a 67 milímetros. Quienes superan los 19,5 centímetros o buscan máxima visibilidad frente a un público aprovechan mejor modelos de 70 a 75 milímetros."
+      ],
+      "bullets": [
+        "Prueba de los dos ejes: debes poder sostener dos pelotas cómodamente en una palma sin que los dedos queden tensos.",
+        "Margen para números: si planeas saltar a 5 pelotas en el corto plazo, resta 2 o 3 mm a tu talla estándar.",
+        "Grosor de pared: una beanbag blanda se comprime ligeramente en la mano; una de PVC rígido exige mayor apertura."
+      ]
+    },
+    {
+      "id": "relacion-entre-peso-en-gramos-y-fatiga-en-muneca",
+      "heading": "Relación entre el peso en gramos, la gravedad y la fatiga.",
+      "level": 2,
+      "paragraphs": [
+        "El peso determina cuánta información recibe tu sistema nervioso en cada recepción. Una pelota por debajo de los 90 gramos resulta tan liviana que apenas genera presión en la palma, lo que dificulta calcular la fuerza del lanzamiento siguiente y la vuelve vulnerable a cualquier racha de aire en exteriores.",
+        "En el extremo opuesto, superar los 140 gramos ofrece una sensación muy sólida para trucos de tres pelotas o lanzamientos altos en calle, pero fatiga los tendones extensores del antebrazo cuando entrenas cinco pelotas durante más de quince minutos. El rango de 110 a 130 gramos equilibra precisión táctil y resistencia muscular."
+      ],
+      "callout": {
+        "label": "Dato biomecánico",
+        "text": "Pasar de pelotas de 135 g a otras de 110 g reduce un 18 % la carga acumulada en la muñeca durante una sesión de 500 lanzamientos de 5 pelotas."
+      }
+    },
+    {
+      "id": "diferencias-entre-3-4-y-5-pelotas",
+      "heading": "Por qué cambia la talla ideal al pasar de 3 a 5 pelotas.",
+      "level": 2,
+      "paragraphs": [
+        "En una cascada de tres pelotas solo arrancas con dos bolas en la mano dominante y casi nunca acumulas más de una en la palma durante el patrón continuo. Eso te permite usar diámetros generosos de 67 a 75 mm que lucen mucho visualmente y perdonan errores de agarre.",
+        "Al entrenar cuatro pelotas (fuente) y especialmente cinco pelotas, la mano dominante debe sujetar tres bolas al mismo tiempo en el lanzamiento inicial y lanzar a mayor altura y velocidad. Un diámetro de 62 a 65 mm con un peso contenido de 95 a 115 gramos facilita que las tres esferas encajen en triángulo dentro de la palma sin resbalar."
+      ],
+      "bullets": [
+        "3 pelotas técnicas (Mills Mess, Burke's Barrage): 65–67 mm, 120–130 g.",
+        "4 pelotas (fuente síncrona/asíncrona): 64–67 mm, 110–125 g.",
+        "5 a 7 pelotas (cascada alta): 62–65 mm, 95–115 g."
+      ]
+    },
+    {
+      "id": "materiales-y-rellenos-que-alteran-el-tamano-real",
+      "heading": "Cómo influyen el material y el relleno en la sensación en mano.",
+      "level": 2,
+      "paragraphs": [
+        "Dos pelotas con idénticos 67 mm en ficha técnica pueden sentirse muy distintas según su construcción. Las beanbags de cuero sintético o vinilo rellenas de mijo se deforman ligeramente al atraparlas, adaptándose a la curvatura de los dedos y reduciendo la sensación de volumen.",
+        "Por el contrario, las pelotas rusas (carcasa plástica semirrígida rellena parcialmente de arena o sal) y las de silicona o PVC duro conservan su diámetro exacto en todo momento. Si compras pelotas rusas de 70 mm, las notarás sensiblemente más grandes en la mano que una beanbag de 70 mm bien domada."
+      ],
+      "callout": {
+        "label": "Consejo para exterior",
+        "text": "Si entrenas en parques con viento suave, prioriza pelotas de 125–135 g o rusas rellenas de arena fina cuyo centro de gravedad bajo estabiliza la caída."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-comprar-primer-set",
+      "heading": "Errores habituales al comprar tu primer juego de pelotas.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común consiste en comprar pelotas de tenis rellenas de monedas o bolas promocionales de espuma ligera de menos de 60 gramos. Al rebotar con fuerza entre sí cuando chocan y desviarse con la mínima brisa, frenan el aprendizaje durante semanas y generan malos hábitos de persecución.",
+        "El segundo error es empezar con pelotas de escenario acrílicas o de PVC de 78 mm pensando que se ven mejor. Aunque son espectaculares bajo focos, resultan incómodas para manos medias en sesiones largas y ruedan metros cada vez que caen en casa. Empieza con 65–67 mm rellenas de mijo y da el salto a tamaños especiales cuando domines la cascada."
+      ],
+      "bullets": [
+        "Evita pesos inferiores a 85 g si tienes más de 12 años.",
+        "Comprueba que los tres ejemplares del set pesen dentro de un margen de ±3 gramos entre sí.",
+        "Si sudas mucho de manos, huye del vinilo muy brillante y busca acabado mate o tela."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso estándar de una pelota de malabares profesional?",
+      "answer": "El estándar más extendido entre malabaristas adultos se sitúa entre 120 y 130 gramos para 3 y 4 pelotas, bajando a 100–115 gramos cuando se entrenan patrones de 5 o más pelotas para evitar sobrecargas en muñeca y antebrazo."
+    },
+    {
+      "question": "¿Qué diámetro es mejor para un niño de 8 a 12 años?",
+      "answer": "Para manos infantiles lo ideal es elegir pelotas de 60 a 62 milímetros y entre 85 y 105 gramos. Ese tamaño permite sujetar dos bolas en una mano sin abrir los dedos al límite y mantiene lanzamientos suaves."
+    },
+    {
+      "question": "¿Se nota mucha diferencia entre 65 mm y 67 mm?",
+      "answer": "En 3 pelotas la diferencia es sutil, pero al sujetar tres bolas juntas para arrancar un patrón de 5 pelotas esos 2 milímetros extra por esfera suman 6 milímetros de triángulo en la palma, marcando la diferencia entre un agarre firme o inestable."
+    },
+    {
+      "question": "¿Las pelotas pesadas ayudan a lanzar más recto?",
+      "answer": "Hasta cierto punto sí: entre 115 y 135 gramos la pelota transmite una referencia clara de trayectoria y resiste mejor el aire en exteriores. Sin embargo, por encima de 150 gramos el exceso de peso cansa rápido y empeora la precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-calidad-precio",
+    "mejores-pelotas-malabares-profesionales-escenario",
+    "zeekio-taylor-tries-pelotas-malabares",
+    "higgins-brothers-pro-130g-pelotas-malabares"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 84,
+  "slug": "lanzamientos-doble-giro-y-flats-clavas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "clavas-y-mazas",
+  "title": "Dobles Giros (Double Spins) y Flats sin Rotación con Clavas",
+  "metaDescription": "Aprende a modular la velocidad angular de la maza para clavar lanzamientos altos de doble rotación y lanzamientos planos estilo escénico.",
+  "primaryKeyword": "doble giro y flats con clavas",
+  "secondaryKeywords": [
+    "doble giro y flats con clavas",
+    "clavas y mazas guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre doble giro y flats con clavas.",
+  "amazonBrandsModels": [
+    "Henrys Pirouette"
+  ],
+  "propSpecBadge": {
+    "discipline": "Clavas de Malabares",
+    "weight": "215–225 g c/u",
+    "dimensions": "520 mm · Mango envuelto",
+    "material": "Alma fresno / fibra de vidrio + PE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar lanzamientos de doble giro (720°) con clavas, mantén el mismo ritmo de muñeca que en un giro simple pero lanza el brazo más alto dando tiempo extra de vuelo, o aplica un golpe seco de dedos cerca del punto de equilibrio. Para lanzar flats (0° de rotación), sujeta la clava cerca de su centro de gravedad en la unión del mango y empuja de forma vertical con el antebrazo bloqueando la muñeca.",
+  "comparisonTable": {
+    "caption": "Relación entre punto de agarre, altura de lanzamiento y rotación en clavas de 520 mm.",
+    "headers": [
+      "Tipo de lanzamiento",
+      "Rotación total",
+      "Punto de agarre ideal",
+      "Acción principal de muñeca"
+    ],
+    "rows": [
+      [
+        "Single (Giro simple)",
+        "360° (1 vuelta)",
+        "Mitad inferior del mango",
+        "Extensión suave y natural"
+      ],
+      [
+        "Double Spin (Doble giro)",
+        "720° (2 vueltas)",
+        "Tercio inferior del mango",
+        "Impulso alto + látigo controlado de dedos"
+      ],
+      [
+        "Triple Spin (Triple giro)",
+        "1080° (3 vueltas)",
+        "Cerca de la contera",
+        "Lanzamiento muy alto + muñeca rápida"
+      ],
+      [
+        "Flat (Sin giro)",
+        "0° (vertical)",
+        "Cuello / centro de gravedad",
+        "Muñeca rígida, empuje paralelo al cuerpo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Pirouette",
+      "badge": "Estándar Escénico",
+      "bestFor": "Malabaristas que buscan precisión milimétrica en dobles giros, triples y flats",
+      "weightSpec": "218 g c/u",
+      "sizeSpec": "520 mm · Cuerpo estrecho",
+      "materialSpec": "Alma madera de fresno + cuerpo PE",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "95–125 € / USD (set de 3)",
+      "keySpecs": [
+        "Centro de gravedad muy definido para detectar al instante el punto de equilibrio en flats",
+        "Eje de madera de fresno sin vibración parásita en giros rápidos",
+        "Mango envuelto plateado de agarre cómodo en múltiples posiciones",
+        "Peso contenido de 218 g que protege las muñecas en sesiones de técnica"
+      ],
+      "pros": [
+        "Transición sumamente predecible entre giro simple, doble y triple",
+        "Cuello estilizado ideal para sujetar la clava por el centro en lanzamientos planos",
+        "Equilibrio homogéneo en cada unidad del set"
+      ],
+      "cons": [
+        "El alma de madera es más vulnerable a roturas que una fibra de vidrio en cemento duro",
+        "Precio elevado frente a clavas de iniciación de una pieza"
+      ],
+      "analysis": "Dominar la modulación de giros exige una herramienta que responda siempre igual ante pequeños cambios de palanca. La Henrys Pirouette destaca precisamente por su centro de gravedad nítido y la ausencia de flexión del eje. Cuando pasas de un lanzamiento simple a un doble o a un flat, la sensación entre el mango y el cuello es tan limpia que tus dedos encuentran el punto de equilibrio sin mirar, permitiéndote variar alturas y velocidades angulares con total consistencia.",
+      "queryES": "Henrys Pirouette clavas malabares",
+      "queryUS": "Henrys Pirouette juggling clubs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "separar-altura-de-velocidad-angular",
+      "heading": "El principio fundamental: separar la altura de la velocidad de giro.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un malabarista domina la cascada básica de tres clavas en giro simple (single spin) e intenta lanzar su primer doble giro, comete casi siempre el mismo error: lanza la maza a la misma altura de siempre pero gira la muñeca el doble de rápido, o bien lanza altísimo sin cambiar la palanca y obtiene un giro y medio descontrolado. Para controlar las rotaciones como un profesional, hay que entender que la altura del lanzamiento y la velocidad angular son dos variables independientes.",
+        "La altura determina el tiempo que la clava permanece en el aire; la posición de tu mano en el mango y el gesto de los dedos determinan cuántas vueltas dará en ese tiempo. Si quieres añadir un giro completo sin perder el ritmo de la cascada, necesitas aumentar proporcionalmente el tiempo de vuelo elevando el arco del lanzamiento."
+      ],
+      "bullets": [
+        "Empieza practicando con una sola clava antes de meter las tres en cascada.",
+        "Marca un objetivo visual arriba (por ejemplo, el marco superior de una puerta) para mantener alturas constantes.",
+        "Evita inclinar el torso hacia atrás cuando lances alto; mantén los hombros relajados."
+      ]
+    },
+    {
+      "id": "tecnica-del-doble-giro-double-spin",
+      "heading": "Cómo clavar el doble giro (720°) sin forzar la muñeca.",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos formas de ejecutar un doble giro limpio en una cascada de tres clavas: el doble alto y el doble rápido (o snap). El método más saludable y estético para empezar es el doble alto. Consiste en mantener exactamente la misma velocidad de giro suave que usas en un single, pero impulsando la clava unos 50 o 60 centímetros más arriba desde el codo y el hombro. Al darle el doble de tiempo de vuelo, la maza completa dos vueltas exactas y cae suavemente en tu mano.",
+        "Una vez que dominas el doble alto, puedes trabajar el doble rápido deslizando ligeramente tu agarre hacia la contera (el extremo inferior del mango). Al aumentar la distancia entre tu mano y el centro de gravedad de la clava, generas un brazo de palanca mayor: con un golpe seco de los dedos al soltar, la maza acelera su rotación sin necesidad de subir tanto hacia el techo."
+      ],
+      "callout": {
+        "label": "Ejercicio de progresión 1-2-1",
+        "text": "En cascada continua de tres clavas en giro simple, convierte solo un lanzamiento de tu mano derecha en doble giro, vuelve a simples durante cuatro toques y repite con la izquierda. Esto te da el tiempo perfecto para leer la caída sin atropellar el ritmo."
+      }
+    },
+    {
+      "id": "biomecanica-del-flat-sin-rotacion",
+      "heading": "Lanzamientos planos o Flats (0°): el arte de anular la rotación.",
+      "level": 2,
+      "paragraphs": [
+        "El lanzamiento flat —donde la clava sube y baja completamente vertical sin dar una sola vuelta, como si flotara— es uno de los recursos más elegantes del malabarismo escénico. Para conseguir que una maza no gire en el aire, la fuerza de tu lanzamiento debe pasar exactamente por su centro de gravedad. Si la sujetas por el mango y lanzas hacia arriba, el peso del cuerpo provocará un momento de giro inevitable.",
+        "Por ello, el secreto del flat empieza antes de lanzar: debes atrapar o deslizar la clava ligeramente más arriba, cerca de la transición entre la cinta del mango y el cuello de la botella (su punto de equilibrio real). Desde ahí, bloquea la muñeca por completo y realiza un movimiento vertical ascendente con el antebrazo, soltando los dedos de forma simultánea para no imprimir ningún roce lateral."
+      ],
+      "bullets": [
+        "Encuentra el centro de gravedad apoyando la clava horizontalmente sobre un dedo.",
+        "Sujeta la maza en ese punto exacto o un centímetro por debajo para compensar.",
+        "Acompaña el lanzamiento hacia arriba como si empujaras un vaso de agua sin derramarlo."
+      ]
+    },
+    {
+      "id": "flats-en-cascada-y-laziness-style",
+      "heading": "Cómo integrar flats y dobles en una rutina fluida.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que clavas diez flats seguidos con una sola clava en cada mano, el siguiente reto es introducirlos dentro de una cascada de tres mazas. Como un flat suele ser un lanzamiento relativamente bajo y compacto (similar en altura a un single), encaja de maravilla cuando quieres bajar el ritmo visual de una secuencia frenética.",
+        "También puedes practicar el flat cruzado: en lugar de lanzarlo en vertical pura frente al mismo hombro, empuja ligeramente en diagonal hacia la mano contraria manteniendo los dedos alineados con el plano del lanzamiento. Alternar tres dobles giros altos seguidos de tres flats bajos crea un contraste rítmico espectacular que el público percibe al instante."
+      ]
+    },
+    {
+      "id": "cuidado-de-munecas-y-errores-habituales",
+      "heading": "Errores típicos de rotación y prevención de sobrecargas.",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al aprender flats es abrir los dedos de forma desigual: si el pulgar suelta una milésima de segundo después que el índice, la clava empezará a cabecear ligeramente hacia delante o hacia un lado. En los dobles giros, el fallo clásico es lanzar demasiado hacia delante, obligándote a estirar los brazos o caminar tras las mazas.",
+        "Presta atención también a la salud de tus tendones. Repetir cincuenta dobles o triples giros seguidos usando únicamente un latigazo brusco de muñeca puede sobrecargar el antebrazo. Usa todo el recorrido natural del brazo desde abajo hacia arriba para generar la elevación y reserva el toque de dedos solo para rematar la rotación."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si notas tensión en el antebrazo, alterna tus series de dobles giros con cinco minutos de lanzamientos altos suaves en cascada abierta; relajarás la muñeca sin dejar de entrenar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor aprender primero el doble giro o el lanzamiento flat?",
+      "answer": "Lo más natural es aprender primero el doble giro en cascada de tres clavas, ya que mantiene la misma mecánica de agarre por el mango que el giro simple. El flat requiere cambiar el punto de sujeción hacia el cuello de la clava y controlar un gesto de muñeca bloqueada diferente."
+    },
+    {
+      "question": "¿Por qué mis flats se inclinan hacia los lados en el aire?",
+      "answer": "Ocurre cuando tus dedos no sueltan la clava al mismo tiempo o cuando el impulso del antebrazo describe un arco en lugar de subir recto. Practica frente a un espejo o junto a una línea vertical (como el marco de una puerta) para asegurarte de que la maza sube paralela."
+    },
+    {
+      "question": "¿Influye el peso de la clava para hacer dobles giros y flats?",
+      "answer": "Sí, bastante. Una clava de peso medio-ligero entre 210 y 225 gramos permite modular la velocidad de giro sin fatigar la muñeca y ofrece suficiente inercia para que un flat mantenga su verticalidad incluso con algo de brisa en exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-clavas-de-malabares-amazon",
+    "mejores-kits-de-malabares-completos-amazon",
+    "henrys-pirouette-clavas-malabares",
+    "play-px3-sirius-clavas-malabares"
+  ]
+}

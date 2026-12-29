@@ -1,0 +1,283 @@
+{
+  "id": 225,
+  "slug": "marca-ultrapoi-flow-arts-led-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "UltraPoi: Comparativa de OrbPoi, HelixPoi y Accesorios LED",
+  "metaDescription": "Guía completa de la marca UltraPoi en Amazon para artistas de flow arts: diferencias entre OrbPoi de contacto y HelixPoi, baterías y pomos LED.",
+  "primaryKeyword": "ultrapoi marca cariocas led",
+  "secondaryKeywords": [
+    "ultrapoi orbpoi helixpoi",
+    "poi led recargables usb",
+    "ultrapoi opiniones"
+  ],
+  "searchIntentSummary": "Análisis comercial de marca y gamas reales en Amazon: ultrapoi marca cariocas led.",
+  "amazonBrandsModels": [
+    "UltraPoi OrbPoi",
+    "UltraPoi HelixPoi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi LED y Flow Arts",
+    "weight": "145–195 g por cabeza",
+    "dimensions": "Esferas 90–100 mm / Tubos",
+    "material": "Silicona blanda + policarbonato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "11 min de lectura",
+  "wordCount": 2235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "UltraPoi destaca en Amazon como una de las marcas estadounidenses más fiables para iniciarse y evolucionar en poi LED sin saltar a presupuestos de gama profesional sincronizada. Su catálogo gira en torno al OrbPoi Pro de contacto (esfera de silicona de 95 mm con módulo UltraLight recargable por USB) y al HelixPoi clásico, además de pomos luminosos UltraKnob y cuerdas intercambiables de poliéster trenzado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama UltraPoi disponible en Amazon.",
+    "headers": [
+      "Modelo UltraPoi",
+      "Formato y diámetro",
+      "Peso por cabeza",
+      "Batería y carga"
+    ],
+    "rows": [
+      [
+        "UltraPoi OrbPoi Pro",
+        "Esfera contacto 95 mm",
+        "195 g aprox.",
+        "Li-Ion USB-C / Micro-USB (8–12 h)"
+      ],
+      [
+        "UltraPoi HelixPoi",
+        "Cápsula 85 x 35 mm",
+        "115 g aprox.",
+        "Li-Ion recargable USB (10–14 h)"
+      ],
+      [
+        "UltraPoi OrbPoi Lite",
+        "Esfera blanda 90 mm",
+        "155 g aprox.",
+        "Li-Ion integrada en núcleo"
+      ],
+      [
+        "UltraKnob Pro (Pomo)",
+        "Pomo 38 mm ergonómico",
+        "32 g cada pomo",
+        "Recargable USB independiente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UltraPoi OrbPoi Pro",
+      "badge": "Estrella de Contacto LED",
+      "bestFor": "Artistas de poi de contacto, lanzamientos y giros sobre el cuerpo",
+      "weightSpec": "195 g cada esfera",
+      "sizeSpec": "95 mm diámetro · cuerda 60 cm ajustable",
+      "materialSpec": "Silicona translúcida blanda + núcleo UltraLight",
+      "levelSpec": "Intermedio a Avanzado",
+      "priceRange": "75–95 € / USD",
+      "keySpecs": [
+        "30+ modos de color y estroboscópicos personalizables",
+        "Carcasa de silicona de 4 mm de grosor que amortigua impactos",
+        "Núcleo LED extraíble con carga USB sin desmontar la cuerda",
+        "Incluye pomos UltraKnob Pro iluminados de serie"
+      ],
+      "pros": [
+        "Inercia ideal para contact rolls sobre antebrazos y espalda",
+        "Silicona con agarre natural que no resbala en giros rápidos",
+        "Pomos LED equilibrados que permiten lanzamientos tipo toss"
+      ],
+      "cons": [
+        "Peso exigente para sesiones largas de principiantes puros",
+        "Sin sincronización inalámbrica entre ambos poi como gamas de 300 €"
+      ],
+      "analysis": "El UltraPoi OrbPoi Pro es el producto que consolidó a la marca entre practicantes de flow arts que buscan poi de contacto luminosos sin gastar lo que cuesta un sistema de espectáculo programable. Sus 95 mm de diámetro y sus casi 195 gramos por cabeza generan la masa necesaria para que la bola ruede con estabilidad por los codos, los hombros o la nuca en figuras de aislamiento y fishtails. La silicona exterior tiene una dureza media-blanda que absorbe golpes contra el asfalto o las rodillas sin transmitir vibraciones molestas, y su acabado mate difunde la luz del LED de forma uniforme por toda la esfera. Al integrar los pomos UltraKnob en la mayoría de kits Pro vendidos en Amazon, el artista gana contrapeso real para soltar las cuerdas en lanzamientos aéreos y recuperaciones limpias. Frente a las bolas genéricas con pilas de botón, la autonomía recargable y la constancia de brillo marcan una diferencia abismal en ensayos nocturnos.",
+      "queryES": "UltraPoi OrbPoi Pro cariocas led",
+      "queryUS": "UltraPoi OrbPoi Pro LED contact poi"
+    },
+    {
+      "name": "UltraPoi HelixPoi",
+      "badge": "Mejor para Velocidad",
+      "bestFor": "Principiantes y giradores técnicos de weaves, flowers y hyperloops",
+      "weightSpec": "115 g cada unidad",
+      "sizeSpec": "Cápsula cilíndrica 85 mm · carcasa silicona",
+      "materialSpec": "Funda de silicona flexible + eslabón giratorio",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Diseño ligero y aerodinámico de baja resistencia al aire",
+        "Eslabón giratorio (swivel) integrado para evitar torsión de cuerda",
+        "Mismo chip UltraLight con memoria del último modo usado",
+        "Apto para interiores gracias a su impacto suave"
+      ],
+      "pros": [
+        "Muy cómodo para muñecas fatigadas y sesiones de 45 minutos",
+        "Precio contenido para entrar en el ecosistema UltraPoi",
+        "Cuerda plana de poliéster suave que no quema los dedos"
+      ],
+      "cons": [
+        "Forma alargada inadecuada para trucos de contacto rodado",
+        "Menor presencia visual a gran distancia que una esfera de 95 mm"
+      ],
+      "analysis": "El UltraPoi HelixPoi representa la puerta de entrada más lógica al catálogo de la marca cuando la prioridad es la agilidad técnica por encima del contacto corporal. Su cuerpo cilíndrico envuelto en silicona pesa unos 115 gramos, una cifra muy amable para aprender planos laterales, molinos de tres tiempos y cambios de sentido sin sobrecargar los tendones de la muñeca. Aunque su estela luminosa es más estrecha que la del OrbPoi, el chip UltraLight ofrece una frecuencia de refresco lo bastante rápida como para dibujar trazos continuos en fotografía de larga exposición y en movimiento rápido. El eslabón giratorio situado en la base del capuchón funciona con suavidad y permite ejecutar orbitales e hyperloops sin que la cuerda se enrosque tras diez segundos. Quien quiera hacer lanzamientos complejos echará de menos los pomos pesados, pero como primer par recargable supera ampliamente a los tubos rígidos baratos.",
+      "queryES": "UltraPoi HelixPoi led poi",
+      "queryUS": "UltraPoi HelixPoi LED poi"
+    },
+    {
+      "name": "UltraPoi OrbPoi Lite",
+      "badge": "Equilibrio Peso-Precio",
+      "bestFor": "Usuarios que quieren formato esfera sin llegar a los 195 g del Pro",
+      "weightSpec": "155 g cada esfera",
+      "sizeSpec": "90 mm diámetro · cuerda 6 mm",
+      "materialSpec": "Silicona blanda + pomos clásicos",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "58–70 € / USD",
+      "keySpecs": [
+        "Diámetro compacto de 90 mm más manejable en manos pequeñas",
+        "Pomos de silicona estándar sin LED (menor coste)",
+        "Cuerda regulable mediante nudo oculto en el pomo",
+        "Chip LED recargable con 7 colores sólidos y modos arcoíris"
+      ],
+      "pros": [
+        "Transición natural hacia el poi de contacto sin peso excesivo",
+        "Mantiene la estética de bola brillante completa",
+        "Más económico si ya tienes pomos propios"
+      ],
+      "cons": [
+        "Los pomos sin luz restan espectacularidad en lanzamientos",
+        "Algo ligero para rodamientos lentos sobre el pecho"
+      ],
+      "analysis": "Pensado como punto intermedio entre el HelixPoi ligero y el OrbPoi Pro, el OrbPoi Lite recorta el diámetro hasta los 90 milímetros y deja el peso en torno a 155 gramos. Esa reducción de 40 gramos por mano se nota de inmediato al practicar stalls, péndulos y transiciones rápidas de plano, donde una esfera de casi 200 gramos exige mayor control muscular. Conserva la silicona agradable al tacto y el sistema de extracción rápida del módulo luminoso para recargar por USB en menos de dos horas. Al prescindir de los pomos iluminados UltraKnob en el paquete básico, rebaja el precio final manteniendo la misma electrónica central. Es una compra muy sensata para escuelas de circo, talleres juveniles o artistas que prefieren una bola compacta con buena visibilidad nocturna.",
+      "queryES": "UltraPoi OrbPoi Lite poi",
+      "queryUS": "UltraPoi OrbPoi Lite contact poi"
+    },
+    {
+      "name": "UltraPoi UltraKnob Pro",
+      "badge": "Mejor Accesorio Modular",
+      "bestFor": "Mejorar cualquier par de poi con contrapeso luminoso y agarre Pro",
+      "weightSpec": "32 g cada pomo",
+      "sizeSpec": "38 mm ancho x 42 mm alto",
+      "materialSpec": "Silicona moldeada + micro-LED recargable",
+      "levelSpec": "Todos los niveles",
+      "priceRange": "28–36 € / USD",
+      "keySpecs": [
+        "Compatible con cuerdas de 6 mm a 10 mm (VPC, Smithy, Static)",
+        "Anilla interna de bloqueo que evita que el nudo se cuele",
+        "Batería independiente recargable por USB",
+        "Forma ergonómica acampanada para agarre entre índice y corazón"
+      ],
+      "pros": [
+        "Transforma unas cariocas normales en un set de doble punto de luz",
+        "Peso ideal para equilibrar lanzamientos tipo gunslinger",
+        "Fácil de desmontar para lavar las cuerdas"
+      ],
+      "cons": [
+        "Requiere cargar otros dos dispositivos más antes del show",
+        "Demasiado grueso para agarre tradicional de lazo en dedos"
+      ],
+      "analysis": "Los pomos UltraKnob Pro son uno de los accesorios más vendidos de UltraPoi por una razón mecánica muy concreta: permiten pasar de girar con lazos textiles a controlar la cuerda desde un pomo rígido-blando con peso propio. Sus 32 gramos aportan la tensión justa para que la cuerda no pierda línea cuando sueltas el poi en un lanzamiento vertical o cuando haces trucos de manipulación como gunslingers y tangles. La silicona exterior ofrece un tacto ligeramente adherente incluso con sudor, y la ranura superior oculta el nudo de la cuerda sin rozar la piel. Además, al incorporar un módulo luminoso en cada pomo, la lectura visual del movimiento en la oscuridad se multiplica: el público distingue tanto la trayectoria de la esfera como la posición exacta de tus manos.",
+      "queryES": "UltraPoi UltraKnob Pro pomos led",
+      "queryUS": "UltraPoi UltraKnob Pro LED handles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-modular-ultrapoi",
+      "heading": "La arquitectura modular de UltraPoi: un mismo núcleo para varios formatos.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las decisiones de diseño más inteligentes de UltraPoi frente a otras marcas económicas de Amazon es la estandarización de su cápsula luminosa UltraLight. En lugar de sellar baterías distintas dentro de cada modelo, la marca utiliza un corazón cilíndrico compacto que encaja tanto en las fundas del HelixPoi como en las cavidades internas del OrbPoi y de los pomos UltraKnob.",
+        "Para el usuario esto se traduce en mantenimiento sencillo y recambios accesibles. Si tras dos años de uso intensivo una carcasa de silicona se rasga o quieres cambiar de color de cuerda, no necesitas desechar la electrónica; basta con extraer el módulo presionando la base flexible, recargarlo por USB o trasladarlo a una nueva funda compatible."
+      ],
+      "bullets": [
+        "Cargas estandarizadas por USB sin depender de pilas de botón CR2032 ni CR1632.",
+        "Acceso directo al botón de encendido a través de la silicona sin sacar la cápsula.",
+        "Cuerdas de poliéster trenzado de 6 mm a 8 mm intercambiables mediante nudo simple."
+      ],
+      "callout": {
+        "label": "Dato técnico de carga",
+        "text": "Evita usar cargadores rápidos de teléfono de más de 20 W con módulos LED pequeños; un puerto USB de ordenador o un adaptador estándar de 5 V / 1 A protege la vida útil de las celdas Li-Ion."
+      }
+    },
+    {
+      "id": "orbpoi-vs-helixpoi-en-practica",
+      "heading": "OrbPoi frente a HelixPoi: cómo cambian la inercia y el estilo de giro.",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el OrbPoi y el HelixPoi no es una cuestión de calidad, sino de física aplicada al movimiento. El OrbPoi concentra cerca de 195 gramos en una esfera de 95 mm, lo que desplaza el centro de gravedad hacia el extremo de la cuerda y ralentiza ligeramente la velocidad angular necesaria para mantenerla tensa.",
+        "Por el contrario, el HelixPoi ronda los 115 gramos en formato tubular estrecho. Al tener menos masa y menor superficie frontal, acelera en décimas de segundo y permite cambios de dirección bruscos en trucos técnicos de muñeca, aunque apenas ofrece superficie de apoyo si intentas rodar el poi sobre el antebrazo."
+      ],
+      "bullets": [
+        "Elige OrbPoi Pro si practicas contact poi, aislamientos, fishtails y lanzamientos de peso.",
+        "Elige HelixPoi si priorizas velocidad, wraps complejos, stalls rápidos y sesiones sin fatiga.",
+        "Elige OrbPoi Lite si quieres empezar en contacto con un diámetro algo más contenido de 90 mm."
+      ]
+    },
+    {
+      "id": "modos-luminosos-y-bateria",
+      "heading": "Modos LED, frecuencia de parpadeo y autonomía real en ensayo.",
+      "level": 2,
+      "paragraphs": [
+        "Los chips de UltraPoi incorporan más de treinta patrones preprogramados que combinan colores sólidos, transiciones suaves tipo arcoíris y modos estroboscópicos de alta frecuencia. Un detalle muy valorado en escenario es la función de memoria: al apagar el poi, recuerda el último modo seleccionado para no tener que recorrer todo el menú antes de salir a escena.",
+        "En pruebas reales a brillo medio o modos estroboscópicos (que consumen menos energía al apagar el diodo fracciones de milisegundo), la autonomía oscila entre 8 y 12 horas. Si utilizas el modo blanco fijo al máximo de intensidad —el que activa los tres canales RGB simultáneamente—, la batería se acercará a las 5 o 6 horas continuas."
+      ]
+    },
+    {
+      "id": "cuerdas-y-ajuste-de-longitud",
+      "heading": "Cómo ajustar la longitud de la cuerda y elegir entre lazo o pomo.",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, las cariocas UltraPoi suelen llegar con una cuerda de unos 60 a 65 cm pensada para adultos altos. Para principiantes que practican planos laterales y molinos cerca del cuerpo, una cuerda demasiado larga provoca golpes constantes contra el suelo o los tobillos. La regla práctica consiste en sujetar el pomo con el brazo extendido en horizontal: la base de la bola debe quedar a la altura de la axila.",
+        "Para acortarlas en los kits con UltraKnob, basta con tirar del extremo por la parte superior del pomo, hacer un nudo simple de tope en la nueva medida y recortar el sobrante dejando medio centímetro antes de sellar la punta brevemente con un mechero para que no se deshilache."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Antes de cortar la cuerda definitivamente, entrena tres días con el nudo provisional metido dentro del pomo; cuando empieces a hacer lanzamientos o wraps, agradecerás tener esos 3 o 4 cm de margen."
+      }
+    },
+    {
+      "id": "mantenimiento-y-garantia-amazon",
+      "heading": "Durabilidad, limpieza de la silicona y soporte posventa.",
+      "level": 2,
+      "paragraphs": [
+        "La silicona translúcida atrapa polvo y pelusas del suelo con cierta facilidad tras las primeras sesiones al aire libre. Para devolverle el tacto original y la máxima transparencia lumínica, retira los módulos LED y lava únicamente las fundas y los pomos con agua tibia y una gota de jabón neutro, dejándolos secar al aire por completo antes de reintroducir la electrónica.",
+        "En cuanto a resistencia mecánica, las carcasas soportan caídas repetidas sobre césped, madera e incluso hormigón liso. Conviene revisar periódicamente el estado del eslabón giratorio y de la anilla de goma que sujeta el chip dentro de la esfera para asegurar que no quede holgura tras golpes fuertes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu modelo UltraPoi en Amazon.",
+    "paragraphs": [
+      "Si vas a comprar tu primer par de cariocas LED de la marca, define primero qué disciplina vas a entrenar durante los próximos seis meses. Para poi clásico de velocidad, coreografías con giros rápidos y bajo cansancio en los brazos, el HelixPoi ofrece el mejor equilibrio entre ligereza y precio. Si ya sabes girar planos básicos y te atrae el estilo moderno de contact poi con rodamientos corporales y lanzamientos limpios, da el salto directo al OrbPoi Pro con pomos UltraKnob incluidos: evitarás comprar dos veces.",
+      "Fíjate también en la ficha del vendedor en Amazon para confirmar que el kit incluye el cable de carga doble (split USB) y los pomos iluminados cuando elijas la versión Pro. Tener un cable bifurcado permite recargar ambos poi desde un único puerto antes de salir de casa, reduciendo olvidos de última hora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los UltraPoi OrbPoi sirven para aprender poi desde cero?",
+      "answer": "Sí, aunque el modelo OrbPoi Pro pesa cerca de 195 g por mano y puede fatigar los antebrazos los primeros días. Si empiezas desde cero y tienes complexión menuda, el OrbPoi Lite (155 g) o el HelixPoi (115 g) resultan más amables para automatizar planos sin sobrecarga."
+    },
+    {
+      "question": "¿Se pueden sincronizar dos pares de UltraPoi entre sí?",
+      "answer": "No de forma inalámbrica automática como los poi programables de gama alta. En UltraPoi cada unidad se enciende y cambia de modo mediante su propio botón, aunque con un poco de práctica puedes pulsar ambos a la vez para que inicien las secuencias de color prácticamente sincronizados."
+    },
+    {
+      "question": "¿Son resistentes al agua o a la lluvia ligera?",
+      "answer": "La carcasa de silicona protege el módulo frente a hierba húmeda y salpicaduras puntuales, pero no son sumergibles ni estancos para girar bajo lluvia intensa. El puerto de carga USB del módulo UltraLight queda expuesto si entra agua dentro de la esfera."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los UltraKnob Pro y unos pomos de silicona normales?",
+      "answer": "Los pomos normales de silicona pesan entre 15 y 22 gramos y no llevan iluminación. Los UltraKnob Pro alcanzan unos 32 gramos gracias a su núcleo LED recargable, lo que mejora el contrapeso en lanzamientos y añade un segundo punto de luz visible en cada mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 49,
+  "slug": "anatomia-kendama-agarres-ken-sara-grip",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "flower-sticks-y-kendama",
+  "title": "Anatomía del Kendama y Agarres Básicos (Ken Grip vs Sara Grip)",
+  "metaDescription": "Conoce cada parte del kendama japonés (Ken, Sarado, Tama, Ozara, Kozara y Spike) y qué sujeción usar para clavar copas y equilibrios.",
+  "primaryKeyword": "como jugar kendama agarres partes",
+  "secondaryKeywords": [
+    "como jugar kendama agarres partes",
+    "flower sticks y kendama guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre como jugar kendama agarres partes.",
+  "amazonBrandsModels": [
+    "Sweets Kendamas Prime Radar"
+  ],
+  "propSpecBadge": {
+    "discipline": "Kendama japonés",
+    "weight": "140–160 g (conjunto)",
+    "dimensions": "18 cm alto · Tama 60 mm",
+    "material": "Madera de haya o arce"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kendama se divide en dos piezas de madera unidas por una cuerda: el Ken (mango con espiga o Spike y copa base) y el Sarado (cuerpo transversal con copa grande y copa pequeña), además de la bola o Tama con un orificio llamado Bevel. Para empezar, el Ken Grip sujeta el mango como un martillo para clavar el Spike y las copas, mientras que el Sara Grip abraza el Sarado para estabilizar equilibrios y trucos de rotación.",
+  "comparisonTable": {
+    "caption": "Partes principales del kendama y agarre recomendado según el movimiento.",
+    "headers": [
+      "Componente",
+      "Nombre japonés",
+      "Medidas habituales",
+      "Función y agarre asociado"
+    ],
+    "rows": [
+      [
+        "Mango y espiga",
+        "Ken y Kensaki (Spike)",
+        "160–165 mm de largo",
+        "Eje central de sujeción; Ken Grip para clavadas verticales"
+      ],
+      [
+        "Copa grande",
+        "Ozara (Big Cup)",
+        "42–46 mm de diámetro",
+        "Recepción principal; Ken Grip o Sara Grip abierto"
+      ],
+      [
+        "Copa pequeña",
+        "Kozara (Small Cup)",
+        "38–41 mm de diámetro",
+        "Recepción de precisión; exige muñeca firme en Ken Grip"
+      ],
+      [
+        "Copa inferior",
+        "Chuzara (Base Cup)",
+        "36–39 mm de diámetro",
+        "Aterrizajes invertidos; suele usarse con Sara Grip"
+      ],
+      [
+        "Bola y orificio",
+        "Tama y Ana (Bevel)",
+        "60 mm · orificio 21–23 mm",
+        "Peso oscilante; en Tama Grip se sujeta la bola para Airplane"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sweets Kendamas Prime Radar",
+      "badge": "Referencia para Aprender",
+      "bestFor": "Principiantes que buscan copas anchas y buen contraste visual",
+      "weightSpec": "148 g aprox. (74 g Ken / 74 g Tama)",
+      "sizeSpec": "18 cm alto · Tama 60 mm",
+      "materialSpec": "Madera de haya con pintura Sticky Clear",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "22–28 € / USD",
+      "keySpecs": [
+        "Pintura adherente Sticky Clear",
+        "Diseño Radar con punto blanco de seguimiento",
+        "Cuerda de repuesto y rodamiento incluidos",
+        "Copas Prime de borde ampliado"
+      ],
+      "pros": [
+        "El contraste de color facilita leer la posición del orificio en el aire",
+        "La pintura ofrece fricción controlada para equilibrios como Lighthouse",
+        "Equilibrio muy neutro entre el peso del Ken y la Tama"
+      ],
+      "cons": [
+        "La madera de haya se marca antes si cae sobre asfalto duro",
+        "La pintura adherente pierde algo de mordiente tras meses de uso intenso"
+      ],
+      "analysis": "El Prime Radar de Sweets Kendamas resuelve dos obstáculos habituales del primer mes de práctica: localizar el orificio de la bola durante el vuelo y amortiguar el impacto en las copas. Su franja superior en contraste permite detectar al instante si la Tama rota de lado o se alinea con la espiga. Además, el acabado Sticky Clear frena ligeros errores de inclinación cuando empiezas a explorar apoyos estáticos sin resultar artificialmente pegajoso.",
+      "queryES": "Sweets Kendamas Prime Radar",
+      "queryUS": "Sweets Kendamas Prime Radar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-completa-del-ken-y-sarado",
+      "heading": "Estructura del Ken, el Sarado y sus tres copas.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a primera vista parece un juguete sencillo de madera, un kendama moderno está mecanizado con tolerancias de milímetros para repartir la masa entre sus dos piezas estructurales. El Ken es el cuerpo vertical que termina en punta arriba (Kensaki o Spike) y en una tercera copa abajo llamada Chuzara o Base Cup. En el tercio superior del mango encaja a presión el Sarado, la pieza transversal que alberga la copa grande (Ozara) a un lado y la copa pequeña (Kozara) al otro.",
+        "Justo debajo del Sarado sobresalen dos rebordes tallados en el propio mango: el Slip-Stop o anillo de tope superior y el borde inferior de la empuñadura. Ese escalón no es decorativo; actúa como punto de apoyo para los dedos en el agarre tradicional y como superficie de bloqueo en trucos avanzados de equilibrio como Bird o Handle Stall."
+      ],
+      "bullets": [
+        "Ozara (Big Cup): mide entre 42 y 46 mm en modelos modernos y es la zona con mayor margen de error para tus primeras recepciones.",
+        "Kozara (Small Cup): reduce el diámetro unos 4 mm respecto a la copa grande, obligando a amortiguar con las rodillas.",
+        "Chuzara (Base Cup): ubicada en la base del mango; muchos modelos actuales incluyen un vaciado interior llamado Base Cup Hole para equilibrar pesos."
+      ]
+    },
+    {
+      "id": "la-tama-el-bevel-y-la-cuerda",
+      "heading": "La Tama, el Bevel y el papel de la cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "La esfera, conocida como Tama, suele tener 60 mm de diámetro y pesa entre 70 y 80 gramos, idealmente dentro de un margen de 5 gramos respecto al peso del Ken. En su polo inferior presenta un taladro cónico denominado Ana u orificio, cuyo borde biselado se llama Bevel. Un Bevel amplio y bien pulido guía la punta del Spike hacia el interior incluso cuando la entrada no es completamente perpendicular.",
+        "La cuerda (Ito) atraviesa el Sarado y se anuda dentro de la Tama mediante un nudo simple o un micro-rodamiento que evita enredos. En modelos de competición o aprendizaje actual, la longitud de la cuerda equivale a unos cuatro dedos de separación bajo la Base Cup cuando el conjunto cuelga recto, dando espacio suficiente para giros completos sin perder tensión."
+      ],
+      "callout": {
+        "label": "Dato técnico de peso",
+        "text": "Si la Tama pesa más de 10 gramos que el Ken, los trucos de equilibrio sobre la punta serán inestables. Verifica que ambos componentes estén emparejados."
+      }
+    },
+    {
+      "id": "como-colocar-la-mano-en-ken-grip",
+      "heading": "Cómo colocar los dedos en el Ken Grip paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El Ken Grip es la sujeción universal para empezar a jugar. Consiste en rodear la parte inferior del mango con los dedos corazón, anular y meñique, dejando el pulgar y el índice justo por debajo de las copas del Sarado, en una pinza suave sin apretar en exceso. Este punto de contacto permite girar la muñeca rápido para presentar la Big Cup hacia arriba o alinear la espiga en vertical.",
+        "Un fallo muy repetido al principio es agarrar el mango demasiado abajo, cerca de la Base Cup, o cerrar el puño con rigidez. Si bajas la mano, pierdes control sobre la inclinación de las copas; si aprietas demasiado, no podrás amortiguar la caída de la bola y la Tama rebotará fuera en cuanto toque la madera."
+      ],
+      "bullets": [
+        "Coloca la yema del pulgar y del índice tocando la parte inferior del Sarado para estabilizar la orientación lateral.",
+        "Deja la copa grande mirando ligeramente hacia tu pecho si eres diestro o zurdo y vas a practicar recepciones frontales.",
+        "Mantén los dedos relajados para permitir microajustes de rotación antes de que la bola aterrice."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-al-sara-grip",
+      "heading": "Cuándo cambiar al Sara Grip y cómo evitar errores comunes.",
+      "level": 2,
+      "paragraphs": [
+        "En el Sara Grip la mano sube hasta abrazar directamente el Sarado: el pulgar se apoya en una copa (por ejemplo, la copa pequeña) y el índice y el corazón envuelven el cuello opuesto, dejando el resto del mango colgando libre. Esta posición cambia el centro de gravedad de la mano respecto al kendama y desbloquea giros de muñeca imposibles desde abajo.",
+        "Se utiliza sobre todo para encadenar Big Cup con Small Cup con fluidez, ejecutar el ritmo continuo Moshikame, aterrizar en la Base Cup girando la mano hacia atrás y lanzar rotaciones de Ken Flip. También es la base previa antes de soltar el mango hacia el aire en trucos de giro."
+      ],
+      "bullets": [
+        "Evita tapar el borde superior de la copa con el pulgar o el índice; los dedos deben quedar por debajo del labio de recepción.",
+        "Usa la flexión de rodillas como amortiguador principal en ambos agarres para que la bola no golpee en seco.",
+        "Alterna diez repeticiones en Ken Grip y diez en Sara Grip en cada sesión para automatizar la transición sin mirar la mano."
+      ]
+    },
+    {
+      "id": "tama-grip-y-preparacion-para-el-juego",
+      "heading": "Tama Grip y postura corporal antes de lanzar.",
+      "level": 2,
+      "paragraphs": [
+        "Además de los dos agarres sobre el mango, existe el Tama Grip: sujetar la bola con toda la mano (con el orificio mirando hacia arriba o hacia ti) mientras el Ken cuelga de la cuerda. Es imprescindible para trucos clásicos como Airplane, Jumping Stick o Lighthouse, donde lanzas el mango de madera para que la espiga entre en la bola o la Base Cup repose sobre ella.",
+        "Sea cual sea el agarre elegido, la biomecánica del kendama nace en las piernas, no en el brazo. Mantén los pies separados al ancho de los hombros, flexiona las rodillas unos centímetros al iniciar el tirón vertical y vuelve a flexionarlas justo en el instante en que la madera entra en contacto. Ese acompañamiento descendente absorbe la energía cinética y convierte un rebote seguro en una recepción limpia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Ken Grip y Sara Grip?",
+      "answer": "En el Ken Grip sujetas el mango inferior por debajo del anillo de tope, ideal para clavar la espiga (Spike) y controlar lanzamientos rectos. En el Sara Grip agarras directamente el cuerpo transversal de las copas (Sarado), lo que facilita giros rápidos entre copas, la copa base y trucos de ritmo."
+    },
+    {
+      "question": "¿Qué madera es mejor para un primer kendama: haya o arce?",
+      "answer": "La madera de haya (beech) es más económica, absorbe bien los golpes y se ablanda ligeramente con el uso, facilitando clavadas y equilibrios. El arce (maple) es más denso, duro y duradero ante caídas sobre suelo rígido, aunque suele elevar el precio del modelo."
+    },
+    {
+      "question": "¿Cómo saber si la cuerda de mi kendama tiene la medida correcta?",
+      "answer": "Sujeta el kendama por el Ken en posición vertical dejando colgar la Tama libremente. La distancia estándar para principiantes deja entre tres y cuatro dedos de cuerda visible por debajo de la Base Cup. Cuerdas demasiado largas dificultan los tirones rectos."
+    },
+    {
+      "question": "¿Conviene comprar un kendama con pintura adhesiva o natural?",
+      "answer": "Para empezar, una pintura adherente o mate (tipo Sticky Clear o goma suave) ayuda a que la bola no resbale al practicar copas y equilibrios básicos. La madera natural sin barniz es más exigente porque desliza mucho más y castiga cualquier fallo de inclinación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-flower-sticks-bastones-de-flores",
+    "mejores-kendamas-madera-amazon",
+    "juggle-dream-neo-flower-stick",
+    "sweets-kendamas-starter-radar"
+  ]
+}

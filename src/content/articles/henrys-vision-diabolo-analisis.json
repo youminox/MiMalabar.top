@@ -1,0 +1,249 @@
+{
+  "id": 91,
+  "slug": "henrys-vision-diabolo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "diabolos",
+  "title": "Henrys Vision (240 g): Análisis del Diábolo de Copas Translúcidas",
+  "metaDescription": "Reseña del Henrys Vision (130 mm, 240 g): copas semirrígidas translúcidas ideales para trucos de dedos, compatibilidad con kits LED y comparativa con Circus.",
+  "primaryKeyword": "henrys vision diabolo",
+  "secondaryKeywords": [
+    "henrys vision free opiniones",
+    "diabolo copas rueda skate",
+    "henrys vision 240g"
+  ],
+  "searchIntentSummary": "Análisis profundo de modelo específico henrys vision diabolo disponible en Amazon.",
+  "amazonBrandsModels": [
+    "Henrys Vision",
+    "Henrys Circus Free",
+    "Juggle Dream Cyclone Quartz V2"
+  ],
+  "propSpecBadge": {
+    "discipline": "Diábolo / Malabares de eje",
+    "weight": "240 g (eje fijo)",
+    "dimensions": "130 mm Ø · 138 mm ancho",
+    "material": "Elastómero translúcido semirrígido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 2100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Henrys Vision es un diábolo alemán de tamaño grande (130 mm de diámetro y 240 g de peso) fabricado con copas translúcidas semirrígidas inspiradas en el uretano de las ruedas de skate. Destaca por ofrecer 30 gramos menos que el clásico Henrys Circus, mantener un equilibrio estable a baja velocidad y permitir la instalación directa de kits LED y ejes intercambiables FreeHub para evolucionar hacia trucos modernos de dedos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Henrys Vision frente a sus dos rivales directos en Amazon.",
+    "headers": [
+      "Modelo",
+      "Diámetro y Peso",
+      "Tipo de Eje",
+      "Material de Copas",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Henrys Vision",
+        "130 mm · 240 g",
+        "Fijo (compatible FreeHub)",
+        "Elastómero translúcido semirrígido",
+        "Trucos técnicos, LED y 2 diábolos"
+      ],
+      [
+        "Henrys Circus Free",
+        "130 mm · 270 g",
+        "Rodamiento unidireccional",
+        "Goma termoplástica blanda",
+        "Velocidad alta y giro prolongado"
+      ],
+      [
+        "Juggle Dream Cyclone Quartz V2",
+        "105 mm · 210 g",
+        "Triple rodamiento",
+        "Plástico TPE translúcido",
+        "Iniciación rápida y presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Henrys Vision",
+      "badge": "Protagonista · Equilibrio Técnico",
+      "bestFor": "Malabaristas intermedios, espectáculo con LED y juego con 2 diábolos",
+      "weightSpec": "240 g (eje fijo)",
+      "sizeSpec": "130 mm Ø · 138 mm ancho",
+      "materialSpec": "Elastómero translúcido + aluminio",
+      "levelSpec": "Intermedio a Profesional",
+      "priceRange": "34–44 € / USD",
+      "keySpecs": [
+        "Copas semirrígidas con efecto visual tipo rueda de skate",
+        "Eje de acero inoxidable compatible con kit de rodamiento FreeHub",
+        "Peso optimizado de 240 g para reducir fatiga en lanzamientos altos",
+        "Compatible con módulos luminosos Henrys LED en el interior de la copa"
+      ],
+      "pros": [
+        "Giro limpio y muy predecible incluso en rutinas de dos diábolos",
+        "Copas resistentes a golpes secos sin deformarse en exceso",
+        "Modularidad total: puedes cambiar bujes, arandelas y convertirlo a eje libre"
+      ],
+      "cons": [
+        "Las baquetas suelen venderse por separado en la mayoría de packs",
+        "Al ser de eje fijo de serie, exige buena técnica de aceleración continua"
+      ],
+      "analysis": "Al tomar el Henrys Vision por primera vez llama la atención la textura de sus copas: tienen un tacto ligeramente satinado y translúcido que recuerda al uretano de alta densidad. En pista, esos 240 gramos frente a los 270 del Circus tradicional marcan una diferencia real en sesiones largas. Los lanzamientos verticales suben con menos esfuerzo en la muñeca y la recogida en la cuerda amortigua el impacto sin rebotes bruscos. Su diámetro de 130 mm brinda una apertura generosa para atrapar el diábolo tras látigos o suicides, mientras que el diseño interno del buje despeja espacio suficiente para ejecutar grinds sobre el dedo o sobre la baqueta con suavidad. Aunque viene de fábrica con eje fijo —ideal para aprender controles de giro inverso y vértices—, su arquitectura modular permite montar en cinco minutos un kit FreeHub de rodamiento si más adelante buscas secuencias largas de nudos sin perder revoluciones.",
+      "queryES": "Henrys Vision diabolo",
+      "queryUS": "Henrys Vision diabolo"
+    },
+    {
+      "name": "Henrys Circus Free",
+      "badge": "Alternativa con Rodamiento",
+      "bestFor": "Quienes priorizan máxima inercia y tiempo de giro sin acelerar",
+      "weightSpec": "270 g",
+      "sizeSpec": "130 mm Ø · 142 mm ancho",
+      "materialSpec": "Goma termoplástica blanda",
+      "levelSpec": "Principiante a Profesional",
+      "priceRange": "45–58 € / USD",
+      "keySpecs": [
+        "Rodamiento unidireccional integrado de alta velocidad",
+        "Mayor masa periférica (270 g) para estabilidad en viento",
+        "Copas muy elásticas que absorben impactos fuertes en asfalto",
+        "Compatible con accesorios y ejes de recambio Henrys"
+      ],
+      "pros": [
+        "Mantiene la velocidad durante más tiempo en trucos con múltiples enredos",
+        "Excelente estabilidad en exteriores gracias a su peso extra",
+        "Goma muy tolerante a caídas desde gran altura"
+      ],
+      "cons": [
+        "Más pesado para entrenar dos o tres diábolos simultáneos",
+        "No permite girar hacia atrás en eje fijo ni hacer vértices clásicos igual"
+      ],
+      "analysis": "El Henrys Circus Free comparte el tamaño grande de 130 mm con el Vision, pero responde a una filosofía distinta. Sus 270 gramos y sus copas de goma más blanda lo convierten en un tanque capaz de mantener la rotación durante secuencias muy largas de aceleración única. Gracias al rodamiento unidireccional, el principiante consigue en pocos minutos la velocidad necesaria para encadenar tres o cuatro trucos seguidos sin que el diábolo se detenga. Frente al Vision, se siente más denso al lanzarlo alto y algo más exigente para la muñeca en sesiones de más de media hora, aunque resulta superior cuando sopla viento en el parque.",
+      "queryES": "Henrys Circus Free diabolo",
+      "queryUS": "Henrys Circus Free diabolo"
+    },
+    {
+      "name": "Juggle Dream Cyclone Quartz V2",
+      "badge": "Mejor Económico LED-Ready",
+      "bestFor": "Principiantes y jóvenes que buscan rodamiento triple a bajo coste",
+      "weightSpec": "210 g",
+      "sizeSpec": "105 mm Ø · 125 mm ancho",
+      "materialSpec": "TPE translúcido",
+      "levelSpec": "Principiante a Intermedio",
+      "priceRange": "22–30 € / USD",
+      "keySpecs": [
+        "Eje de triple rodamiento de ancho extragrande",
+        "Copas translúcidas de 105 mm ligeras para manos pequeñas",
+        "Incluye con frecuencia pack con baquetas de aluminio",
+        "Admite kits de luz LED en los extremos del eje"
+      ],
+      "pros": [
+        "Precio muy accesible con rodamiento triple incluido",
+        "Peso ligero de 210 g fácil de controlar por niños desde 8 años",
+        "Eje ancho que facilita los grinds sobre la baqueta"
+      ],
+      "cons": [
+        "Menor diámetro (105 mm) y menor estabilidad que un 130 mm",
+        "El plástico TPE marca más rápido los roces en suelo abrasivo"
+      ],
+      "analysis": "El Juggle Dream Cyclone Quartz V2 es la alternativa compacta y económica cuando el presupuesto manda. Con 105 mm de diámetro y 210 gramos, resulta mucho más pequeño que el Henrys Vision, lo que agiliza el aprendizaje inicial en niños o jóvenes, pero reduce la inercia en lanzamientos altos. Su punto fuerte es el eje de triple rodamiento de serie, que regala una rotación muy fluida desde el primer tiro. Sin embargo, al avanzar hacia trucos de dedos, lanzamientos dobles o espectáculo nocturno con acabado profesional, la precisión de mecanizado y el diámetro de 130 mm del Henrys Vision ofrecen un margen de mejora claramente superior.",
+      "queryES": "Juggle Dream Cyclone Quartz V2 diabolo",
+      "queryUS": "Juggle Dream Cyclone Quartz V2 diabolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-copas-translucidas-y-eje",
+      "heading": "Construcción de las copas translúcidas y arquitectura del eje.",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo definitorio del Henrys Vision reside en el compuesto de sus copas. Henrys abandonó aquí la goma opaca y blanda del Circus clásico para moldear un elastómero semirrígido translúcido que recuerda visualmente al poliuretano de las ruedas de monopatín. Esta densidad intermedia aporta dos ventajas mecánicas claras: la copa no se ovala al recibir un impacto lateral ni pierde simetría tras meses de uso, pero conserva suficiente elasticidad para no agrietarse si cae sobre hormigón desde cinco metros de altura.",
+        "En el centro, el núcleo incorpora arandelas anodizadas de aluminio y un eje de acero inoxidable pulido con garganta estrecha y suave. Esta geometría reduce la fricción con la cuerda de poliéster o nailon durante las aceleraciones rápidas de muñeca y protege el hilo frente a deshilachados prematuros. Además, todo el conjunto se desmonta con una llave estándar o tuerca autoblocante, permitiendo sustituir piezas desgastadas o instalar un kit FreeHub de rodamiento sin cambiar de diábolo."
+      ],
+      "bullets": [
+        "Diámetro exterior de 130 mm que amplía el margen de captura en látigos y suicides.",
+        "Ancho total de 138 mm pensado para equilibrar estabilidad lateral y paso limpio entre brazos.",
+        "Peso de 240 g en báscula que sitúa el centro de gravedad en la periferia sin sobrecargar el antebrazo."
+      ]
+    },
+    {
+      "id": "rendimiento-en-pista-y-trucos-de-dedos",
+      "heading": "Rendimiento en pista: velocidad, grinds y trucos de dedos.",
+      "level": 2,
+      "paragraphs": [
+        "En acción, el Henrys Vision transmite una sensación ágil desde los primeros diez golpes de baqueta. Al pesar 240 gramos en lugar de los 270 del Circus, responde más rápido al látigo de aceleración y alcanza revoluciones óptimas en menos tiempo. Esta ligereza relativa resulta especialmente agradecida cuando practicas cascadas de dos diábolos o lanzamientos altos en vertical, ya que las muñecas sufren menos tensión acumulada en sesiones de cuarenta minutos.",
+        "Donde este modelo brilla con luz propia es en los grinds sobre dedo y sobre baqueta, así como en las transiciones técnicas cerca del cuerpo. La pared interior de la copa ofrece una transición limpia hacia el buje, evitando enganches bruscos con la uña o con la madera de la baqueta. Si bien el eje fijo de serie obliga a corregir la inclinación y mantener la velocidad activamente —algo muy valorado por entrenadores para pulir la técnica—, su estabilidad giroscópica perdona pequeños errores de alineación al entrar en el nudo mágico o en el ascensor."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si vienes de un diábolo con rodamiento y pasas al Henrys Vision de eje fijo, usa cuerda de 1,5 mm ligeramente encerada y realiza aceleraciones cortas con la mano dominante: notarás el control total del eje en menos de dos sesiones."
+      }
+    },
+    {
+      "id": "compatibilidad-kits-led-y-freehub",
+      "heading": "Compatibilidad con kits LED y conversión a rodamiento FreeHub.",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los motivos por los que muchos malabaristas escogen el Henrys Vision frente a otros modelos alemanes es su aprovechamiento de la translucidez. Al insertar los módulos luminosos oficiales de Henrys en el interior de ambas copas, la luz se difunde de manera uniforme por todo el perímetro del elastómero, creando un halo brillante muy limpio en escenario o en calle de noche sin deslumbrar al propio artista.",
+        "A esta versatilidad visual se suma la compatibilidad mecánica con el sistema FreeHub. Si empiezas con el eje fijo para dominar el control bidireccional, los vértices (excalibur) y las paradas de giro, puedes adquirir más adelante el buje con rodamiento unidireccional de Henrys. En pocos minutos transformas el Vision en un diábolo de eje libre capaz de aguantar secuencias de diez segundos de enredos sin perder tracción."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí y para quién no conviene el Henrys Vision.",
+      "level": 2,
+      "paragraphs": [
+        "El Henrys Vision es una compra sobresaliente para malabaristas de nivel intermedio que ya saben acelerar un diábolo y quieren un aparato grande, preciso y modulable. También encaja de maravilla con artistas de espectáculo que necesitan integrar iluminación LED sin renunciar a la calidad de giro alemana, así como con practicantes de dos diábolos que buscan ahorrar treinta gramos por unidad respecto al Circus.",
+        "Por el contrario, no es la opción más cómoda para un niño pequeño menor de 8 años que se inicia desde cero, ya que sus 130 mm de diámetro pueden resultar voluminosos si los brazos aún son cortos. Tampoco conviene si buscas un pack económico con baquetas incluidas y rodamiento de fábrica por debajo de 25 euros; en ese caso, un modelo compacto con rodamiento directo te dará gratificación inmediata desde el primer día."
+      ],
+      "bullets": [
+        "Recomendado si priorizas durabilidad alemana, peso equilibrado (240 g) y opción de luz LED.",
+        "Descartado si quieres sí o sí rodamiento instalado de serie sin comprar accesorios aparte."
+      ]
+    },
+    {
+      "id": "duelo-directo-contra-circus-y-cyclone-quartz",
+      "heading": "Duelo directo: Henrys Vision frente a Circus Free y Cyclone Quartz V2.",
+      "level": 2,
+      "paragraphs": [
+        "Frente al Henrys Circus Free, el duelo se resume en peso y tipo de eje. El Circus Free aporta 270 gramos y rodamiento de serie, lo que regala más inercia pura en exteriores con viento y más tiempo de giro pasivo para encadenar trucos complejos. El Vision responde con 240 gramos, mayor ligereza en trucos aéreos, copas translúcidas aptas para iluminación y un tacto semirrígido más reactivo en los dedos.",
+        "Comparado con el Juggle Dream Cyclone Quartz V2, la diferencia de categoría se nota en el tamaño y los acabados. El Cyclone Quartz V2 cuesta menos e incluye triple rodamiento, pero sus 105 mm lo limitan a un perfil compacto de aprendizaje o juego ligero. El Henrys Vision ofrece copas de tamaño profesional (130 mm), repuestos garantizados durante años y una tolerancia mecánica superior ante impactos repetidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar en tu compra del Henrys Vision.",
+    "paragraphs": [
+      "Antes de añadir el Henrys Vision al carrito en Amazon, verifica con atención qué incluye exactamente la ficha del vendedor. Henrys suele comercializar el diábolo suelto sin baquetas ni cuerda, a diferencia de los sets orientados a principiantes. Si no tienes baquetas en casa, aprovecha para sumar unas de aluminio o fibra de vidrio de entre 32 y 35 cm con cuerda de repuesto de 1,5 mm, ya que las de madera básica suelen flexar en aceleraciones intensas.",
+      "También conviene comprobar si la unidad corresponde a la versión estándar de eje fijo (240 g) o a una configuración montada con kit FreeHub, cuyo peso sube ligeramente alrededor de los 245-250 g. Si practicas trucos de vértice vertical o dos diábolos, el eje fijo estándar es tu mejor aliado; si tu enfoque son los látigos múltiples, nudos y combos largos de una sola aceleración, valora incluir el kit de rodamiento o elegir directamente la variante libre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Henrys Vision incluye baquetas y cuerda en la caja?",
+      "answer": "Por norma general, el Henrys Vision se vende como unidad individual sin baquetas, aunque algunos distribuidores en Amazon crean packs propios con palos de aluminio o madera. Revisa siempre el título y las fotos del listado antes de confirmar la compra."
+    },
+    {
+      "question": "¿Se le puede poner rodamiento al Henrys Vision de eje fijo?",
+      "answer": "Sí. Toda la gama grande de Henrys comparte compatibilidad de eje. Puedes instalar el kit oficial Henrys FreeHub con una llave fija o de tubo en pocos minutos, transformando el diábolo de eje fijo en uno de rodamiento unidireccional."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Henrys Vision (240 g) y el Henrys Circus (270 g)?",
+      "answer": "Ambos miden 130 mm de diámetro, pero el Vision utiliza copas semirrígidas translúcidas 30 gramos más ligeras. Eso hace que el Vision sea más ágil en lanzamientos altos, menos fatigoso con dos diábolos y compatible con iluminación LED, mientras el Circus retiene más inercia."
+    },
+    {
+      "question": "¿Sirve el Henrys Vision para empezar desde cero?",
+      "answer": "Sirve perfectamente para jóvenes y adultos que quieren un diábolo duradero desde el primer día, aunque requiere aprender a acelerar con ritmo constante al llevar eje fijo. Para niños menores de 8 años resulta algo grande y conviene más un modelo de 100 a 120 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-diabolos-con-rodamientos-amazon",
+    "mejores-diabolos-principiantes-ninos",
+    "juggle-dream-cyclone-quartz-v2-diabolo",
+    "sundia-shining-triple-bearing-diabolo"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 142,
+  "slug": "flores-hibridos-antispin-inspin-poi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "malabares-led-y-flow-arts",
+  "title": "Flores e Híbridos Básicos en Poi: Pétalos Inspin vs Antispin",
+  "metaDescription": "Diferencia geométrica entre girar la mano en el mismo sentido que el poi (inspin) o en sentido contrario (antispin de 4 pétalos) para efectos hipnóticos.",
+  "primaryKeyword": "flores antispin inspin poi",
+  "secondaryKeywords": [
+    "flores antispin inspin poi",
+    "malabares led y flow arts guia",
+    "tecnica malabares paso a paso"
+  ],
+  "searchIntentSummary": "Guía educativa y práctica en español sobre flores antispin inspin poi.",
+  "amazonBrandsModels": [
+    "UltraPoi OrbPoi"
+  ],
+  "propSpecBadge": {
+    "discipline": "Poi & Flow Arts",
+    "weight": "140 g – 170 g por poi",
+    "dimensions": "55 cm – 65 cm longitud total",
+    "material": "Silicona blanda LED / Cuerda estática o paracord"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1507,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una flor en poi se forma cuando el brazo traza un círculo amplio mientras la cabeza del poi gira alrededor de la mano. En la flor inspin, el poi y la mano giran en el mismo sentido, generando pétalos suaves y redondeados hacia afuera. En la flor antispin, la mano y el poi giran en sentidos opuestos, creando vértices afilados y el clásico dibujo de cuatro pétalos.",
+  "comparisonTable": {
+    "caption": "Geometría y mecánica comparada entre flores Inspin, Antispin e Híbridos.",
+    "headers": [
+      "Tipo de flor",
+      "Sentido brazo vs poi",
+      "Pétalos estándar",
+      "Sensación física en mano",
+      "Efecto visual LED"
+    ],
+    "rows": [
+      [
+        "Inspin (4 pétalos)",
+        "Mismo sentido",
+        "4 pétalos redondeados hacia afuera",
+        "Tensión continua y fluida en la cuerda",
+        "Trazos curvos amplios tipo hélice"
+      ],
+      [
+        "Antispin (4 pétalos)",
+        "Sentido opuesto",
+        "4 pétalos en punta hacia los puntos cardinales",
+        "Requiere micro-empujes en cada esquina",
+        "Estrella geométrica simétrica muy nítida"
+      ],
+      [
+        "Extensión (0 pétalos)",
+        "Mismo sentido (1:1)",
+        "Círculo gigante continuo",
+        "Brazo totalmente estirado sin giro de muñeca",
+        "Aro luminoso de máximo diámetro"
+      ],
+      [
+        "Híbrido Inspin/Antispin",
+        "Una mano a favor, otra en contra",
+        "Combinación asimétrica de 4 pétalos",
+        "Alta disociación hemisférica de hombros",
+        "Contraste hipnótico entre curvas y puntas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UltraPoi OrbPoi Pro LED",
+      "badge": "Top Flow Arts LED",
+      "bestFor": "Artistas de poi que practican flores geométricas, aislamientos y trucos de contacto",
+      "weightSpec": "165 g por cabeza",
+      "sizeSpec": "95 mm esfera · Cuerda ajustable",
+      "materialSpec": "Silicona suave de grado médico + cuerda trenzada gruesa",
+      "levelSpec": "Principiante a Avanzado",
+      "priceRange": "85–110 € / USD",
+      "keySpecs": [
+        "Esferas de silicona blanda resistentes a golpes en los codos",
+        "Más de 30 modos de color y estrobo programables",
+        "Batería recargable por USB-C con 8–12 horas de autonomía",
+        "Incluye asas de silicona cómodas para lanzamientos e híbridos"
+      ],
+      "pros": [
+        "El peso de 165 g mantiene la cuerda tensa en los vértices del antispin",
+        "Silicona blanda que no duele si te golpeas durante un híbrido nuevo",
+        "Estelas de luz muy limpias que dibujan los 4 pétalos en oscuridad"
+      ],
+      "cons": [
+        "El tamaño de 95 mm requiere cuidar el plano para no chocar entre sí",
+        "Inversión mayor que un juego de poi de calcetín o tenis"
+      ],
+      "analysis": "Para distinguir con claridad si tus pétalos de antispin están alineados en los puntos cardinales (arriba, abajo, izquierda y derecha), necesitas un poi con suficiente masa en la cabeza para no perder tensión en los cambios de dirección. El UltraPoi OrbPoi cumple ese requisito con sus 165 gramos por esfera y una cuerda gruesa que transmite muy bien la inercia sin retorcerse. Además, su silicona blanda perdona los inevitables golpes en los antebrazos cuando empiezas a disociar una mano en inspin y la otra en antispin.",
+      "queryES": "UltraPoi OrbPoi cariocas LED",
+      "queryUS": "UltraPoi OrbPoi LED poi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-del-inspin-y-el-antispin",
+      "heading": "Geometría de las flores: cómo se dibujan los pétalos en el aire.",
+      "level": 2,
+      "paragraphs": [
+        "En el universo del poi, llamamos «flor» a la trayectoria compuesta que dibuja la cabeza del poi cuando sumamos dos movimientos circulares: el giro amplio de tu brazo desde el hombro y el giro rápido del poi alrededor de tu mano. Si mantienes el brazo inmóvil en el centro del pecho, solo trazas un círculo pequeño. En cuanto desplazas la mano dibujando un gran círculo frontal mientras el poi sigue girando, nacen los pétalos.",
+        "La regla matemática determina el número de pétalos según la relación de vueltas. Si el poi da 3 vueltas mientras tu brazo completa 1 círculo grande en el mismo sentido (inspin), obtendrás una flor de 4 pétalos (3 + 1 = 4) con curvas amplias. Si, en cambio, tu brazo gira en sentido opuesto al del poi (antispin) manteniendo 3 giros de poi por cada vuelta de brazo, el resultado sigue siendo de 4 pétalos (3 + 1 = 4), pero la cabeza del poi se detiene visualmente en las cuatro esquinas formando puntas afiladas."
+      ],
+      "bullets": [
+        "Inspin: brazo y poi giran juntos (ejemplo: ambos en sentido horario). Pétalos suaves y redondeados.",
+        "Antispin: brazo y poi giran enfrentados (ejemplo: poi horario, brazo antihorario). Pétalos en punta.",
+        "Extensión: el brazo da 1 vuelta mientras el poi da 0 vueltas alrededor de la mano, creando un círculo gigante."
+      ]
+    },
+    {
+      "id": "tecnica-del-antispin-de-cuatro-petalos",
+      "heading": "Paso a paso para clavar el antispin de 4 pétalos sin perder tensión.",
+      "level": 2,
+      "paragraphs": [
+        "El mayor obstáculo al aprender la flor antispin es que la cuerda tiende a aflojarse en los extremos cuando el brazo frena o cambia de dirección. Para evitarlo, divide el círculo del brazo en cuatro estaciones exactas: arriba (12 en punto), derecha (3), abajo (6) e izquierda (9). Tu objetivo es que el poi apunte completamente hacia afuera en cada una de esas cuatro marcas del reloj.",
+        "Empieza girando un solo poi hacia adelante (sentido horario mirando desde tu derecha) en el plano frontal. Lleva tu brazo arriba del todo cuando el poi apunte al techo; luego desliza el brazo hacia la izquierda (9 en punto) permitiendo que el poi pase por dentro hacia abajo y vuelva a estirarse hacia la izquierda. Practica primero con una sola mano frente a un espejo o ventana oscura con poi LED para verificar que los cuatro vértices forman una cruz simétrica."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si notas que tus pétalos se «caen» o salen torcidos en diagonal, acorta la longitud de la cuerda unos 5 centímetros. Una cuerda demasiado larga dificulta la limpieza del antispin cerca del suelo."
+      }
+    },
+    {
+      "id": "construccion-de-la-flor-inspin",
+      "heading": "Construcción de la flor inspin: fluidez y velocidad de brazo.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque visualmente parece más sencilla, la flor inspin de cuatro pétalos suele resultar más exigente a nivel físico que la antispin porque te obliga a mover el brazo a mayor velocidad angular para que no parezca una simple extensión. Si el brazo gira muy rápido respecto al poi, los pétalos desaparecen; si gira muy lento, el poi da demasiadas vueltas en un solo punto.",
+        "El truco para lograr una inspin limpia consiste en hacer un pequeño «latigazo» suave de muñeca justo cuando el brazo pasa por las cuatro posiciones cardinales, acelerando la cabeza del poi hacia el exterior. Mantén el hombro relajado y evita encoger el codo hacia el pecho cuando la mano pasa por la parte inferior."
+      ]
+    },
+    {
+      "id": "introduccion-a-los-hibridos-basicos",
+      "heading": "Introducción a los híbridos básicos: una mano inspin y otra antispin.",
+      "level": 2,
+      "paragraphs": [
+        "En Flow Arts llamamos «híbrido» a cualquier patrón donde cada mano ejecuta una geometría diferente al mismo tiempo. El híbrido más famoso y agradecido visualmente combina una flor antispin de 4 pétalos en una mano con una extensión o una flor inspin en la otra, manteniendo ambos pois girando en el mismo sentido.",
+        "Para desbloquear tu primer híbrido sin colapsar mentalmente, trabaja primero la combinación «Antispin + Extensión» en tiempo dividido (split-time): mientras la mano derecha dibuja un círculo grande y continuo con el brazo estirado, la mano izquierda traza los cuatro pétalos hacia adentro. Como los dos brazos siguen girando en el mismo sentido o en espejo claro, tu cerebro solo tiene que preocuparse de añadir los pequeños quiebros de muñeca en una sola mano."
+      ],
+      "bullets": [
+        "Fase 1: domina la flor antispin con la mano derecha y con la izquierda por separado (20 vueltas seguidas).",
+        "Fase 2: ejecuta dos flores antispin simultáneas en tiempo idéntico (same-time same-direction).",
+        "Fase 3: deja una mano en extensión circular amplia y aplica los 4 pétalos antispin solo en la otra."
+      ]
+    },
+    {
+      "id": "cuidado-de-los-planos-y-longitud-de-cuerda",
+      "heading": "Control del plano frontal y ajuste exacto de la cuerda.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en flores como en híbridos, la limpieza estética depende al cien por cien de mantener tus pois en un único plano paralelo a tu pecho, conocido como «wall plane». Si tus muñecas se inclinan hacia adelante o hacia atrás al pasar por la parte superior, los pétalos se deforman en tres dimensiones y las cabezas de los pois acaban chocando entre sí.",
+        "Un ejercicio infalible para corregir los planos es practicar a quince centímetros de una pared lisa, asegurándote de que ni tus nudillos ni las esferas rocen el muro en ningún punto del recorrido. Respecto a la longitud de la cuerda, la medida ideal para flores técnicas debe permitirte extender el brazo hacia abajo sin que el poi roce el suelo, aproximadamente desde la punta de los dedos hasta la mitad del antebrazo o el hombro según tu estatura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia más fácil para distinguir inspin de antispin?",
+      "answer": "Fíjate en la dirección de tu mano respecto al poi: si tu mano dibuja un círculo en el mismo sentido en que gira el poi, es inspin (pétalos redondos); si tu mano dibuja el círculo en sentido contrario al giro del poi, es antispin (pétalos en punta)."
+    },
+    {
+      "question": "¿Por qué me salen 3 pétalos o 5 en lugar de 4 en mi antispin?",
+      "answer": "El número de pétalos depende de la velocidad relativa entre tu brazo y el poi. Si mueves el brazo demasiado rápido salen menos pétalos (3 o 2), y si lo mueves muy lento mientras el poi da muchas vueltas salen más (5 o 6). Baja un poco el ritmo del brazo para clavar exactamente los cuatro vértices."
+    },
+    {
+      "question": "¿Qué tipo de poi es mejor para aprender flores e híbridos?",
+      "answer": "Los poi de contacto (con esfera de silicona o goma de 90–100 mm y cuerda de unos 8–10 mm) son los mejores porque su peso estable mantiene la cuerda tensa en cada vértice y facilita la lectura visual de los pétalos."
+    },
+    {
+      "question": "¿Cómo evito que se me enreden las cuerdas al hacer híbridos?",
+      "answer": "Los enredos ocurren cuando invades el plano de una mano con la otra. Mantén una ligera separación de profundidad (un plano cinco centímetros más adelante que el otro) hasta que domines la geometría con precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-de-malabares-led-amazon",
+    "mejores-cariocas-y-poi-led-amazon",
+    "wes-peden-glow-0-pelotas-malabares-led",
+    "ultrapoi-orbpoi-cariocas-led"
+  ]
+}

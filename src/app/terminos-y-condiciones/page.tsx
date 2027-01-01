@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 export default function TerminosCondicionesPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-8 sm:p-12">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-5 sm:p-12 break-words">
         <h1 className="ravel-h text-4xl sm:text-5xl">Términos y Condiciones.</h1>
         <p className="text-[17px] leading-[1.7] text-[#100d0c]/90">
           El acceso y navegación por <strong>{SITE_DOMAIN}</strong>, titularidad de{" "}
@@ -38,6 +39,7 @@ export default function TerminosCondicionesPage() {
           devoluciones realizados en Amazon se rigen íntegramente por las condiciones de Amazon EU
           o Amazon Services LLC.
         </p>
+      </div>
       </div>
     </section>
   );

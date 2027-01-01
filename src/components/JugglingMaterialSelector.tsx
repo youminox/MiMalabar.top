@@ -195,10 +195,10 @@ export default function JugglingMaterialSelector({
             onChange={(e) => setBudget(e.target.value as BudgetTier | "todos")}
             className="mt-2 w-full rounded-2xl border border-[#100d0c]/15 bg-white px-3.5 py-2.5 text-sm font-bold text-[#100d0c]"
           >
-            <option value="todos">Cualquier presupuesto</option>
-            <option value="economico">Económico (&lt; 30 € / USD)</option>
-            <option value="medio">Calidad-Precio (30–70 € / USD)</option>
-            <option value="pro">Gama Profesional (+70 € / USD)</option>
+            <option value="todos">Cualquier gama</option>
+            <option value="economico">Gama Iniciación / Accesible</option>
+            <option value="medio">Gama Intermedia / Calidad-Precio</option>
+            <option value="pro">Gama Profesional / Competición</option>
           </select>
         </div>
 
@@ -262,7 +262,11 @@ export default function JugglingMaterialSelector({
                   {idx === 0 ? "★ Mejor encaje" : `Opción #${idx + 1}`}
                 </span>
                 <span className="font-mono text-xs font-bold text-[#c8101a]">
-                  ~{item.priceApproxEur} € / USD
+                  {item.budget === "economico"
+                    ? "Gama Accesible"
+                    : item.budget === "medio"
+                      ? "Calidad-Precio"
+                      : "Gama Pro"}
                 </span>
               </div>
 

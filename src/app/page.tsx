@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import RavelMalabarScrollFilm from "@/components/home/RavelMalabarScrollFilm";
 import RavelMalabarShowcaseSection from "@/components/home/RavelMalabarShowcaseSection";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import JugglingMaterialSelector from "@/components/JugglingMaterialSelector";
 import PracticeProgressTracker from "@/components/PracticeProgressTracker";
 import {
@@ -95,6 +96,9 @@ export default function HomePage() {
 
       {/* 2. Ravel Self-Drawing Crimson Parabolic Thread Showcase */}
       <RavelMalabarShowcaseSection />
+
+      {/* 2b. Live Amazon Creators ES / Hybrid Star Products Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 3. Mandatory Featured Gallery of Transactional Articles WITH Real WebP Photos (< 100 KB) */}
       {featuredWithPhotos.length > 0 && (
